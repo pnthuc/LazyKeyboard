@@ -1,0 +1,23 @@
+{
+  "run_name": "vit5_naive_vsec",
+  "base_model_id": "VietAI/vit5-base",
+  "arch_type": "seq2seq",
+  "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\vit5_naive_vsec\\merged",
+  "num_epochs": 2,
+  "num_train_samples": 5000,
+  "train_wall_time_sec": 2758.99,
+  "train_peak_vram_mb": 831.2,
+  "total_params_m": 225.95,
+  "trainable_lora_params_m": 12.98,
+  "best_eval_loss": 0.6476,
+  "eval_history": [
+    {
+      "epoch": 1,
+      "eval_loss": 0.6476
+    },
+    {
+      "epoch": 2,
+      "eval_loss": 0.6493
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "run_name": "nom_small_lazykb_v2",
+    "base_model_id": "nrl-ai/vn-spell-correction-small",
+    "arch_type": "seq2seq",
+    "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\nom_small_lazykb_v2\\merged",
+    "num_epochs": 2,
+    "num_train_samples": 6000,
+    "train_wall_time_sec": 281.49,
+    "train_peak_vram_mb": 572.4,
+    "total_params_m": 131.56,
+    "trainable_lora_params_m": 6.49,
+    "best_eval_loss": 0.6763,
+    "eval_history": [
+      {
+        "epoch": 1,
+        "eval_loss": 0.7028
+      },
+      {
+        "epoch": 2,
+        "eval_loss": 0.6763
+      }
+    ]
+  },
+  {
+    "run_name": "vit5_cold_v2",
+    "base_model_id": "VietAI/vit5-base",
+    "arch_type": "seq2seq",
+    "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\vit5_cold_v2\\merged",
+    "num_epochs": 2,
+    "num_train_samples": 6000,
+    "train_wall_time_sec": 865.32,
+    "train_peak_vram_mb": 835.2,
+    "total_params_m": 225.95,
+    "trainable_lora_params_m": 12.98,
+    "best_eval_loss": 0.913,
+    "eval_history": [
+      {
+        "epoch": 1,
+        "eval_loss": 0.9946
+      },
+      {
+        "epoch": 2,
+        "eval_loss": 0.913
+      }
+    ]
+  },
+  {
+    "run_name": "nom_base_lazykb_v2",
+    "base_model_id": "nrl-ai/vn-spell-correction-base",
+    "arch_type": "seq2seq",
+    "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\nom_base_lazykb_v2\\merged",
+    "num_epochs": 2,
+    "num_train_samples": 6000,
+    "train_wall_time_sec": 1421.87,
+    "train_peak_vram_mb": 835.2,
+    "total_params_m": 225.95,
+    "trainable_lora_params_m": 12.98,
+    "best_eval_loss": 0.3884,
+    "eval_history": [
+      {
+        "epoch": 1,
+        "eval_loss": 0.4049
+      },
+      {
+        "epoch": 2,
+        "eval_loss": 0.3884
+      }
+    ]
+  }
+]

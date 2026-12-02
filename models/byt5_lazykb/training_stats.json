@@ -1,0 +1,23 @@
+{
+  "run_name": "byt5_lazykb",
+  "base_model_id": "google/byt5-small",
+  "arch_type": "seq2seq",
+  "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\byt5_lazykb\\merged",
+  "num_epochs": 2,
+  "num_train_samples": 5000,
+  "train_wall_time_sec": 2373.74,
+  "train_peak_vram_mb": 1118.3,
+  "total_params_m": 299.64,
+  "trainable_lora_params_m": 12.52,
+  "best_eval_loss": 0.1594,
+  "eval_history": [
+    {
+      "epoch": 1,
+      "eval_loss": 0.198
+    },
+    {
+      "epoch": 2,
+      "eval_loss": 0.1594
+    }
+  ]
+}

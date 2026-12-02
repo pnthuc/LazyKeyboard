@@ -1,0 +1,352 @@
+{
+  "nom_base": {
+    "isolated_2word": {
+      "overall_span_exact_acc": 6.67,
+      "low_style_density_acc": 3.12,
+      "medium_style_density_acc": 6.04,
+      "high_style_density_acc": 10.34
+    },
+    "local_window_pm2": {
+      "overall_span_exact_acc": 26.67,
+      "low_style_density_acc": 29.69,
+      "medium_style_density_acc": 30.2,
+      "high_style_density_acc": 18.39
+    },
+    "full_sentence_raw": {
+      "overall_span_exact_acc": 27.67,
+      "low_style_density_acc": 34.38,
+      "medium_style_density_acc": 28.86,
+      "high_style_density_acc": 20.69
+    },
+    "full_sentence_guarded": {
+      "overall_span_exact_acc": 24.67,
+      "low_style_density_acc": 28.12,
+      "medium_style_density_acc": 26.17,
+      "high_style_density_acc": 19.54
+    },
+    "full_sentence_metrics_raw": {
+      "num_sentences": 300,
+      "DP": 40.84,
+      "DR": 84.67,
+      "DF": 55.1,
+      "CP": 24.12,
+      "CR": 50.0,
+      "CF": 32.54,
+      "WordAcc": 81.41,
+      "DiacriticRecall": 87.77,
+      "ExactMatch": 2.67,
+      "SPR": 53.15,
+      "SPR_abbrev": 37.44,
+      "SPR_english": 86.39,
+      "SPR_entity": 100.0,
+      "OCR": 14.8,
+      "HallucinationRate": 3.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 1244,
+      "total_protected_tokens": 826
+    },
+    "full_sentence_metrics_guarded": {
+      "num_sentences": 300,
+      "DP": 51.58,
+      "DR": 79.0,
+      "DF": 62.41,
+      "CP": 30.9,
+      "CR": 47.33,
+      "CF": 37.39,
+      "WordAcc": 86.35,
+      "DiacriticRecall": 89.26,
+      "ExactMatch": 12.67,
+      "SPR": 77.97,
+      "SPR_abbrev": 71.92,
+      "SPR_english": 89.53,
+      "SPR_entity": 100.0,
+      "OCR": 8.95,
+      "HallucinationRate": 0.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 919,
+      "total_protected_tokens": 826
+    }
+  },
+  "bartpho_lazykb": {
+    "isolated_2word": {
+      "overall_span_exact_acc": 0.0,
+      "low_style_density_acc": 0.0,
+      "medium_style_density_acc": 0.0,
+      "high_style_density_acc": 0.0
+    },
+    "local_window_pm2": {
+      "overall_span_exact_acc": 0.33,
+      "low_style_density_acc": 1.56,
+      "medium_style_density_acc": 0.0,
+      "high_style_density_acc": 0.0
+    },
+    "full_sentence_raw": {
+      "overall_span_exact_acc": 4.0,
+      "low_style_density_acc": 3.12,
+      "medium_style_density_acc": 6.71,
+      "high_style_density_acc": 0.0
+    },
+    "full_sentence_guarded": {
+      "overall_span_exact_acc": 3.0,
+      "low_style_density_acc": 3.12,
+      "medium_style_density_acc": 4.7,
+      "high_style_density_acc": 0.0
+    },
+    "full_sentence_metrics_raw": {
+      "num_sentences": 300,
+      "DP": 70.93,
+      "DR": 57.33,
+      "DF": 63.41,
+      "CP": 14.43,
+      "CR": 11.67,
+      "CF": 12.9,
+      "WordAcc": 87.96,
+      "DiacriticRecall": 86.96,
+      "ExactMatch": 3.33,
+      "SPR": 97.46,
+      "SPR_abbrev": 98.79,
+      "SPR_english": 93.19,
+      "SPR_entity": 98.28,
+      "OCR": 2.83,
+      "HallucinationRate": 13.33,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 485,
+      "total_protected_tokens": 826
+    },
+    "full_sentence_metrics_guarded": {
+      "num_sentences": 300,
+      "DP": 80.18,
+      "DR": 43.83,
+      "DF": 56.68,
+      "CP": 18.29,
+      "CR": 10.0,
+      "CF": 12.93,
+      "WordAcc": 89.15,
+      "DiacriticRecall": 88.21,
+      "ExactMatch": 2.67,
+      "SPR": 98.43,
+      "SPR_abbrev": 98.79,
+      "SPR_english": 96.86,
+      "SPR_entity": 100.0,
+      "OCR": 1.31,
+      "HallucinationRate": 0.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 328,
+      "total_protected_tokens": 826
+    }
+  },
+  "vit5_lazykb": {
+    "isolated_2word": {
+      "overall_span_exact_acc": 0.33,
+      "low_style_density_acc": 0.0,
+      "medium_style_density_acc": 0.67,
+      "high_style_density_acc": 0.0
+    },
+    "local_window_pm2": {
+      "overall_span_exact_acc": 9.67,
+      "low_style_density_acc": 6.25,
+      "medium_style_density_acc": 14.09,
+      "high_style_density_acc": 4.6
+    },
+    "full_sentence_raw": {
+      "overall_span_exact_acc": 15.0,
+      "low_style_density_acc": 9.38,
+      "medium_style_density_acc": 22.82,
+      "high_style_density_acc": 5.75
+    },
+    "full_sentence_guarded": {
+      "overall_span_exact_acc": 13.67,
+      "low_style_density_acc": 9.38,
+      "medium_style_density_acc": 20.81,
+      "high_style_density_acc": 4.6
+    },
+    "full_sentence_metrics_raw": {
+      "num_sentences": 300,
+      "DP": 78.45,
+      "DR": 71.0,
+      "DF": 74.54,
+      "CP": 30.39,
+      "CR": 27.5,
+      "CF": 28.87,
+      "WordAcc": 90.1,
+      "DiacriticRecall": 89.65,
+      "ExactMatch": 12.0,
+      "SPR": 97.58,
+      "SPR_abbrev": 99.13,
+      "SPR_english": 92.15,
+      "SPR_entity": 100.0,
+      "OCR": 2.35,
+      "HallucinationRate": 15.33,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 543,
+      "total_protected_tokens": 826
+    },
+    "full_sentence_metrics_guarded": {
+      "num_sentences": 300,
+      "DP": 88.17,
+      "DR": 54.67,
+      "DF": 67.49,
+      "CP": 40.05,
+      "CR": 24.83,
+      "CF": 30.66,
+      "WordAcc": 91.12,
+      "DiacriticRecall": 90.46,
+      "ExactMatch": 12.0,
+      "SPR": 98.55,
+      "SPR_abbrev": 100.0,
+      "SPR_english": 93.72,
+      "SPR_entity": 100.0,
+      "OCR": 0.88,
+      "HallucinationRate": 0.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 372,
+      "total_protected_tokens": 826
+    }
+  },
+  "byt5_lazykb": {
+    "isolated_2word": {
+      "overall_span_exact_acc": 1.67,
+      "low_style_density_acc": 1.56,
+      "medium_style_density_acc": 2.68,
+      "high_style_density_acc": 0.0
+    },
+    "local_window_pm2": {
+      "overall_span_exact_acc": 6.0,
+      "low_style_density_acc": 9.38,
+      "medium_style_density_acc": 6.71,
+      "high_style_density_acc": 2.3
+    },
+    "full_sentence_raw": {
+      "overall_span_exact_acc": 4.67,
+      "low_style_density_acc": 4.69,
+      "medium_style_density_acc": 6.71,
+      "high_style_density_acc": 1.15
+    },
+    "full_sentence_guarded": {
+      "overall_span_exact_acc": 5.0,
+      "low_style_density_acc": 4.69,
+      "medium_style_density_acc": 6.71,
+      "high_style_density_acc": 2.3
+    },
+    "full_sentence_metrics_raw": {
+      "num_sentences": 300,
+      "DP": 84.63,
+      "DR": 59.67,
+      "DF": 69.99,
+      "CP": 29.55,
+      "CR": 20.83,
+      "CF": 24.44,
+      "WordAcc": 90.31,
+      "DiacriticRecall": 89.65,
+      "ExactMatch": 4.0,
+      "SPR": 97.09,
+      "SPR_abbrev": 98.09,
+      "SPR_english": 93.19,
+      "SPR_entity": 100.0,
+      "OCR": 1.31,
+      "HallucinationRate": 0.33,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 423,
+      "total_protected_tokens": 826
+    },
+    "full_sentence_metrics_guarded": {
+      "num_sentences": 300,
+      "DP": 89.17,
+      "DR": 59.0,
+      "DF": 71.01,
+      "CP": 31.23,
+      "CR": 20.67,
+      "CF": 24.87,
+      "WordAcc": 90.69,
+      "DiacriticRecall": 89.93,
+      "ExactMatch": 4.0,
+      "SPR": 98.43,
+      "SPR_abbrev": 100.0,
+      "SPR_english": 93.19,
+      "SPR_entity": 100.0,
+      "OCR": 0.86,
+      "HallucinationRate": 0.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 397,
+      "total_protected_tokens": 826
+    }
+  },
+  "qwen25_lazykb": {
+    "isolated_2word": {
+      "overall_span_exact_acc": 14.0,
+      "low_style_density_acc": 14.06,
+      "medium_style_density_acc": 13.42,
+      "high_style_density_acc": 14.94
+    },
+    "local_window_pm2": {
+      "overall_span_exact_acc": 28.33,
+      "low_style_density_acc": 32.81,
+      "medium_style_density_acc": 28.19,
+      "high_style_density_acc": 25.29
+    },
+    "full_sentence_raw": {
+      "overall_span_exact_acc": 27.33,
+      "low_style_density_acc": 26.56,
+      "medium_style_density_acc": 26.17,
+      "high_style_density_acc": 29.89
+    },
+    "full_sentence_guarded": {
+      "overall_span_exact_acc": 25.33,
+      "low_style_density_acc": 25.0,
+      "medium_style_density_acc": 24.83,
+      "high_style_density_acc": 26.44
+    },
+    "full_sentence_metrics_raw": {
+      "num_sentences": 300,
+      "DP": 78.03,
+      "DR": 87.0,
+      "DF": 82.27,
+      "CP": 41.85,
+      "CR": 46.67,
+      "CF": 44.13,
+      "WordAcc": 91.62,
+      "DiacriticRecall": 91.07,
+      "ExactMatch": 21.33,
+      "SPR": 96.73,
+      "SPR_abbrev": 97.05,
+      "SPR_english": 94.76,
+      "SPR_entity": 100.0,
+      "OCR": 2.96,
+      "HallucinationRate": 5.33,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 669,
+      "total_protected_tokens": 826
+    },
+    "full_sentence_metrics_guarded": {
+      "num_sentences": 300,
+      "DP": 87.16,
+      "DR": 79.17,
+      "DF": 82.97,
+      "CP": 47.89,
+      "CR": 43.5,
+      "CF": 45.59,
+      "WordAcc": 92.66,
+      "DiacriticRecall": 91.98,
+      "ExactMatch": 21.0,
+      "SPR": 98.79,
+      "SPR_abbrev": 100.0,
+      "SPR_english": 94.76,
+      "SPR_entity": 100.0,
+      "OCR": 1.41,
+      "HallucinationRate": 0.0,
+      "total_tokens": 5574,
+      "total_true_errors": 600,
+      "total_flagged_errors": 545,
+      "total_protected_tokens": 826
+    }
+  }
+}

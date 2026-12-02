@@ -1,0 +1,1000 @@
+{"noisy": "giảng viên rất tận tâm trong việc truyền đạt nội dunh môn học .", "clean": "giảng viên rất tận tâm trong việc truyền đạt nội dung môn học .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giảng viên rất tận tâm t4ong vệic giảng dạy.", "clean": "giảng viên rất tận tâm trong việc giảng dạy.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "hệ quá, minht 5tr vânz cos ck, giờ thì mfinh k lương l8ôn rồi", "clean": "hên quá, mình 5tr vẫn có ck, giờ thì mình k lương luôn rồi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "t hhấy chipu ổn mà =))", "clean": "t thấy chipu ổn mà =))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "phương pháp dảng dạy tạo hưngs thú cho học sinh.", "clean": "phương pháp giảng dạy tạo hứng thú cho học sinh.", "source": "uit_vsfc_orthographic"}
+{"noisy": "thậg suwj rất hài lòng .", "clean": "thật sự rất hài lòng .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giang viên giảng day cu thể dua ra vi du minh hoa giup sinh viên de tiep thu bai.", "clean": "giảng viên giảng dạy cụ thể đưa ra ví dụ minh họa giúp sinh viên dễ tiếp thu bài.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Đa số khi ăn thì sẽ có vài chai Coca, Sting trên bàn.", "clean": "Đa số khi ăn thì sẽ có vài chai Coca, Sting trên bàn.", "source": "victsd_orthographic"}
+{"noisy": "viết dduocwj một so6q kỹ năng.", "clean": "biết được một số kỹ năng.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "t muốn ăn măng cụt chín", "clean": "t muốn ăn măng cụt chín", "source": "vilexnorm_identity"}
+{"noisy": "nội dunv bài biang không thực uswj hấp dẫn.", "clean": "nội dung bài giảng không thực sự hấp dẫn.", "source": "uit_vsfc_multifault"}
+{"noisy": "thầy dạy rất hsy, tận tình.", "clean": "thầy dạy rất hay, tận tình.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nhớ amh chở em về qn ko", "clean": "nhớ anh chở em về qn ko", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "phần thi nghe, nhà trường bên trang bị hệ thoonsg loa cho ốtt, chứ máy casêtt maays bạn ngooic ở cuối kớp không nghe dc gì cả quá nhỏ ồn.", "clean": "phần thi nghe, nhà trường nên trang bị hệ thống loa cho tốt, chứ máy cassette mấy bạn ngồi ở cuối lớp không nghe dc gì cả quá nhỏ ồn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "cảm ơn mọi người rất nhiều ạ", "clean": "cảm ơn mọi người rất nhiều ạ", "source": "contrastive_keep"}
+{"noisy": "o nha t, ăn ma boi bo me de t con chhi cho chj o day la than", "clean": "ở nhà t, ăn mà bới bố mẹ đẻ t còn chửi cho chứ ở đấy là than", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "thya đổi đề cương môn học cho phù hợp với tình hìnu thực tế hiện nay, cõ thể áp dụng, liên heej với thực tế.", "clean": "thay đổi đề cương môn học cho phù hợp với tình hình thực tế hiện nay, có thể áp dụng, liên hệ với thực tế.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nuz r cringe tu ouc moi ra den gi van cringe", "clean": "nữa r cringe từ lúc mới ra đến giờ vẫn cringe", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "11 tủi giờ đang lớp 5 nhỉ", "clean": "11 tủi giờ đang lớp 5 nhỉ", "source": "vilexnorm_identity"}
+{"noisy": "Mat cham dan ; cho ngay tra Pen mat tươi han !!!", "clean": "Mặt chầm dầm ; cho ngay trái Pen mặt tươi hẳn !!!", "source": "victsd_lazy_unaccented"}
+{"noisy": "co rất tận tình với sinh viên.", "clean": "cô rất tận tình với sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "May ma asu ln moi chuyen roofi chuyn trouwngf roi", "clean": "May mà sau lên nói chuyện rồi chuyển trường rồi", "source": "victsd_multifault"}
+{"noisy": "phương pháp dạy chưa hợp lý.", "clean": "phương pháp dạy chưa hợp lý.", "source": "uit_vsfc_identity"}
+{"noisy": "hyớng niộ gkê nhat gkee", "clean": "hướng nội gkee nhát gkeee", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "nâng cấp chất lượng máy chiếu .", "clean": "nâng cấp chất lượng máy chiếu .", "source": "uit_vsfc_identity"}
+{"noisy": "Khả năng sống sosy của các fon bóa con không đ77ợc cao.", "clean": "Khả năng sống sót của các con báo con không được cao.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ấly vợ thôi hnưng đừng sinh con, 20tr hãy ngĩh đến việc đó", "clean": "lấy vợ thôi nhưng đừng sinh con, 20tr hãy nghĩ đến việc đó", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "những caqu chuyện thầy kể dp thầy tair qua lảm em raast thicsh.", "clean": "những câu chuyện thầy kể do thầy trải qua làm em rất thích.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "t sẽ rágn kiếm 1 bé to hown thế nàh tặng sn m", "clean": "t sẽ ráng kiếm 1 bé to hơn thế này tặng sn m", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "nên thực hanhf nhungwz thứ dễ tiếp thi àbi học ly thuyết trước đó , và cos cuộc thi cộng đểim chp nhữn ai làm thê bài ta6p5 hoặc chương trìnn .", "clean": "nên thực hành những thứ dễ tiếp thu bài học lý thuyết trước đó , và có cuộc thi cộng điểm cho những ai làm thêm bài tập hoặc chương trình .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Họ mua cjạy dịch vu ế quá bán laij đày kìa.", "clean": "Họ mua chạy dịch vụ ế quá bán lại đày kìa.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "xinh qa cara", "clean": "xinh quá cara", "source": "victsd_lazy_unaccented"}
+{"noisy": "lớp ồn thì kêu có sao đâu tr", "clean": "lớp ồn thì kêu có sao đâu tr", "source": "vilexnorm_identity"}
+{"noisy": "khôm đc nghi he kieu", "clean": "khôm đc nghỉ hè kiểu", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "3 tỹ ban nên chọn mua nhà rồi tro thuê lại sau lày lếu lên giá thì bán ( vừa co1 nãi vốn vừa có dòng tiền) .", "clean": "3 tỷ bạn nên chọn mua nhà rồi cho thuê lại sau này nếu lên giá thì bán ( vừa có lãi vốn vừa có dòng tiền) .", "source": "victsd_orthographic"}
+{"noisy": "theo kich ba thi c mik lech ca kich ban", "clean": "theo kịch bản thì c mik lệch cả kịch bản", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Noi không chung cây cau ay la do ufo tao ra de to su liên lac giua cac thiên ha day", "clean": "Nói không chừng cây cầu ấy là do ufo tạo ra để tạo sự liên lạc giữa các thiên hà đấy", "source": "victsd_lazy_unaccented"}
+{"noisy": "qua trinj giang day con hơi nhanh.", "clean": "quá trình giảng dạy còn hơi nhanh.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "tận tâm giúp đỡ học sinh, giải đáp thắc mắc.", "clean": "tận tâm giúp đỡ học sinh, giải đáp thắc mắc.", "source": "uit_vsfc_identity"}
+{"noisy": "newn phân bo? thời gian ợhp lý h0wn.", "clean": "nên phân bổ thời gian hợp lý hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "hôm nay có tin j mới hơn bth à", "clean": "hôm nay có tin j mới hơn bth à", "source": "contrastive_keep"}
+{"noisy": "Như vẻ rồng vậy, đâu ai lói được là không giống", "clean": "Như vẽ rồng vậy, đâu ai nói được là không giống", "source": "victsd_orthographic"}
+{"noisy": "nội dung thực hành phù hwọp vs lsy thứyet đã học!", "clean": "nội dung thực hành phù hợp vs lý thuyết đã học!", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "bi m keiems đc 1 tr ddaafu tieen ki tham tia danh 3-10 , 11-18 vfa sau là nhwungx lần ăn l liên thc", "clean": "bố m kiếm đc 1 tr đầu tiên khi tham gia đánh 3-10 , 11-18 và sau là những lần ăn l liên tục", "source": "vilexnorm_multifault"}
+{"noisy": "tài lieu xua môn này qua it .", "clean": "tài liệu của môn này quá ít .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy dạy không hiệu quả.", "clean": "thầy dạy không hiệu quả.", "source": "uit_vsfc_identity"}
+{"noisy": "ấn độ chưa bak h lm t thất vọng", "clean": "ấn độ chưa bao h lm t thất vọng", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thôi mnh cam băng dong nhao di", "clean": "thôi mình cầm băng đóng nhao đi", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Khoro thân con, sua alanf này thì gia đình cjac esx không hao giofw nói dduwocj caj \"Con cho nqy ons hin almws, no chỉ sura người alj thôi\".", "clean": "Khổ thân con, sau lần này thì gia đình chắc sẽ không bao giờ nói được câu \"Con chó này nó hiền lắm, no chỉ sủa người lạ thôi\".", "source": "victsd_multifault"}
+{"noisy": "dọn ddoof đi elj di má đụng ddaau tse ddos", "clean": "dọn đồ đi lẹ đi má đụng đâu té đó", "source": "vilexnorm_multifault"}
+{"noisy": "nên sử dụng cáhc chuyền đạt khác đễ thu hút sinh viên hơn.", "clean": "nên sử dụng cách truyền đạt khác để thu hút sinh viên hơn.", "source": "uit_vsfc_orthographic"}
+{"noisy": "còn làm ít bài tập.", "clean": "còn làm ít bài tập.", "source": "uit_vsfc_identity"}
+{"noisy": "rồi mau moost thi mình asp dụng nha", "clean": "rồi mai mốt thi mình áp dụng nha", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "à t vừa gửi lại bản báo cáo để hoàn thành task đúng hạn deadline", "clean": "à t vừa gửi lại bản báo cáo để hoàn thành task đúng hạn deadline", "source": "short_chat_identity"}
+{"noisy": "Thôi xont rooif, omotj ổ dicn tại Nhà.Trắng.", "clean": "Thôi xong rồi, một ổ dịch tại Nhà.Trắng.", "source": "victsd_multifault"}
+{"noisy": "lat nua tui ko mo duoc thư muc chia se wao nhin ket qa cai thien ro ret luôn", "clean": "lát nữa tui ko mở được thư mục chia sẻ wao nhìn kết quả cải thiện rõ rệt luôn", "source": "short_chat_lazy_unaccented"}
+{"noisy": "khó thở nhưng kh ngáy", "clean": "khó thở nhưng kh ngáy", "source": "vilexnorm_identity"}
+{"noisy": "t đang xem lại phần iphone của dự án này", "clean": "t đang xem lại phần iphone của dự án này", "source": "en_codeswitch_identity"}
+{"noisy": "troi sang chưa de dậy ăn doi wa", "clean": "trời sáng chưa để dậy ăn đói wa", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Nhung huyndai i10 my cihr cso 1.2 cn fadil la 1.5 chwy sướng hnow nhieuef vfa niheeuf kuhyeens mi hơn i10 ney bạn trả gkp", "clean": "Nhưng huyndai i10 máy chỉ có 1.2 còn fadil là 1.5 chạy sướng hơn nhiều và nhiều khuyến mãi hơn i10 nếu bạn trả góp", "source": "victsd_multifault"}
+{"noisy": "Mình khoonr đồng ý với lời khai của Long, thậm chí vieecj mje nuôi để chùm chòa khoá trên bafn ểđ Long tudj ý lấy cũhg ko đáng tin cậy.", "clean": "Mình không đồng ý với lời khai của Long, thậm chí việc mẹ nuôi để chùm chìa khoá trên bàn để Long tự ý lấy cũng ko đáng tin cậy.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "mzy là xe máy chứ oto đi trước thì cuk đj", "clean": "may là xe máy chứ oto đi trước thì cụ đi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "lên vauwf hco goc ly thuyet va cjo thực hanfh.", "clean": "lên vừa cho học lý thuyết vừa cho thực hành.", "source": "uit_vsfc_multifault"}
+{"noisy": "giảng viên tận tâm vs sinh viên.", "clean": "giảng viên tận tâm vs sinh viên.", "source": "uit_vsfc_identity"}
+{"noisy": "đúng nhớ cảm giác đi concert quá à", "clean": "đúng nhớ cảm giác đi concert quá à", "source": "vilexnorm_identity"}
+{"noisy": "Vieecu trồng cqay bỏa veje rungwd nên đặt lên hàng 7wu têin", "clean": "Việc trồng cây bảo vệ rừng nên đặt lên hàng ưu tiên", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Tu công dn thu deu o mot dang cap khac, Thiago ra di không lam xuy chuyen teo nao.", "clean": "Từ công đến thủ đều ở một đẳng cấp khác, Thiago ra đi không làm xuy chuyển tẹo nào.", "source": "victsd_lazy_unaccented"}
+{"noisy": "thầy dạy dất lhiệt tình , khi dạt thầy nuôn đi tới từng sinh viên để hướng dẫn .", "clean": "thầy dạy rất nhiệt tình , khi dạy thầy luôn đi tới từng sinh viên để hướng dẫn .", "source": "uit_vsfc_orthographic"}
+{"noisy": "ratsss hài lòng veff giảng viên wzjwz321.", "clean": "rất hài lòng về giảng viên wzjwz321.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Ngừoi Mỹ sẽ thua !!!", "clean": "Người Mỹ sẽ thua !!!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "en xni oloix nhưng đó là su that.", "clean": "em xin lỗi nhưng đó là sự thật.", "source": "uit_vsfc_multifault"}
+{"noisy": "Tiểu Vy xinh ddpej nhất!", "clean": "Tiểu Vy xinh đẹp nhất!", "source": "victsd_multifault"}
+{"noisy": "m thấy proẹct moi này du2ng on hơn bth ko", "clean": "m thấy project mới này dùng ổn hơn bth ko", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "hc ngu vừa lười coi thần số hc lm nên chuyện", "clean": "hc ngu vừa lười coi thần số hc lm nên chuyện", "source": "vilexnorm_identity"}
+{"noisy": "Rui ro ti k bao hio biet trc duoc, còn neu mai msn suông se thi coi như dc 1 khoang hưu.", "clean": "Rủi ro thì k bao giờ biết trc được, còn nếu mai mắn suông sẻ thì coi như dc 1 khoảng hưu.", "source": "victsd_lazy_unaccented"}
+{"noisy": "tối nạ ông tài xe sẽ đem luật su3 qua nhwf ad vf live tream khóc lóc cô ai lòi trĩ", "clean": "tối nay ông tài xế sẽ đem luật sư qua nhà ad và live tream khóc lóc coi ai lòi trĩ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giải thích chi tếit bìa hoc5 hơn.", "clean": "giải thích chi tiết bài học hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sdau thôi rồi...kkkk", "clean": "đau thôi rồi...kkkk", "source": "victsd_mixed_bidirectional"}
+{"noisy": "I10 keg ho chạy dich vu, tiet kiem ma hieu năng tkt.", "clean": "I10 kết hợp chạy dịch vụ, tiết kiệm mà hiệu năng tốt.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Da xinh lai con dien hay", "clean": "Đã xinh lại còn diễn hay", "source": "victsd_lazy_unaccented"}
+{"noisy": "that ra tui chưa thay thông bao lich hoc bu truc khi chay ban test trên sêvr", "clean": "thật ra tui chưa thấy thông báo lịch học bù trước khi chạy bản test trên server", "source": "short_chat_lazy_unaccented"}
+{"noisy": "đi đâu ng lớn cũng muốn nựng", "clean": "đi đâu ng lớn cũng muốn nựng", "source": "vilexnorm_identity"}
+{"noisy": "cty tôi k lam t7 nên thant ra nghi 4 ngay nhé", "clean": "cty tôi k làm t7 nên thành ra nghỉ 4 ngày nhé", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Dau phai cuoi bang luc nao cung te!", "clean": "Đâu phải cuối bảng lúc nào cũng tệ!", "source": "victsd_lazy_unaccented"}
+{"noisy": "thường đoạn mạng , tiếc thương cho amh và anh Paul Walker !!!", "clean": "thường đoạn mạng , tiếc thương cho anh và anh Paul Walker !!!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Dong HLV trưởng :)) như mt tro dua .", "clean": "Đồng HLV trưởng :)) như một trò đùa .", "source": "victsd_lazy_unaccented"}
+{"noisy": "a này đpẹ trai quá", "clean": "a này đẹp trai quá", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "kona fa seltos 2 bản thấp nhat cheehn nahu 10 chai hnungw kona may 2.0 hnow hn 1.4 ,e can chọn kona.Tại nhà e dadng chay Kona mà", "clean": "kona và seltos 2 bản thấp nhất chênh nhau 10 chai nhưng kona máy 2.0 hơn hẳn 1.4 ,e vẫn chọn kona.Tại nhà e đang chạy Kona mà", "source": "victsd_multifault"}
+{"noisy": "lấy phú bà r bo nuôi thêm chục e ko vậy dc nhờ", "clean": "lấy phú bà r bao nuôi thêm chục e ko vậy dc nhờ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "em hài nòng lhất là thái độ giảng dạy của thầy rất lhiệt tình.", "clean": "em hài lòng nhất là thái độ giảng dạy của thầy rất nhiệt tình.", "source": "uit_vsfc_orthographic"}
+{"noisy": "giảng viên nhiệt tinhv, tận âtm với cnôg việc, slide dễ hiểu, hoạt đông học tập sôi nổi.", "clean": "giảng viên nhiệt tình, tận tâm với công việc, slide dễ hiểu, hoạt động học tập sôi nổi.", "source": "uit_vsfc_orthographic"}
+{"noisy": "học hỏi đi anh bạn", "clean": "học hỏi đi anh bạn", "source": "vilexnorm_identity"}
+{"noisy": "Nơi bắt đầu sớm lfa Trung Quốc thì nơi kết thucs smớ cũng rất có thể lfa Trung Quốc.", "clean": "Nơi bắt đầu sớm là Trung Quốc thì nơi kết thúc sớm cũng rất có thể là Trung Quốc.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "giảng viên nên cho xinh viên lựa chọn ccác nền tang để phát tiênr game chứ kho0ng nhất thieest phải chọn nền tản directx treen c.", "clean": "giảng viên nên cho sinh viên lựa chọn các nền tảng để phát triển game chứ không nhất thiết phải chọn nền tảng directx trên c.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Thương con quá!", "clean": "Thương con quá!", "source": "victsd_orthographic"}
+{"noisy": "phim nay manh , manh ai nay ngum =)))))))", "clean": "phim này mạnh , mạnh ai nấy ngủm =)))))))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "giao viên day tân tâm, nhieg tinh, dễ hiểu.", "clean": "giáo viên dạy tân tâm, nhiệt tình, dễ hiểu.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy rất vui tính, dạy dễ hiểu.", "clean": "thầy rất vui tính, dạy dễ hiểu.", "source": "uit_vsfc_identity"}
+{"noisy": "thầy chk thói han dêadlin không hopjw lyq .", "clean": "thầy cho thời hạn deadline không hợp lý .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "khi k còn nghe tiếng địt mẹ biết bố m là ai không là tôi biết tết đã về với saigon:)))", "clean": "khi k còn nghe tiếng địt mẹ biết bố m là ai không là tôi biết tết đã về với saigon:)))", "source": "vilexnorm_identity"}
+{"noisy": "khoirr li lượg kh đủ soonsg luôn", "clean": "khỏi lo lương kh đủ sống luôn", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Thức uống cos đường raast cơ hại cho sức khoer.", "clean": "Thức uống có đường rất có hại cho sức khoẻ.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hang cak trang thietes b8 học tập.", "clean": "nâng cao trang thiết bị học tập.", "source": "uit_vsfc_multifault"}
+{"noisy": "ưao kết quả chạy nhanh bất ngờ luôn", "clean": "wao kết quả chạy nhanh bất ngờ luôn", "source": "contrastive_fix"}
+{"noisy": "uong it nma moi lan uong no p nn", "clean": "uống ít nma mỗi lần uống nó p nn", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "E nqy nam tan 83 tieng la cuc ki ban linh va gan da.", "clean": "E này nằm tận 83 tiếng là cực kì bản lĩnh và gan dạ.", "source": "victsd_lazy_unaccented"}
+{"noisy": "giảng viên dm boar giờ lên lop , day ykx càng vs rat re hiểu .", "clean": "giảng viên đảm bảo giờ lên lớp , dạy kỹ càng và rất dễ hiểu .", "source": "uit_vsfc_multifault"}
+{"noisy": "Gòp đươcj 3 tỹ trong chừng đó thời gian mà không mua đtấ từ lúc góp đc vài tỹ thj2 thật khos hiểu...", "clean": "Góp được 3 tỷ trong chừng đó thời gian mà không mua đất từ lúc góp đc vài tỷ thì thật khó hiểu...", "source": "victsd_orthographic"}
+{"noisy": "thầy heienr ds hciuj, thoai mai, vki tih.", "clean": "thầy hiển dễ chịu, thoải mái, vui tính.", "source": "uit_vsfc_multifault"}
+{"noisy": "Việc này tuy đơn dản lhưng có thể dúp cứu mạng trong lúc cần thiết.", "clean": "Việc này tuy đơn giản nhưng có thể giúp cứu mạng trong lúc cần thiết.", "source": "victsd_orthographic"}
+{"noisy": "biet vay sang lm y ri vay", "clean": "biết vậy sáng làm y ri vầy", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Càng caig czsch chi? thêm nặng ne, có hiệu qua? gì.", "clean": "Càng cải cách chỉ thêm nặng nề, có hiệu quả gì.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hôm nay mik cần cập nhật lại danh sách thành viên để kịp gửi feedback cho leader", "clean": "hôm nay mik cần cập nhật lại danh sách thành viên để kịp gửi feedback cho leader", "source": "short_chat_identity"}
+{"noisy": "màng tin nhansss 5a trình báo công an thôi banj, trình báo rõ ràng sự viec, côg an gọi đôii êbn rz giải quyeets, chưd gặp riêng nch nó nổi điên l6en thì mình thiệt thaah thôi b", "clean": "mang tin nhắn ra trình báo công an thôi bạn, trình báo rõ ràng sự việc, công an gọi đôi bên ra giải quyết, chứ gặp riêng nch nó nổi điên lên thì mình thiệt thân thôi b", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "rao giá vay noi lừa duoc chu", "clean": "rao giá vậy mới lừa được chứ", "source": "victsd_lazy_unaccented"}
+{"noisy": "thayff chỉ hưnớg dẫn cádh làm bài mặc dì sinh viên ko hiểu bản chát của vaans đề.", "clean": "thầy chỉ hướng dẫn cách làm bài mặc dù sinh viên ko hiểu bản chất của vấn đề.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nh0 kiem tra tokens truoc gio họp nha", "clean": "nhớ kiểm tra tokens trước giờ họp nha", "source": "en_codeswitch_lazy_unaccented"}
+{"noisy": "z ddos mag bảo hăm có ak", "clean": "z đó mà bảo hăm có ai", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "xl vì không xài tosp tóp =)))))))", "clean": "xl vì không xài tóp tóp =)))))))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "một ông gố tuyệt vời, hcúc anh và con anh co1 nhieufff sưcq hkỏe", "clean": "một ông bố tuyệt vời, chúc anh và con anh có nhiều sức khỏe", "source": "victsd_mixed_bidirectional"}
+{"noisy": "May mà có Lionel messi níu kéo lạiSi : 6 qbv, 6 giày vàng, 34 danh hiệuRo: 5 qbv, 4 giày vàng, 30 danh hiệuKL.", "clean": "May mà có Lionel messi níu kéo lạiSi : 6 qbv, 6 giày vàng, 34 danh hiệuRo: 5 qbv, 4 giày vàng, 30 danh hiệuKL.", "source": "victsd_identity"}
+{"noisy": "nên thlng nhat lai noi dung môn hoc so voi cach thi cua phong dao tao.", "clean": "nên thống nhất lại nội dung môn học so với cách thi của phòng đào tạo.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy dảng dạy tận tình!", "clean": "thầy giảng dạy tận tình!", "source": "uit_vsfc_orthographic"}
+{"noisy": "nhiet tinh, giant de hieu, de thương.", "clean": "nhiệt tình, giảng dễ hiểu, dễ thương.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "giáo vièn giảng dajy trực quan deez hiểu.", "clean": "giáo viên giảng dạy trực quan dễ hiểu.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "no nhìn mẹ no vs ánh mắt ko thể triu mến hơn =))))", "clean": "nó nhìn mẹ nó vs ánh mắt ko thể trìu mến hơn =))))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thầy giảng bài hay, hài hước.", "clean": "thầy giảng bài hay, hài hước.", "source": "uit_vsfc_identity"}
+{"noisy": "nhìu khi teo tuog con meo nó biet noi that a", "clean": "nhìu khi teo tưởng con mèo nó biết nói thật ạ", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Cái thời minhf đi hocj (mình 8x đời đầu), bữa nào ko hocj là nhkws bạn nhớ truongwr, bữa nào lỡ bji ốm yay nhà có việc pải nghỉ lag khóc lên khosc xuống đòi đi học.", "clean": "Cái thời mình đi học (mình 8x đời đầu), bữa nào ko học là nhớ bạn nhớ trường, bữa nào lỡ bị ốm hay nhà có việc phải nghỉ là khóc lên khóc xuống đòi đi học.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Tuwf từ rooif quen à!", "clean": "Từ từ rồi quen à!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "trên đây là ý kiến về các vấn đề em nhận ra sau khi học.", "clean": "trên đây là ý kiến về các vấn đề em nhận ra sau khi học.", "source": "uit_vsfc_identity"}
+{"noisy": "ngày xưa hồi nhỏ đi hc ko có cặp xacy phiar đựng bawgnf t7i cám con xo.", "clean": "ngày xưa hồi nhỏ đi học ko có cặp xách phải đựng bằng túi cám con cò.", "source": "vilexnorm_multifault"}
+{"noisy": "hahhhâh , có ly1 , giờ ccứ ráng kie6m1 thâtn nhềiu tiền d9i , bằng mọi cách hằng mọi giá kiêu gì ko cso phi công tậht là trẻ iu mìhn", "clean": "hâhhhaah , có lý , giờ cứ ráng kiếm thật nhiều tiền đi , bằng mọi cách bằng mọi giá kiểu gì ko có phi công thật là trẻ iu mình", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "cô dạy slide ný thuếyt hơi nhanh.", "clean": "cô dạy slide lý thuyết hơi nhanh.", "source": "uit_vsfc_orthographic"}
+{"noisy": "muốn tgia thi` lmà tnao ạ", "clean": "muốn tgia thì làm tnao ạ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "bênh vk trước mọi chuyện tính sau", "clean": "bênh vk trước mọi chuyện tính sau", "source": "vilexnorm_identity"}
+{"noisy": "bình tĩnh nha b oiw", "clean": "bình tĩnh nha b ơi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Cảm ơn !Những con người tuyệt vời.", "clean": "Cảm ơn !Những con người tuyệt vời.", "source": "victsd_identity"}
+{"noisy": "ê nhoms mình đang đợi phản ồhi twù khach hàng sau ihi rêviư lại toàn bộ code", "clean": "ê nhóm mình đang đợi phản hồi từ khách hàng sau khi review lại toàn bộ code", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "mong thầy giảng bài oy ohwn .", "clean": "mong thầy giảng bài kỹ hơn .", "source": "uit_vsfc_multifault"}
+{"noisy": "Chính quyền cấp xã mời người cha bất nhân lên ký giấy acm kết rồi cho về đẻ đứa bé bị bạo hành tiếp.", "clean": "Chính quyền cấp xã mời người cha bất nhân lên ký giấy cam kết rồi cho về để đứa bé bị bạo hành tiếp.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Với 400tr yieenj có theo em basc nnê chọn Soluto bản MT tiệu chuẩn.", "clean": "Với 400tr hiện có theo em bác nên chọn Soluto bản MT tiêu chuẩn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "chị ấy ko mi nho , nhungw cũng chỉ bằng nửa vk e", "clean": "chị ấy ko mi nhon , nhưng cũng chỉ bằng nửa vk e", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "có nhiều baie tập củng cố.", "clean": "có nhiều bài tập củng cố.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Quy định từ 3 đến 10 năm tù; làm chết 02 người, không có giấy phép lái xe, không thành khẩn khai báo...", "clean": "Quy định từ 3 đến 10 năm tù; làm chết 02 người, không có giấy phép lái xe, không thành khẩn khai báo...", "source": "victsd_identity"}
+{"noisy": "dau tư cac thiet bi cho sinh viên muon, như den thpai android, windows phone.", "clean": "đầu tư các thiết bị cho sinh viên mượn, như điện thoại android, windows phone.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Thei hướng đi dưu kinế, bão sẽ vao đà nẵng.", "clean": "Theo hướng đi dự kiến, bão sẽ vào đà nẵng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thầy khoong nên cho code trước mà nên để sibh viên tự làm, như vậy sinh vieeh ses nhớ lâ7 hơn.", "clean": "thầy không nên cho code trước mà nên để sinh viên tự làm, như vậy sinh viên sẽ nhớ lâu hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy nhiệt tinhf, dúp đở xinh viên hiệu quã.", "clean": "thầy nhiệt tình, giúp đỡ sinh viên hiệu quả.", "source": "uit_vsfc_orthographic"}
+{"noisy": "em nhà ngta lạ quqs", "clean": "em nhà ngta lạ quá", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "jghe nó8 ng chị thichss coi phim chuẽa lành s9o62 đó", "clean": "nghe nói ng chị thích coi phim chữa lành đồ đó", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thiếu nghiêm túc trong học tập .", "clean": "thiếu nghiêm túc trong học tập .", "source": "uit_vsfc_identity"}
+{"noisy": "cô hay trao đổi với lớp.", "clean": "cô hay trao đổi với lớp.", "source": "uit_vsfc_identity"}
+{"noisy": "rất hài lòng về hlat5 độgn của giảng viêh.", "clean": "rất hài lòng về hoạt động của giảng viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thaayt khá vui vẻ và nhiệt tình.", "clean": "thầy khá vui vẻ và nhiệt tình.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tằn cân chỉ thể hệin là a đã được vợ lấy thoii :)))))", "clean": "tăng cân chỉ thể hiện là a đã được vợ lấy thôi :)))))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Bão gfi mà trong miền tây nắng quá vậy?", "clean": "Bão gì mà trong miền tây nắng quá vậy?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "quá dễ dan đến buoonf ngurr.", "clean": "quá dễ dẫn đến buồn ngủ.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sự thân thiện và tận tình đối với học viên .", "clean": "sự thân thiện và tận tình đối với học viên .", "source": "uit_vsfc_identity"}
+{"noisy": "thầy dạy nhiệt tinhfff , đầu tư chl snih viên ddi tham quan thực tế .", "clean": "thầy dạy nhiệt tình , đầu tư cho sinh viên đi tham quan thực tế .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Trẳng bao giờ có chuyện chuyển đi rầm rộ đâu.", "clean": "Chẳng bao giờ có chuyện chuyển đi rầm rộ đâu.", "source": "victsd_orthographic"}
+{"noisy": "Mọi chuyện còn chưa chẵc cắhn khi Biden trong diện F1", "clean": "Mọi chuyện còn chưa chắc chắn khi Biden trong diện F1", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Go m9i hieu về beenjh hội chứng toc may.", "clean": "Giờ mới hiểu về bệnh hội chứng tóc mây.", "source": "victsd_multifault"}
+{"noisy": "thu mua Chó của bọn trộm Chó nayff bán luoon!", "clean": "thu mua Chó của bọn trộm Chó này bán luôn!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "đi chễ dờ và lố thời gian và ko theo khung giờ chong thời khóa biểu .", "clean": "đi trễ giờ và lố thời gian và ko theo khung giờ trong thời khóa biểu .", "source": "uit_vsfc_orthographic"}
+{"noisy": "giáo viên nghỉ quá nhiều, việc học bù cũng phức tạp, vì trùng giờ với lớp học bù khác, cần giảng dạy đầy đủ hơn.", "clean": "giáo viên nghỉ quá nhiều, việc học bù cũng phức tạp, vì trùng giờ với lớp học bù khác, cần giảng dạy đầy đủ hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "nen đuâ những giảng viêb có kihn nghiệm cayj thực hanfh.", "clean": "nên đưa những giảng viên có kinh nghiệm dạy thực hành.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Giong Nole thế!:)", "clean": "Giống Nole thế!:)", "source": "victsd_lazy_unaccented"}
+{"noisy": "msy quá lương 5 tr", "clean": "may quá lương 5 tr", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "nua tháo ra dung cười quài nha", "clean": "nữa tháo ra đừng cười quài nha", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "chưa lấy nhưng tăng sương sương chục ký chứ nhiu đâu", "clean": "chưa lấy nhưng tăng sương sương chục ký chứ nhiu đâu", "source": "vilexnorm_identity"}
+{"noisy": "ệh thống phòng máy còn nhiều vaash đề dôubledt chuột, bbàn phím hỏng, vdotv.", "clean": "hệ thống phòng máy còn nhiều vấn đề doubledot chuột, bàn phím hỏng, vdotv.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Huyền thộa thể duc dụng cụ tương laj của TQ, quốc gia vó0n dã mạnh hàgn đầu the6q giơie vể môn này.", "clean": "Huyền thoại thể dục dụng cụ tương lai của TQ, quốc gia vốn đã mạnh hàng đầu thế giới về môn này.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thaafy dy deex hiu, luob nhzc la8 kiej htucws cu ở mỗi tiet.", "clean": "thầy dạy dễ hiểu, luôn nhắc lại kiến thức cũ ở mỗi tiết.", "source": "uit_vsfc_multifault"}
+{"noisy": "lưong tháng cs 3 cù chắc t xosaa mẹ t9t1 tok hco r", "clean": "lương tháng có 3 củ chắc t xosaa mẹ tít tok cho r", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thường tro bài ta650 về lhà và lộp qua website kôn học.", "clean": "thường cho bài tập về nhà và nộp qua website môn học.", "source": "uit_vsfc_orthographic"}
+{"noisy": "cần tăny cường phaanf nghe nosi ơhn ddocj viết.", "clean": "cần tăng cường phần nghe nói hơn đọc viết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tối nay m có đi hocj thêm ko", "clean": "tối nay m có đi học thêm ko", "source": "contrastive_fix"}
+{"noisy": "Cần xử phạt nghiém", "clean": "Cần xử phạt nghiêm", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Ôi zpwì, cái gì cũng kbó.", "clean": "Ôi zời, cái gì cũng khó.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Việt Nam coso lên!", "clean": "Việt Nam cố lên!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "oco dqy hay hnungw hơi nhanu .", "clean": "cô dạy hay nhưng hơi nhanh .", "source": "uit_vsfc_multifault"}
+{"noisy": "dễ gay buồn ngủ .", "clean": "dễ gây buồn ngủ .", "source": "uit_vsfc_multifault"}
+{"noisy": "tạn tụy vowis sinh viên.", "clean": "tận tụy với sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Lẽ ra nên thi công từ tháng 3, lúc đang cách ly, đường vắng", "clean": "Lẽ ra nên thi công từ tháng 3, lúc đang cách ly, đường vắng", "source": "victsd_identity"}
+{"noisy": "Sap ko thả lại tuwj nhuên?", "clean": "Sao ko thả lại tự nhiên?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ko ấy mình chuyển 1ua gỏi vịt đi đc hem, cho ggà nos còn mọc lo0ng náh nữa chứ ăn rieeta nhu2 nayf thif cnf đâu", "clean": "ko ấy mình chuyển qua gỏi vịt đi đc hem, cho gà nó còn mọc lông nách nữa chứ ăn riết như này thì còn đâu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "caanf cung cấp đề cu7o7nh cih tiết của mnô hcọ khi bắt đầu học kỳ, hươngd dan~ vả cung cấp chp sinh viên taic lie6u4 về môn hocjjj được nhiều hơn, đầy đủ hơn.", "clean": "cần cung cấp đề cương chi tiết của môn học khi bắt đầu học kỳ, hướng dẫn và cung cấp cho sinh viên tài liệu về môn học được nhiều hơn, đầy đủ hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nhom mnh nho liem tra tin nhan nha", "clean": "nhóm mình nhớ kiểm tra tin nhắn nha", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Da thông bao ngưng su va neu lo co mua thi dem giao bop cho cơ quan y te gan hhat.", "clean": "Đã thông báo ngưng sử và nếu lỡ có mua thì đem giao nộp cho cơ quan y tế gần nhất.", "source": "victsd_lazy_unaccented"}
+{"noisy": "htề là ko biết zì nha", "clean": "thề là ko biết zì nha", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "vào lớp muộn, vho ra trễ.", "clean": "vào lớp muộn, cho ra trễ.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "đỉnh cao của tinh tế và sang trọng, chỉ có thể là các nhà mốt lâu đời ở châu âu", "clean": "đỉnh cao của tinh tế và sang trọng, chỉ có thể là các nhà mốt lâu đời ở châu âu", "source": "victsd_identity"}
+{"noisy": "giảng djay dễ hieurr, liny hoat5.", "clean": "giảng dạy dễ hiểu, linh hoạt.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "là những cầu thủ hay nhất lịch sử bóng đá.", "clean": "là những cầu thủ hay nhất lịch sử bóng đá.", "source": "victsd_identity"}
+{"noisy": "giáo viên tốt bụng, vui tính.", "clean": "giáo viên tốt bụng, vui tính.", "source": "uit_vsfc_orthographic"}
+{"noisy": "chúc mừng e oanh nhé , chúc e có thật nhiều sk để vượt qua những chặng đường tiếp theo", "clean": "chúc mừng e oanh nhé , chúc e có thật nhiều sk để vượt qua những chặng đường tiếp theo", "source": "vilexnorm_identity"}
+{"noisy": "7 hawngr đẳng thuwca đáng nhớ hãy để ý 2 câu cuối của ấmy bajn hc cấp 2 bwát buộc phải thuộc vì nó còn đi trên con dudờng c3 phía trc", "clean": "7 hằng đẳng thức đáng nhớ hãy để ý 2 câu cuối của mấy bạn hc cấp 2 bắt buộc phải thuộc vì nó còn đi trên con đường c3 phía trc", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "lên lớp đầy đủ, tận tình giảng dạy, quan tâm đến sinh viên.", "clean": "lên lớp đầy đủ, tận tình giảng dạy, quan tâm đến sinh viên.", "source": "uit_vsfc_identity"}
+{"noisy": "hiom nay nhóm mình ầcn cập nhật laii dnah sách thành viên rồi gửi thông báo lên phòng họp zôm", "clean": "hôm nay nhóm mình cần cập nhật lại danh sách thành viên rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "cô dạy raast nhiệt tình, giangr rất hay.", "clean": "cô dạy rất nhiệt tình, giảng rất hay.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Cacs banj làm công tác nảo vêk sự sốgn thai nhi thật tuyệt vời, mong các bạn suwsc khoer.", "clean": "Các bạn làm công tác bảo vệ sự sống thai nhi thật tuyệt vời, mong các bạn sức khỏe.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "con kia tha that dung dan khi bo cha noi nay.", "clean": "con kia thấy thật đúng đắn khi bỏ cha nội này.", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "em nghxi như vậy sẽ tipế 6hu baif tốt hơn vì đc tếip thu daafn dần , kts riồ thành nhiều dễ tipế thu hiwn là nihều roofk nhiều àv cuối cùng ko dduowjc gfi vif qusa nhiều .", "clean": "em nghĩ như vậy sẽ tiếp thu bài tốt hơn vì đc tiếp thu dần dần , ít rồi thành nhiều dễ tiếp thu hơn là nhiều rồi nhiều và cuối cùng ko được gì vì quá nhiều .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "mà làm vi twois lut cac bạn chê cp gehe zị", "clean": "mà làm gì tới lượt các bạn chê cp ghê zị", "source": "vilexnorm_multifault"}
+{"noisy": "qua ky ssu mng thaafy có thể tìm rq duoc mot pguong phpas dạy phù hp giúp bojn ej cảm tay hứng htus với mon học cua thầy.", "clean": "qua kỳ sau mong thầy có thể tìm ra được một phương pháp dạy phù hợp giúp bọn em cảm thấy hứng thú với môn học của thầy.", "source": "uit_vsfc_multifault"}
+{"noisy": "Chả ai chịu đeo khẩu trang ơni công cong nữa!", "clean": "Chả ai chịu đeo khẩu trang nơi công cộng nữa!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "sp nay giao nhanh ok lam shop oi", "clean": "sp này giao nhanh ok lắm shop ơi", "source": "contrastive_fix"}
+{"noisy": "thay day taj tâm .", "clean": "thầy dạy tận tâm .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "tay gia vờ bấm đt cười vì chuyện ttrong đt để mn xung quanh k cmả thấy mibhf bị điên :)))", "clean": "tay giả vờ bấm đt cười vì chuyện trong đt để mn xung quanh k cảm thấy mình bị điên :)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ếNu cyâ siồ nayf cheest đi, bạn sxe khôbg còn cơ hội ngắm nhin 1 cây sồi nsfo có tuổi đời đnế 300 nam nữa.", "clean": "Nếu cây sồi này chết đi, bạn sẽ không còn cơ hội ngắm nhìn 1 cây sồi nào có tuổi đời đến 300 năm nữa.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "đợi xíu vô môd đã:))", "clean": "đợi xíu vô mood đã:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "tuy nhiên ưỡ giw ôc giait nhièu bài tập hơn ở cuối kỳ.", "clean": "tuy nhiên ước gì cô giải nhiều bài tập hơn ở cuối kỳ.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "t đang xem lại phần voủche cũa dụ ná này", "clean": "t đang xem lại phần voucher của dự án này", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "gaingr dạy de hiểu , vi dụ truc qhan .", "clean": "giảng dạy dễ hiểu , ví dụ trực quan .", "source": "uit_vsfc_multifault"}
+{"noisy": "ann ngũ thêm đi em đi lay ck", "clean": "anh ngủ thêm đi em đi lấy ck", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "chắc hâidilo k đông d9a6u", "clean": "chắc haidilao k đông đâu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Quản lý tốt việc nhập cảnh nà ổn", "clean": "Quản lý tốt việc nhập cảnh là ổn", "source": "victsd_orthographic"}
+{"noisy": "Xin cảm won ạ !!!!.", "clean": "Xin cảm ơn ạ !!!!.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Ngày đầu tôi cũng rất mê LUX SA 2.0, nhìn cái bánh mập thích thế.", "clean": "Ngày đầu tôi cũng rất mê LUX SA 2.0, nhìn cái bánh mập thích thế.", "source": "victsd_identity"}
+{"noisy": "giao viên tạn tâm chỉ dạy, nhiẹt tình, giúp dod sinh vieen.", "clean": "giáo viên tận tâm chỉ dạy, nhiệt tình, giúp đỡ sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Thấy thật tuwj hào", "clean": "Thấy thật tự hào", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Chứ chưa dám nhgix dn sl hoognf", "clean": "Chứ chưa dám nghĩ đến sổ hồng", "source": "victsd_multifault"}
+{"noisy": "Vấn đề là giai đoạn này người US và thế giới cần gì thôi?", "clean": "Vấn đề là giai đoạn này người US và thế giới cần gì thôi?", "source": "victsd_identity"}
+{"noisy": "tan tâm nhiet tinh, giag giải cho sinh viên chưa hi3u ti mi.", "clean": "tận tâm nhiệt tình, giảng giải cho sinh viên chưa hiểu tỉ mỉ.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "môn học nayf kha1 nặng nhwung gio72 lên lớp rm thấy chưa hệiu qura, còn nhiều thoi gian trống.", "clean": "môn học này khá nặng nhưng giờ lên lớp em thấy chưa hiệu quả, còn nhiều thời gian trống.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "xin vía jêu đc 1 ng chở che ch0 minhf ngay cả trong giấc ngủ nv ạ huhu", "clean": "xin vía yêu đc 1 ng chở che cho mình ngay cả trong giấc ngủ nv ạ huhu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "đùi k quan trọng lắm", "clean": "đùi k quan trọng lắm", "source": "vilexnorm_identity"}
+{"noisy": "chị cúi hwoi ẩu dòi", "clean": "chị cúi hơi ẩu dòi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "vs lại tây ở trung mà ko bt vc tfung cấm sống ddam lfa tbua r", "clean": "vs lại tây ở trung mà ko bt vc trung cấm sống đam là thua r", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Xả được về miền tây cho bà con mình bớt khổ.", "clean": "Xả được về miền tây cho bà con mình bớt khổ.", "source": "victsd_identity"}
+{"noisy": "thôi bỏ cái ý định mở cửa đón khách quốc tế đi", "clean": "thôi bỏ cái ý định mở cửa đón khách quốc tế đi", "source": "victsd_identity"}
+{"noisy": "Tro chơi na cung co tap the, khi cả he tong di xuong thi 1 ca nhân tam thuong không thf kéo lên duoc.", "clean": "Trò chơi nào cũng có tập thể, khi cả hệ thống đi xuống thì 1 cá nhân tầm thường không thể kéo lên được.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Còn Đồng Khởi , Hàm nhgi binh2 thường lưnợg xe lưu thông rất nhiều lại cos nhiều đường cắt ngang thì quá bất t8ện.", "clean": "Còn Đồng Khởi , Hàm nghi bình thường lượng xe lưu thông rất nhiều lại có nhiều đường cắt ngang thì quá bất tiện.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Đến lúc mệt quá ko tat nước được lữa thì dùng lơm để chụp mò bắt cá.", "clean": "Đến lúc mệt quá ko tát nước được nữa thì dùng nơm để chụp mò bắt cá.", "source": "victsd_orthographic"}
+{"noisy": "chiều jay nhớ gửi sdk cho anh trưởng nhosm nhé", "clean": "chiều nay nhớ gửi sdk cho anh trưởng nhóm nhé", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "hnao cũng cơm chqn nước mắt:))", "clean": "hnao cũng cơm chan nước mắt:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Dù sap chăng nữa thù smatphỏne ( điện thoại thông minh ) vấn chính là bnr thu nhỏ một chiếc máy tusnh cso keetw nố internet.", "clean": "Dù sao chăng nữa thì smartphone ( điện thoại thông minh ) vẫn chính là bản thu nhỏ một chiếc máy tính có kết nối internet.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ko học báo chí cungxx uoongr lắm ak", "clean": "ko học báo chí cũng uổng lắm ak", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "b nghi dep là đc gòi", "clean": "b nghĩ đẹp là đc gòi", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "thầy giảng raats dễ hiểu, ngăn gọn, xúc tkch1, coq oon taajp cho sinh viên.", "clean": "thầy giảng rất dễ hiểu, ngắn gọn, xúc tích, có ôn tập cho sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "mong thầy quan tam học trò của minhff hơn nữa!", "clean": "mong thầy quan tâm học trò của mình hơn nữa!", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "cô dqy hay de hiểu.", "clean": "cô dạy hay dế hiểu.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "dề trang điểm cho tui bà ưi", "clean": "dề trang điểm cho tui bà ưi", "source": "vilexnorm_identity"}
+{"noisy": "đòi mà thaamj thò thaajm thụt car ngày ko dáám nt nè , rồi mượn người ta cũng ko dams nè .", "clean": "đòi mà thậm thò thậm thụt cả ngày ko dám nt nè , rồi mượn người ta cũng ko dám nè .", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ma tao bi me tao chui quài luôn a “ me may di la tin ngta chu tao kiu kay di muon hay di xin ngta dau ma may k dam di “ khók x100 lan", "clean": "má tao bị mẹ tao chửi quài luôn á “ mẹ mày đi lấy tiền ngta chứ tao kiu mày đi mượn hay đi xin ngta đâu mà mày k đám đi “ khók x100 lần", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "nỗ lcự của e làm cảm ddoongj bao nưgời", "clean": "nỗ lực của e làm cảm động bao người", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "nếu ocs theem nhiey ví dụ trong slide cho bn em deex ôn bi hn lfa tujw tìm kieesm lc quen.", "clean": "nếu có thêm nhiều ví dụ trong slide cho bọn em dễ ôn bài hơn là tự tìm kiếm lúc quên.", "source": "uit_vsfc_multifault"}
+{"noisy": "hai con luôh mới sợ", "clean": "hai con luôn mới sợ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "đây ck mh sau khj lấy được mh", "clean": "đây ck mh sau khi lấy được mh", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Bánh hình con vat kia goi la banh bao, goi bánh trung thu nghe ko hieu noi", "clean": "Bánh hình con vật kia gọi là bánh bao, gọi bánh trung thu nghe ko hiểu nổi", "source": "victsd_lazy_unaccented"}
+{"noisy": "giang viên nhiet tinh, vui ve.", "clean": "giảng viên nhiệt tình, vui vẻ.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "chi vo tui đang nam 1 dong la \" day la cgai pon nha em \" roi xuong :)))", "clean": "chỉ vào tui đang nằm 1 đống là \" đây là cgai lớn nhà em \" rồi xuống :)))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "hoom nay troiwf mưa to quas", "clean": "hôm nay trời mưa to quá", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "cách giảng dạy thoải mái, dễ tiếp thu.", "clean": "cách giảng dạy thoải mái, dễ tiếp thu.", "source": "uit_vsfc_identity"}
+{"noisy": "thầy dạy có tâmm huyết.", "clean": "thầy dạy có tâm huyết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "dayj hoi7 nhanh quá .", "clean": "dạy hơi nhanh quá .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "can nêu ý nghia quan trong cua môn hoc nhieu hơn.", "clean": "cần nêu ý nghĩa quan trọng của môn học nhiều hơn.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Không tìm được cách nào giải quyết hay sao?", "clean": "Không tìm được cách nào giải quyết hay sao?", "source": "victsd_identity"}
+{"noisy": "npi chuyen hơi cham , k gây cam hung hot .", "clean": "nói chuyện hơi chậm , k gây cảm hứng tốt .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "mong chúng ta ãmi binh` yeem.", "clean": "mong chúng ta mãi bình yên.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "cp thêm gianr viên hổ t5o, gip học deex dag và se heieur.", "clean": "có thêm giảng viên hổ trợ, giúp học dễ dàng và dễ hiểu.", "source": "uit_vsfc_multifault"}
+{"noisy": "chúc mừng chzú và gđ", "clean": "chúc mừng cháu và gđ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "không nêm bắt sinh vieem phải lên ngồi đủ 80% glowf hocjj trở lên vì có những ềđ taifff sinh viên đã nắm được cách làm, pên ngồi đểim danh mats thời hian vop ích.", "clean": "không nên bắt sinh viên phải lên ngồi đủ 80% giờ học trở lên vì có những đề tài sinh viên đã nắm được cách làm, lên ngồi điểm danh mất thời gian vô ích.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "goang viên tích cucjw giải ds ccas nam .", "clean": "giảng viên tích cực giải đề các năm .", "source": "uit_vsfc_multifault"}
+{"noisy": "Cần thực hieejn nghiêm túc và qui trách nhiệm cui thể với từng đơn vị trong phòng chống dích, ộcng theem ý thức ngừoi dan.", "clean": "Cần thực hiện nghiêm túc và qui trách nhiệm cụ thể với từng đơn vị trong phòng chống dịch, cộng thêm ý thức người dân.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "đúng là trại tsam thần mà =))", "clean": "đúng là trại tâm thần mà =))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giảng ivên là người cos nhiệt huyết trong giarng dyạ.", "clean": "giảng viên là người có nhiệt huyết trong giảng dạy.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Họ giàu và uy tins quá mà", "clean": "Họ giàu và uy tín quá mà", "source": "victsd_mixed_bidirectional"}
+{"noisy": "còn 1 kiểu nữa là ko có tóc đó", "clean": "còn 1 kiểu nữa là ko có tóc đó", "source": "vilexnorm_identity"}
+{"noisy": "k đơn giản.", "clean": "k đơn giản.", "source": "victsd_orthographic"}
+{"noisy": "như va có xam ba được cat luong giang day không.", "clean": "như vậy có đảm bảo được chất lượng giảng dạy không.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "hơi khó tinhq nhưng cái khó tinh đó giúp ichss cho ẹm rất nhiều !", "clean": "hơi khó tính nhưng cái khó tính đó giúp ích cho em rất nhiều !", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Rộng rãi.", "clean": "Rộng rãi.", "source": "victsd_identity"}
+{"noisy": "Cá câu ngơừi.", "clean": "Cá câu người.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nâng ấcp trang thiết bị, ddawcn biệt là loa nghe dceer cod chật luojngw tốt nhất.", "clean": "nâng cấp trang thiết bị, đặc biệt là loa nghe để có chật lượng tốt nhất.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Mấy trỏ ma manh sau khu bị khuk đã lmà các thănh cuồng xe Đức tỉnh giấc.", "clean": "Mấy trò ma manh sau khi bị khui đã làm các thánh cuồng xe Đức tỉnh giấc.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "truong jinh dùng phieu trắc nguiem riêng xong dung may qut chu khum chup tay như nay", "clean": "trường mình dùng phiếu trắc nghiệm riêng xong dùng máy quét chứ khum chụp tay như này", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "giảng viên có kiến thú3c chuyên moon cal , khar năng truyền đạt ốtt .", "clean": "giảng viên có kiến thức chuyên môn cao , khả năng truyền đạt tốt .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy cso cgo vai twp.", "clean": "thầy có cho bài tập.", "source": "uit_vsfc_multifault"}
+{"noisy": "giờ học vui vẻ , sôi nổi .", "clean": "giờ học vui vẻ , sôi nổi .", "source": "uit_vsfc_identity"}
+{"noisy": "toi qua m pha kiem tra lai ket quả chay thu sau khi review lai toan bo code", "clean": "tối qua m phải kiểm tra lại kết quả chạy thử sau khi review lại toàn bộ code", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Vè kiến: Kiến lửa tập đoàn, kiến vàng ở ổ / Cao đầu lớn cổ thiệt là kiến hùm ...", "clean": "Vè kiến: Kiến lửa tập đoàn, kiến vàng ở ổ / Cao đầu lớn cổ thiệt là kiến hùm ...", "source": "victsd_identity"}
+{"noisy": "nể ông đặt máy quay ghe, còn hown cả ộmt bộ ohim", "clean": "nể ông đặt máy quay ghê, còn hơn cả một bộ phim", "source": "victsd_mixed_bidirectional"}
+{"noisy": "mong thay sap xp giua việc giang day va công viec ca nhân .", "clean": "mong thầy sắp xếp giữa việc giảng dạy và công việc cá nhân .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "à chị chưa thấy thông báo lịch học bù trong folder dự án trên google drive", "clean": "à chị chưa thấy thông báo lịch học bù trong folder dự án trên google drive", "source": "short_chat_identity"}
+{"noisy": "ti qua mik dany sa lại barn tiet kế roi gửi thng báo ln phòng hojp zôm", "clean": "tối qua mik đang sửa lại bản thiết kế rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_multifault"}
+{"noisy": "sáng mai nhớ đi hcọ đúng giờ nha", "clean": "sáng mai nhớ đi học đúng giờ nha", "source": "contrastive_fix"}
+{"noisy": "Năm nài cũng ngeh MU mua cả tnế giới, ong nào hot hot là y rằng có dzáu răgn MU.", "clean": "Năm nào cũng nghe MU mua cả thế giới, ông nào hot hot là y rằng có dấu răng MU.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thầy nhiệt tinfh , thân thiện với học sinh .", "clean": "thầy nhiệt tình , thân thiện với học sinh .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "hồi nhỏ ăn ko eao mà giờ wan tí took , cus , ghẹ , mực vào là trong người khó chịu + tức ngực + buoone nnô + môi thì bị ngứa ồri phồng roojp bên trobg lòng môi", "clean": "hồi nhỏ ăn ko sao mà giờ ăn tí tôm , cua , ghẹ , mực vào là trong người khó chịu + tức ngực + buồn nôn + môi thì bị ngứa rồi phồng rộp bên trong lòng môi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thế sao thịt lại cứ để ở bên dưới làm gì.", "clean": "thế sao thịt lại cứ để ở bên dưới làm gì.", "source": "vilexnorm_identity"}
+{"noisy": "chào buổi sáng cả nhà nhé", "clean": "chào buổi sáng cả nhà nhé", "source": "contrastive_keep"}
+{"noisy": "Có ver giống một số Doanh nghiệp nho5 Việt Nam, đạg làm ăn ngon nêm cố gắng mowr rộng nhưng mở roomgj rooif thì loox nawngk dẫn đến phad sản.", "clean": "Có vẻ giống một số Doanh nghiệp nhỏ Việt Nam, đang làm ăn ngon nên cố gắng mở rộng nhưng mở rộng rồi thì lỗ nặng dẫn đến phá sản.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ủa vyậ la kh đượcc hả ?", "clean": "ủa vậy là kh được hả ?", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "góp ý doubledot thầy nên cõ cách tiếp cận khác để âcn bqwngf giưaz vấn đề ngoaij ngữ v2a kiến thức chuyên ngành.", "clean": "góp ý doubledot thầy nên có cách tiếp cận khác để cân bằng giữa vấn đề ngoại ngữ và kiến thức chuyên ngành.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "day dung gio, de hiểu.", "clean": "dạy đúng giờ, dễ hiểu.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Nên cau mong cho an toan, quan trọng nat la tinh mang con người", "clean": "Nên cầu mong cho an toàn, quan trọng nhất là tinh mạng con người", "source": "victsd_lazy_unaccented"}
+{"noisy": "Mang còn lon va ga may.Nhưng thực su không tap bơi duoc, có nhiều người day jinh bơi lam rồi.Biết thân biet phan nên chi tam bien phia trong can, ho bơi thi dang ho con nit.", "clean": "Mạng còn lớn và gặp may.Nhưng thực sự không tập bơi được, có nhiều người dạy mình bơi lắm rồi.Biết thân biết phận nên chỉ tắm biển phía trong cạn, hồ bơi thì dạng hồ con nít.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Ngoi coognr co tarmj kim soát de dod nhieejt dp, phum st khuaj tya.", "clean": "Ngoài cổng có trạm kiểm soát để đo nhiệt độ, phun sát khuẩn tay.", "source": "victsd_multifault"}
+{"noisy": "Tôi nghĩ COVID - 19 cũng nằm trong số đó.", "clean": "Tôi nghĩ COVID - 19 cũng nằm trong số đó.", "source": "victsd_identity"}
+{"noisy": "moi~ 6háng 20 trẹo: 5 trẹo lườn cuwngw, 15 trẹo lươnb tâm", "clean": "mỗi tháng 20 trẹo: 5 trẹo lương cứng, 15 trẹo lương tâm", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ko tự nhin ms em đòi lay chog tq dadau ạ", "clean": "ko tự nhiên mà em đòi lấy chồng tq đâu ạ", "source": "vilexnorm_multifault"}
+{"noisy": "Vi rust COVID 19 htaatj uswj khung hkieeps", "clean": "Vi rút COVID 19 thật sự khủng khiếp", "source": "victsd_multifault"}
+{"noisy": "khóc nnay vỡ hết btas đũa =))))", "clean": "khóc nnay vỡ hết bát đũa =))))", "source": "vilexnorm_multifault"}
+{"noisy": "tui chot phương wn1 này nhé", "clean": "tui chốt phương án này nhé", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "hèn gfi nhor bạn t rủ wang tq mát xa :)))", "clean": "hèn gì nhỏ bạn t rủ sang tq mát xa :)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Tuy nhiên ngày xưa thì khác, bây giờ nên khác đi chứ cá to nhỏ chí mén gì bắt tuốt cạo vảy kho nấu ăn thế này là ko đc.", "clean": "Tuy nhiên ngày xưa thì khác, bây giờ nên khác đi chứ cá to nhỏ chí mén gì bắt tuốt cạo vảy kho nấu ăn thế này là ko đc.", "source": "victsd_identity"}
+{"noisy": "Cái qusn trọng la2 ôgn chắc không phải trarrr tiền thuê mặt bằng.", "clean": "Cái quan trọng là ông chắc không phải trả tiền thuê mặt bằng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nơi tihf lũ ultj nơi thfi hqn hán,giá hnuw có the cha de 1ua li.", "clean": "nơi thì lũ lụt nơi thì hạn hán,giá như có thể chia sẻ qua lại.", "source": "victsd_multifault"}
+{"noisy": "hki ngihr hoc, thầy đã thông bo ngi, khoa csn cp nhập kịp thời thog tin nghỉ trene web khoa.", "clean": "khi nghỉ học, thầy đã thông báo nghỉ, khoa cần cập nhập kịp thời thông tin nghỉ trên web khoa.", "source": "uit_vsfc_multifault"}
+{"noisy": "tầhy rất nhie6t5 tình với simh viên.", "clean": "thầy rất nhiệt tình với sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Hảy tưởng tượng đâm lạn lhân 20 lhát thì kiểu lày không phải tự vệ trính đáng mà phảm tội tới cùng nhằm tước đoạt mạng xống người khác.", "clean": "Hãy tưởng tượng đâm nạn nhân 20 nhát thì kiểu này không phải tự vệ chính đáng mà phạm tội tới cùng nhằm tước đoạt mạng sống người khác.", "source": "victsd_orthographic"}
+{"noisy": "I10 gầần như ko có đối thủ trong cunfg phân khúv, ddeph phết", "clean": "I10 gần như ko có đối thủ trong cùng phân khúc, đẹp phết", "source": "victsd_mixed_bidirectional"}
+{"noisy": "học sinh htiếu đi sự naung nổ.", "clean": "học sinh thiếu đi sự năng nổ.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Nhưng di thu xe moi thi thay con i10 chắc chan hơn fadil.", "clean": "Nhưng đi thử xe mới thì thấy con i10 chắc chắn hơn fadil.", "source": "victsd_lazy_unaccented"}
+{"noisy": "giống tui với bà dímna", "clean": "giống tui với bà dịnmas", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giag viên đưa fa nieu ví d7 cụ thw.", "clean": "giảng viên đưa ra nhiều ví dụ cụ thể.", "source": "uit_vsfc_multifault"}
+{"noisy": "đúng giờ hiệu quả chu đáo.", "clean": "đúng giờ hiệu quả chu đáo.", "source": "uit_vsfc_identity"}
+{"noisy": "Già qúw, cô dxơn quá thic cho nó ra đi.", "clean": "Già quá, cô đơn quá thì cho nó ra đi.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ohcj vui.", "clean": "học vui.", "source": "uit_vsfc_multifault"}
+{"noisy": "Tậht đau lòng!", "clean": "Thật đau lòng!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nên giảng hết chương trình rồi cho sinh viên tìm hiểu nghiên cứu, vì có như thế sinh viên sẽ không mất thời gian và mức độ hiểu và ứng dụng được cao hơn.", "clean": "nên giảng hết chương trình rồi cho sinh viên tìm hiểu nghiên cứu, vì có như thế sinh viên sẽ không mất thời gian và mức độ hiểu và ứng dụng được cao hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "ôc tạo mọi điều kieenj thuận lợi nhất cho sinh viên hoc tập.", "clean": "cô tạo mọi điều kiện thuận lợi nhất cho sinh viên học tập.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Bèo nhỉ.tính sau này con học BK nhưng kiểu này học trường nào gần nhà tiên đi lại là ok.", "clean": "Bèo nhỉ.tính sau này con học BK nhưng kiểu này học trường nào gần nhà tiên đi lại là ok.", "source": "victsd_identity"}
+{"noisy": "thì họ vho rằng Trump sau lần tranh luận với Biden lần thứ nhất, cos thể ông ta cảm thấy thua...", "clean": "thì họ cho rằng Trump sau lần tranh luận với Biden lần thứ nhất, có thể ông ta cảm thấy thua...", "source": "victsd_mixed_bidirectional"}
+{"noisy": "NAM MÔ ADI ĐÀ PHẬT!", "clean": "NAM MÔ ADI ĐÀ PHẬT!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "that ra m vua tai xong bo du lieu huấn luyen wao nhin ket qua cai thien ro re luôn", "clean": "thật ra m vừa tải xong bộ dữ liệu huấn luyện wao nhìn kết quả cải thiện rõ rệt luôn", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Nhiệm kỳ 2 bbao giờ củng nà sự t8ếp nối cũa lhững gì lhiệm kỳ 1 đang dang dỡ.", "clean": "Nhiệm kỳ 2 bao giờ cũng là sự tiếp nối của những gì nhiệm kỳ 1 đang dang dở.", "source": "victsd_orthographic"}
+{"noisy": "thầy ít tương tác vwói sinh giên.", "clean": "thầy ít tương tác với sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Cot dien li tâm nên lam 2 cai các diem quan trong", "clean": "Cột điện li tâm nên làm 2 cái các điểm quan trọng", "source": "victsd_lazy_unaccented"}
+{"noisy": "thời dan thực hành và ný thuyết mâh thuẩn lhau, thực hành thì học sau lớp lý thuyết và lại kêts tgúc và thi trước nớp lý thuyết.", "clean": "thời gian thực hành và lý thuyết mâu thuẫn nhau, thực hành thì học sau lớp lý thuyết và lại kết thúc và thi trước lớp lý thuyết.", "source": "uit_vsfc_orthographic"}
+{"noisy": "thay nhiet tinh lam.", "clean": "thầy nhiệt tình lắm.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "đang dạy thầy wzjwz208 đi qia nước bgoài giữa chưnge , thầy wzjwz209 dayu thay .", "clean": "đang dạy thầy wzjwz208 đi qua nước ngoài giữa chừng , thầy wzjwz209 dạy thay .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "làm ăn lương thiện khó dàu lắm...giàu lhanh là hiễu rồi...thôi ddi nượm bạc cắt tiếp đây...để còn luôi con trong bình an.", "clean": "làm ăn lương thiện khó giàu lắm...giàu nhanh là hiểu rồi...thôi đi lượm bạc cắt tiếp đây...để còn nuôi con trong bình an.", "source": "victsd_orthographic"}
+{"noisy": "k bt co dau c3 k, c chua cho cho 2 e co j tu e qua làm", "clean": "k bt có đậu c3 k, c chừa chỗ cho 2 e có j tụi e qua làm", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "ko pé ơ8 c 2.5 nè", "clean": "ko pé ơi c 2.5 nè", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "album có 8 bài, bài naod cungz hay và có nét riêng đặc vieetj, cuốn hút, không pjí tềin muq", "clean": "album có 8 bài, bài nào cũng hay và có nét riêng đặc biệt, cuốn hút, không phí tiền mua", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Thiệt chu mình gom nhat la con chuột,lúc truoc con bi no gam chân khi ngu dau điếng,nhìn thôi da ớn,khổng lo kiểu na chac cha mat dep!", "clean": "Thiệt chứ mình gớm nhất là con chuột,lúc trước còn bị nó gặm chân khi ngủ đau điếng,nhìn thôi đã ớn,khổng lồ kiểu này chắc chạy mất dép!", "source": "victsd_lazy_unaccented"}
+{"noisy": "ít bài taajp.", "clean": "ít bài tập.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chào buổi sáng cả nhà nhé", "clean": "chào buổi sáng cả nhà nhé", "source": "contrastive_keep"}
+{"noisy": "môn học cân tổng hpợ các kiến thức vafo ddaauf năm để sinh viên có tểh nmắ bắt theo doix khi khônb may nghỉ học mootj buổi vì lý do chính đáng.", "clean": "môn học cần tổng hợp các kiến thức vào đầu năm để sinh viên có thể nắm bắt theo dõi khi không may nghỉ học một buổi vì lý do chính đáng.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "hoá 4a mình kh cô ddown", "clean": "hoá ra mình kh cô đơn", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giảng bài nhiệt tình .", "clean": "giảng bài nhiệt tình .", "source": "uit_vsfc_identity"}
+{"noisy": "cn nang fao chất lung may hcieeus.", "clean": "cần nâng cao chất lượng máy chiếu.", "source": "uit_vsfc_multifault"}
+{"noisy": "thay giang day nhiet tình, dễ hiểu.", "clean": "thầy giảng dạy nhiệt tình, dễ hiểu.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "đang nói tui đó hả tr", "clean": "đang nói tui đó hả tr", "source": "vilexnorm_identity"}
+{"noisy": "Rất cảm ơn Nxb và nhà văn Bùi Chí Vinh đã tái bản lại bộ truyện này.", "clean": "Rất cảm ơn Nxb và nhà văn Bùi Chí Vinh đã tái bản lại bộ truyện này.", "source": "victsd_identity"}
+{"noisy": "nan sách nc chi cho thể tao khoong ít đâu hcir alf may thanwgf to no ve đủ tu ddopsw hết phần toi", "clean": "ngân sách nc chi cho thể thao không ít đâu chỉ là mấy thằng to nó vẽ đủ thứ đớp hết phần thôi", "source": "vilexnorm_multifault"}
+{"noisy": "nội dung giảng viên yeei câu semỉna ầhu như không có tài liệu tham khảo và rất ít ứng dnụg trỏn thực tế, đề nghị coq sự thay đlỏi trong những năm hcọ tới.", "clean": "nội dung giảng viên yêu câu seminar hầu như không có tài liệu tham khảo và rất ít ứng dụng trong thực tế, đề nghị có sự thay đổi trong những năm học tới.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Tốt rồi, cầu thủ chuyên nghiệp phải đc thi đấu.", "clean": "Tốt rồi, cầu thủ chuyên nghiệp phải đc thi đấu.", "source": "victsd_identity"}
+{"noisy": "các bậc phụ huynh ngoài việc n6en tập dạy bwoi cho các cáhu thi nên thường xuyên nhắc nhở chúng.", "clean": "các bậc phụ huynh ngoài việc nên tập dạy bơi cho các cháu thì nên thường xuyên nhắc nhở chúng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "giáo trình thực hành đi quá nhanh so với lý thuyết, đi trước lý thuyết 1 tháng tới 1dot5 tháng.", "clean": "giáo trình thực hành đi quá nhanh so với lý thuyết, đi trước lý thuyết 1 tháng tới 1dot5 tháng.", "source": "uit_vsfc_identity"}
+{"noisy": "đi học xa quá ạ, mong trường có kế hoạch nào đó cho sinh viên học thể dục bên nhân văn đi bộ cho gần ạ!", "clean": "đi học xa quá ạ, mong trường có kế hoạch nào đó cho sinh viên học thể dục bên nhân văn đi bộ cho gần ạ!", "source": "uit_vsfc_identity"}
+{"noisy": "Xe không dam dung, không ngap nuox, không chzy dịch vu thi không bao gio có gia do đâu.", "clean": "Xe không đâm đụng, không ngập nước, không chạy dịch vụ thì không bao giờ có giá đó đâu.", "source": "victsd_lazy_unaccented"}
+{"noisy": "giảng bài nhieejt huyết cà tận tâm.", "clean": "giảng bài nhiệt huyết và tận tâm.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thaa6f giangd cũg khá chhi tiết , hqy .", "clean": "thầy giảng cũng khá chi tiết , hay .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "đừng khok maf nah hạt dẻ thương thương bes dâu", "clean": "đừng khok mà anh hạt dẻ thương thương bé dâu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Đất nươc chiếh thắng!", "clean": "Đất nước chiến thắng!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Truoc da la Rô vau va Messi, gio là Messi và Fati.", "clean": "Trước đây là Rô vẩu và Messi, giờ là Messi và Fati.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Ham học vẽ lắm nhưng bị giới hạn nhiều mặt nê chỉ biết nghiên mình thán phục tài hoa.", "clean": "Ham học vẽ lắm nhưng bị giới hạn nhiều mặt nê chỉ biết nghiên mình thán phục tài hoa.", "source": "victsd_identity"}
+{"noisy": "đồ an quá khó so vs sức củs sinh viên.", "clean": "đồ án quá khó so vs sức của sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Cuộộc soongs tuật mong manh", "clean": "Cuộc sống thật mong manh", "source": "victsd_mixed_bidirectional"}
+{"noisy": "caafn trao ddooir nhiều hơn vớ8 sinj viên qua các kênh cuarr trường nhua ưeb mon học chẳng hạnn.", "clean": "cần trao đổi nhiều hơn với sinh viên qua các kênh của trường như web môn học chẳng hạn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tích cực trong giảng dạy, vui vẽ.", "clean": "tích cực trong giảng dạy, vui vẻ.", "source": "uit_vsfc_orthographic"}
+{"noisy": "thật rq tui cầm cập nhật lại danh sách thanhf viên truowcw giofw meeting với khách hàng", "clean": "thật ra tui cần cập nhật lại danh sách thành viên trước giờ meeting với khách hàng", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "Mức ddooj joanf thiện tốt chứng tỏ cộg nghiepjj phụ trơh rtấ tốt.", "clean": "Mức độ hoàn thiện tốt chứng tỏ công nghiệp phụ trợ rất tốt.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Mien Tây ma xong cac cao toc nwy tyi tha ho phat trien du lich.", "clean": "Miền Tây mà xong các cao tốc này thì tha hồ phát triển du lịch.", "source": "victsd_lazy_unaccented"}
+{"noisy": "chiều nay đi hco với bọn t ko", "clean": "chiều nay đi học với bọn t ko", "source": "contrastive_fix"}
+{"noisy": "àBi vếit rtấ hấp dẫn.", "clean": "Bài viết rất hấp dẫn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "câu chuyện rtấ là cảm lạnh :))", "clean": "câu chuyện rất là cảm lạnh :))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "tầy vui qusa đi hi hi .", "clean": "thầy vui quá đi hi hi .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "ck rt dexe thương.", "clean": "cô rất dễ thương.", "source": "uit_vsfc_multifault"}
+{"noisy": "kohong co sự thaoir mias khi hojc atapj.", "clean": "không có sự thoải mái khi học tập.", "source": "uit_vsfc_multifault"}
+{"noisy": "khả lăng truyền đạt cnò kém.", "clean": "khả năng truyền đạt còn kém.", "source": "uit_vsfc_orthographic"}
+{"noisy": "hTam gia cag sm phsi ddogns cang thấp3.", "clean": "Tham gia càng sớm phí đóng càng thấp3.", "source": "victsd_multifault"}
+{"noisy": "cô raats nhiệt tình trong vieecj truyền đạt kiến thức cũgn như sanxxx sangt rep mọi thắc macsw của sinh viên .", "clean": "cô rất nhiệt tình trong việc truyền đạt kiến thức cũng như sẵn sàng rep mọi thắc mắc của sinh viên .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chả bù cho thangwe con zai nhà này !", "clean": "chả bù cho thằng con zai nhà này !", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Cảm om Bale vì nhug dng gp to lnows hco Real.", "clean": "Cảm ơn Bale vì những đóng góp to lớn cho Real.", "source": "victsd_multifault"}
+{"noisy": "nay bon t dang sua la ban thiet ke sau khi review lại toan bộ code", "clean": "này bọn t đang sửa lại bản thiết kế sau khi review lại toàn bộ code", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Chắc chơi tuhốc cho beenjh ddowx nặng hoặc bán thucố lấy tieenf chữa bệhn tim.", "clean": "Chắc chơi thuốc cho bệnh đỡ nặng hoặc bán thuốc lấy tiền chữa bệnh tim.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nười iu iem mọi người đừng giành", "clean": "người iu iem mọi người đừng giành", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thực tế vosiw hienjjj trangj .", "clean": "thực tế với hiện trạng .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Mà xài như quỷ thì ai mà chịu noor8.", "clean": "Mà xài như quỷ thì ai mà chịu nổi.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hnows kieerm tra pc truoc gko hkp nha", "clean": "nhớ kiểm tra pc trước giờ họp nha", "source": "en_codeswitch_multifault"}
+{"noisy": "đẹp nhuq monh tinh zậy", "clean": "đẹp như minh tinh zậy", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "mih lwi ratas hay re ý những ci no nht cho ny mi tội mình k có ny để thể iheenj thui :((", "clean": "mình lại rất hay để ý những cái nhỏ nhặt cho ny mỗi tội mình k có ny để thể hiện thui :((", "source": "vilexnorm_multifault"}
+{"noisy": "silde abwngf tiếng việt.", "clean": "silde bằng tiếng việt.", "source": "uit_vsfc_multifault"}
+{"noisy": "không quan tâm tới sinh viên kih nàm thực hành.", "clean": "không quan tâm tới sinh viên khi làm thực hành.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Lux sa nà kí hợp đồng thôi.", "clean": "Lux sa là kí hợp đồng thôi.", "source": "victsd_orthographic"}
+{"noisy": "trường bắn của chúng nó hay sao ý :)))", "clean": "trường bắn của chúng nó hay sao ý :)))", "source": "vilexnorm_identity"}
+{"noisy": "đơn giản hóa kiến thức, giúp học sinh tiếp cận một cách trực quan môn học.", "clean": "đơn giản hóa kiến thức, giúp học sinh tiếp cận một cách trực quan môn học.", "source": "uit_vsfc_identity"}
+{"noisy": "ê chij ko tham gia bổi thảo luận được truó2c khi chajy bản tét trên sêvr", "clean": "ê chị ko tham gia buổi thảo luận được trước khi chạy bản test trên server", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "Tú lại laf maaya người ưsa sườn (nhác đi cyowj, luoifw biêng ...) sẽ lên ngồi", "clean": "Túm lại là mấy người sưa sườn (nhác đi chợ, lười biếng ...) sẽ lên ngôi", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Thật kin khủng,cơ bão COVID lfam thế gí07i khung hoảng tệ nhất thời kì hệin dạdi", "clean": "Thật kinh khủng,cơ bão COVID làm thế giới khủng hoảng tệ nhất thời kì hiện đại", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Tôi nghi gia tăng 1 phan la do nhung nguoi mua gom nhs de dau cơ.", "clean": "Tôi nghĩ giá tăng 1 phần là do những người mua gom nhà để đầu cơ.", "source": "victsd_lazy_unaccented"}
+{"noisy": "tou uqa ahn phai kiểm ta li kt quả chạy thwur roofi ugwir tong báo lên phnogf ohpj zôm", "clean": "tối qua anh phải kiểm tra lại kết quả chạy thử rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_multifault"}
+{"noisy": "lát nữa anh vừa gửi lại bản báo cáo trong folder dự án trên google drive", "clean": "lát nữa anh vừa gửi lại bản báo cáo trong folder dự án trên google drive", "source": "short_chat_identity"}
+{"noisy": ";))) thơm ngon moo b ăn nha", "clean": ";))) thơm ngon mời b ăn nha", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "chiều nay đi hc với bọn t ko", "clean": "chiều nay đi hc với bọn t ko", "source": "contrastive_keep"}
+{"noisy": "ck tây có điều kiện kte , nếu yêu thương con thì ck nuôi sẽ tốt hơn", "clean": "ck tây có điều kiện kte , nếu yêu thương con thì ck nuôi sẽ tốt hơn", "source": "vilexnorm_identity"}
+{"noisy": "anh nho kiem tra tin nhan nha", "clean": "anh nhớ kiểm tra tin nhắn nha", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Lyric vẫn có lơi hnà mfa( ở phan` rap của Lisa)", "clean": "Lyric vẫn có lời hàn mà( ở phần rap của Lisa)", "source": "victsd_mixed_bidirectional"}
+{"noisy": "sáng mai nhớ đi hcọ đúng giờ nha", "clean": "sáng mai nhớ đi học đúng giờ nha", "source": "contrastive_fix"}
+{"noisy": "giảng ahy minh hoa snh dong.", "clean": "giảng hay minh họa sinh động.", "source": "uit_vsfc_multifault"}
+{"noisy": "Nhưng đầu tư bất động sản cần có cái nhìn trung hạn từ 2-5 năm và đặc biệt quan trọng là pháp lý phải rõ ràng.", "clean": "Nhưng đầu tư bất động sản cần có cái nhìn trung hạn từ 2-5 năm và đặc biệt quan trọng là pháp lý phải rõ ràng.", "source": "victsd_identity"}
+{"noisy": "t chốt phưing án này nhé", "clean": "t chốt phương án này nhé", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "de nghi nhà truong lan tot khâu cở so vật chat , em thay trường minh con fhieu nhieu ve trang thie bị thực hanh cho sinh viên .", "clean": "đề nghị nhà trường làm tốt khâu cở sở vật chất , em thấy trường mình còn thiếu nhiều về trang thiết bị thực hành cho sinh viên .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "môn này đổi giáo vkên dayjjj tha6 qua xhậm lafm mất nhiều thời gian cua snih vieen .", "clean": "môn này đổi giáo viên dạy thay quá chậm làm mất nhiều thời gian của sinh viên .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "t vs cwu co nên ntn không", "clean": "t vs cậu có nên ntn không", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "ko có việc j làm xong ý kiến ngta à trời , người đâu vô udyên dữ", "clean": "ko có việc j làm xong ý kiến ngta à trời , người đâu vô duyên dữ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "sinh viên chưa co một chut kiến thuc nen tsng nào da phai hc nhung kien thuc bac trung den kho, chưa noi slide gianf day la chương tr8nh dành cho cao hoc.", "clean": "sinh viên chưa có một chút kiến thức nền tảng nào đã phải học những kiến thức bậc trung đến khó, chưa nói slide giảng dạy là chương trình dành cho cao học.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Nhin cuc dien dac bảng không co gì dac biêt.", "clean": "Nhìn cục diện các bảng không có gì đặc biêt.", "source": "victsd_lazy_unaccented"}
+{"noisy": "thầy lên điều chỉnh lại cách dảng bài, thầy nói thường suyên ngắt nhịp lên buồn ngủ quá.", "clean": "thầy nên điều chỉnh lại cách giảng bài, thầy nói thường xuyên ngắt nhịp nên buồn ngủ quá.", "source": "uit_vsfc_orthographic"}
+{"noisy": "ko lam man.", "clean": "ko lan man.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "lợ anh là cgai thì éb con thuownh anh hong =))", "clean": "lỡ anh là cgai thì bé con thương anh hong =))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "dng la thành viên cot can cua hoi người hèng ziet nam ma", "clean": "đúng là thành viên cốt cán của hội người hèng ziệt nam mà", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Pháp luật caanf trừng trii ngihêm những kẻ như thees nnày!", "clean": "Pháp luật cần trừng trị nghiêm những kẻ như thế này!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Lhà tôi ngay gâfn nhà đấy!", "clean": "Nhà tôi ngay gần nhà đấy!", "source": "victsd_orthographic"}
+{"noisy": "hlac don gian hơn, dem la niem vui bat ngo cho cô be Sarah.", "clean": "hoặc đơn giản hơn, đem lại niềm vui bất ngờ cho cô bé Sarah.", "source": "victsd_lazy_unaccented"}
+{"noisy": "lát nữa chji đang đợi phản hồi từ khách hàng để hoafn thành ták đúng hạn dêadlin", "clean": "lát nữa chị đang đợi phản hồi từ khách hàng để hoàn thành task đúng hạn deadline", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "sang mai mik ko mo được thư mc chia se rồi gui thông bao lên phong hp zôm", "clean": "sáng mai mik ko mở được thư mục chia sẻ rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_lazy_unaccented"}
+{"noisy": "thầ6 nên rrao đổi v1ơi sinh vieen và cõ những thôn báo nhắc nhở chính xasc , cju th6ẻ hơn .", "clean": "thầy nên trao đổi với sinh viên và có những thông báo nhắc nhở chính xác , cụ thể hơn .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giàng ahy, bài tập da dangj.", "clean": "giảng hay, bài tập đa dạng.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Nọi gián la nugy hiểm hnất trong bất cứ trận chieenx nào.", "clean": "Nội gián là nguy hiểm nhất trong bất cứ trận chiến nào.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "t dang xem lại phần healing cura dự án này", "clean": "t đang xem lại phần healing của dự án này", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "Ai bảo số khổ trời thương, chứ sao bao tai họa đổ dồn lên 1 gia đình.", "clean": "Ai bảo số khổ trời thương, chứ sao bao tai họa đổ dồn lên 1 gia đình.", "source": "victsd_identity"}
+{"noisy": "Tin doc ko?", "clean": "Tin được ko?", "source": "victsd_lazy_unaccented"}
+{"noisy": "truyeefn đạt bai ging rất tt.", "clean": "truyền đạt bài giảng rất tốt.", "source": "uit_vsfc_multifault"}
+{"noisy": "giảng dễ hiểu, nội dung đầy đủ.", "clean": "giảng dễ hiểu, nội dung đầy đủ.", "source": "uit_vsfc_identity"}
+{"noisy": "lt nua tui can dap nhat lai danh sach thanh viên trong folder du an trên google drive", "clean": "lát nữa tui cần cập nhật lại danh sách thành viên trong folder dự án trên google drive", "source": "short_chat_lazy_unaccented"}
+{"noisy": "ếNu bị can tốn đ không đâu vết thì tryy bắ bung thú cos thee5 kho1 khawn.", "clean": "Nếu bị can trốn đi không đâu vết thì truy bắt hung thủ có thể khó khăn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Tongrr thống Trump khống chỉ có tinh thần rốt mà ông òcn tràn đầy năng lượng.", "clean": "Tổng thống Trump không chỉ có tinh thần tốt mà ông còn tràn đầy năng lượng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Ce cũ 9 năm rooir đi thời gian k hỏng csí nọ thfi hỏng casi kía.", "clean": "Xe cũ 9 năm rồi đi thời gian k hỏng cái nọ thì hỏng cái kia.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Với tầm tiền ddod thì Fadil là chuẩn, nhưng hki chạy coa tốc đôi khi sẽ cãm thấy \"ngộp\" bởi xe khác, lên cố thêm trút lữa chọn Eco Sport thì đãm bão thỏa mãn.", "clean": "Với tầm tiền đó thì Fadil là chuẩn, nhưng khi chạy cao tốc đôi khi sẽ cảm thấy \"ngộp\" bởi xe khác, nên cố thêm chút nữa chọn Eco Sport thì đảm bảo thỏa mãn.", "source": "victsd_orthographic"}
+{"noisy": "nhưng sao họ ko tìm một cồn việc tốt hơn nhỉ???", "clean": "nhưng sao họ ko tìm một công việc tốt hơn nhỉ???", "source": "victsd_mixed_bidirectional"}
+{"noisy": "dảng viên giảng bài rất co hieeuj quả, sinh viên hiểu bài tốt.", "clean": "giảng viên giảng bài rất có hiệu quả, sinh viên hiểu bài tốt.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Nên dùng thiết bụ cảm biến chuyển động, lối vào còk hú, kih voch suất hiện thì cìo hú nàm chúng hoãng sợ không dams ra lữa.", "clean": "Nên dùng thiết bị cảm biến chuyển động, nối vào còi hú, khi vọc xuất hiện thì còi hú làm chúng hoảng sợ không dám ra nữa.", "source": "victsd_orthographic"}
+{"noisy": "lần ny ko ocs nsfw", "clean": "lần này ko có nsfw", "source": "vilexnorm_multifault"}
+{"noisy": "cô vui tinh va giang day nhiet tinh.", "clean": "cô vui tính và giảng dạy nhiệt tình.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy ist mhi code muẫ.", "clean": "thầy ít khi code mẫu.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giảng ivên thường dạy quas dờ ( khoãng 30 phut2 ), ảnh hưởng đến tiết học toếp theo cũa sinh viwen.", "clean": "giảng viên thường dạy quá giờ ( khoảng 30 phút ), ảnh hưởng đến tiết học tiếp theo của sinh viên.", "source": "uit_vsfc_orthographic"}
+{"noisy": "mh hướng ngoaih nhnưg k dám đòi nợ thật", "clean": "mh hướng ngoaih nhưng k dám đòi nợ thật", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "bmi bim của con e cũng ăn bớt phần nào r", "clean": "bim bim của con e cũng ăn bớt phần nào r", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "sang tới giờ quận 12", "clean": "sáng tới giờ quận 12", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "xdm có 90p mà áp lực voff", "clean": "xem có 90p mà áp lực vò", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "lát nữa nhóm mình ko mở duocd thuw mục chia sẻ rồi gửi thông bao lên phòng họp zoom", "clean": "lát nữa nhóm mình ko mở được thư mục chia sẻ rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "em có thêm một số đề nghji để cải tiến doubledot thêm kênh để trao đỏki cho môn học .", "clean": "em có thêm một số đề nghị để cải tiến doubledot thêm kênh để trao đổi cho môn học .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Tiến lên barca!!!", "clean": "Tiến lên barca!!!", "source": "victsd_orthographic"}
+{"noisy": "t cach uloon, chu giận hơi ne", "clean": "t cạch luôn, chứ giận hơi nhẹ", "source": "vilexnorm_multifault"}
+{"noisy": "mnh chi mun san sẻ niem zui zới moi ngừi thôi ma", "clean": "mình chỉ muốn san sẻ niềm zui zới mọi ngừi thôi mà", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "t thay k4t qu ổn hơn bth", "clean": "t thấy kết quả ổn hơn bth", "source": "short_chat_lazy_unaccented"}
+{"noisy": "côô dễ thương , dạy có tâm .", "clean": "cô dễ thương , dạy có tâm .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Chuan? bị óc mosn cơm cháy khèt đen sẽ tha6m nhâp thị trường.", "clean": "Chuẩn bị có món cơm cháy khét đen sẽ thâm nhập thị trường.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Mang 1 hin that roi lm ra như co xưa roi mang cho AI phục che xem ket qua sao", "clean": "Mang 1 hình thật rồi làm ra như cổ xưa rồi mang cho AI phục chế xem kết quả sao", "source": "victsd_lazy_unaccented"}
+{"noisy": "Sinh ngề tử nghiệpNam mô a di da phật", "clean": "Sinh nghề tử nghiệpNam mô a di đà phật", "source": "victsd_orthographic"}
+{"noisy": "ca hai thi như nao zậy ae =)))", "clean": "cả hai thì như nào zậy ae =)))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "cju nju tnihf rtangj hiem ta8 oa môn thực hanh học trước, qau oy swu m9i đc yoc yls thuyet thì mat đi tnh giep ni keiens ghuc trong uqas tr9nh học.", "clean": "chứ như tình trạng hiện tại là môn thực hành học trước, qua kỳ sau mới đc học lý thuyết thì mất đi tính tiếp nối kiến thức trong quá trình học.", "source": "uit_vsfc_multifault"}
+{"noisy": "tôi cũm mún lắm, nma...", "clean": "tôi cũm mún lắm, nma...", "source": "vilexnorm_identity"}
+{"noisy": "Sao fan duoc hoạt dong bình thuong the nhỉ???", "clean": "Sao vẫn được hoạt động bình thường thế nhỉ???", "source": "victsd_lazy_unaccented"}
+{"noisy": "chung ta tu nhận minh là co do, nhưng ma lai sau vì ngkh", "clean": "chúng ta tự nhận mình là cờ đỏ, nhưng mà lại sầu vì ngkh", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Lao động khád với hcọ nghè!", "clean": "Lao động khác với học nghề!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Hi vọng các tỉnh miền trung sẽ hạn chế thấp nhất thiệt hại, chứ đợt bão này thấy mạnh quá", "clean": "Hi vọng các tỉnh miền trung sẽ hạn chế thấp nhất thiệt hại, chứ đợt bão này thấy mạnh quá", "source": "victsd_identity"}
+{"noisy": "sp nay giao nhanh ok lam shop oi", "clean": "sp này giao nhanh ok lắm shop ơi", "source": "contrastive_fix"}
+{"noisy": "lợi íhc của vieejc hèng", "clean": "lợi ích của việc hèng", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Sua Barca", "clean": "Sau Barca", "source": "victsd_mixed_bidirectional"}
+{"noisy": "luoc mi căn xong bo tu lanh luc khac nau duoc không a?", "clean": "luộc mì căn xong bỏ tủ lạnh lúc khác nấu được không ạ?", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Sevilla se dp Bayern 8-2 cho chua ci toi bat nat!", "clean": "Sevilla sẽ đập Bayern 8-2 cho chừa cái tội bắt nạt!", "source": "victsd_lazy_unaccented"}
+{"noisy": "em sin đề xuất thêm những buổi thực hành đễ lâng cao tầm hiệu quả của môn học.", "clean": "em xin đề xuất thêm những buổi thực hành để nâng cao tầm hiệu quả của môn học.", "source": "uit_vsfc_orthographic"}
+{"noisy": "cô dể thương quá em lhìn cio nhiều hơn nhìn code cô viết colonsmallsmile !", "clean": "cô dễ thương quá em nhìn cô nhiều hơn nhìn code cô viết colonsmallsmile !", "source": "uit_vsfc_orthographic"}
+{"noisy": "nhung ny du có p ci oas", "clean": "nhưng ny đâu có p cái áo", "source": "vilexnorm_multifault"}
+{"noisy": "một số đề về nhà thầy cho rất khó so vs một số bạn trong lớp, nhưng cũng vì thế mà kỹ năng lập trình cũng dc nâng cao hơn.", "clean": "một số đề về nhà thầy cho rất khó so vs một số bạn trong lớp, nhưng cũng vì thế mà kỹ năng lập trình cũng dc nâng cao hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "cô gat nhi4t tinh, vui tính, biet quan tâm hoc sinh.", "clean": "cô rất nhiệt tình, vui tính, biết quan tâm học sinh.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "bài giảng sinh động có hứng thú với sinh viên đến lớp.", "clean": "bài giảng sinh động có hứng thú với sinh viên đến lớp.", "source": "uit_vsfc_identity"}
+{"noisy": "Chan lawms luôn.Thay v9 el cno hoah haro, trở thanh ngouiwf giou nhatas truong, phụ huyh n4n oton trong tính cqch caur chunsg, mo rog ý tuog ge sujw thahh conog fe nuoo dy ddnugs hung.", "clean": "Chuẩn lắm luôn.Thay vì ép con hoàn hảo, trở thành người giỏi nhất trường, phụ huynh nên tôn trọng tính cách của chúng, mở rộng ý tưởng về sự thành công để nuôi dạy đúng hướng.", "source": "victsd_multifault"}
+{"noisy": "tận tinh giang day .", "clean": "tận tình giảng dạy .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Loài này ko chừa loài nào.", "clean": "Loài này ko chừa loài nào.", "source": "victsd_identity"}
+{"noisy": "Con người cung cso nhieuef nguoi got lắm, luoh ocs ý thức bảo veej những động vật haong dw.", "clean": "Con người cũng có nhiều người tốt lắm, luôn có ý thức bảo vệ những động vật hoang dã.", "source": "victsd_multifault"}
+{"noisy": "chưa thấy thằng nào đấm t.", "clean": "chưa thấy thằng nào đấm t.", "source": "vilexnorm_identity"}
+{"noisy": "dảng viên dảng dạy nhiệt tinh, bám sát trương trình.", "clean": "giảng viên giảng dạy nhiệt tình, bám sát chương trình.", "source": "uit_vsfc_orthographic"}
+{"noisy": "vì theo em thầy mọi người đi học rất đầy đủ .", "clean": "vì theo em thầy mọi người đi học rất đầy đủ .", "source": "uit_vsfc_identity"}
+{"noisy": "Đúng là \" ze Hàn dành cho người Hàn\".", "clean": "Đúng là \" xe Hàn dành cho người Hàn\".", "source": "victsd_mixed_bidirectional"}
+{"noisy": "No dc từ bu, b8 kong him nhat là những trasi jem vw cso vị đắng (cucủbitacin).", "clean": "Ngộ độc từ bầu, bí không hiếm nhất là những trái mềm và có vị đắng (cucurbitacin).", "source": "victsd_multifault"}
+{"noisy": "Vong chung ke6tq kì này không có em nào xuất sắc lắm xo với các cuoc thi trước, khó đoán được em nào đạ dành quán quân.", "clean": "Vong chung kết kì này không có em nào xuất sắc lắm so với các cuộc thi trước, khó đoán được em nào đạt giành quán quân.", "source": "victsd_orthographic"}
+{"noisy": "t nhin thôi là da thấy ê rng rồi", "clean": "t nhìn thôi là đã thấy ê răng rồi", "source": "vilexnorm_multifault"}
+{"noisy": "Nên cso cacs Thư viện Dế mèn cho casc em học sinh, neeb có các cuộc tji sáng tác truyeenj thiếu nhi co các em măcn sức thể hiện.", "clean": "Nên có các Thư viện Dế mèn cho các em học sinh, nên có các cuộc thi sáng tác truyện thiếu nhi cho các em mặc sức thể hiện.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "vir cái mùa nay mà t vs nhỏ chung phòng đi kiếm trọ mới có masy lạnh lieenf", "clean": "vì cái mùa này mà t vs nhỏ chung phòng đi kiếm trọ mới có máy lạnh liền", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Tâm lý của người có con năm say vào lớp một csmr thay bất ổn.", "clean": "Tâm lý của người có con năm sau vào lớp một cảm thấy bất ổn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "cồ t thfi rhay viv giảng coo vt luon lời giảng lên bang2 , hiêu5 thì hểiu kh hiểu thì hiểu , toán kà kín bnảg hơh văn luôn", "clean": "cô t thì thay vì giảng cô vt luôn lời giảng lên bảng , hiểu thì hiểu kh hiểu thì hiểu , toán mà kín bảng hơn văn luôn", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "bỗ sung thêm các trang thiết bị để đáp ứng nhu cầu nôn học và cải thiện phòng lab rộng rãi hơm.", "clean": "bổ sung thêm các trang thiết bị để đáp ứng nhu cầu môn học và cải thiện phòng lab rộng rãi hơn.", "source": "uit_vsfc_orthographic"}
+{"noisy": "tối nay m có đi hocj thêm ko", "clean": "tối nay m có đi học thêm ko", "source": "contrastive_fix"}
+{"noisy": "ng he huong thai binh", "clean": "ng hèn hưởng thái bình", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "cho lm bài kem ta thử truoc khi thj.", "clean": "cho làm bài kiểm tra thử trước khi thi.", "source": "uit_vsfc_multifault"}
+{"noisy": "Mấy chu cso anw uat khong dd nah ship cho ít <3", "clean": "Mấy chú có ăn hạt không để anh ship cho ít <3", "source": "victsd_multifault"}
+{"noisy": "giảng vêin dạy rất hay , bài tapjj khá đa dạng , đi tih nắm vững được các dạng nên không cân học tủ , thaafy rtấ hniệt tình .", "clean": "giảng viên dạy rất hay , bài tập khá đa dạng , đi thi nắm vững được các dạng nên không cần học tủ , thầy rất nhiệt tình .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy cô cần cho nhiều baiv taapj sáát víwi ddeev tji hơn.", "clean": "thầy cô cần cho nhiều bài tập sát với đề thi hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "gaỉng viên cho những ví dju thực têd rất sống đôngh.", "clean": "giảng viên cho những ví dụ thực tế rất sống động.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Vậy việc xrt tuyen bổ sumg cũng k ích igf vì không em nal fam cohwf dn 15/10 hki truong xtes tuyen boor sug chri tieue neeus còn thieues.", "clean": "Vậy việc xét tuyển bổ sung cũng k ích gì vì không em nào dám chờ đến 15/10 khi trường xét tuyển bổ sung chỉ tiêu nếu còn thiếu.", "source": "victsd_multifault"}
+{"noisy": "thêq nà9 đc 9.5 thật ddos đỉnh viã ò, đã v mk điểm cao nhất lopws chuws đc cô thưởng 300k", "clean": "thế nào đc 9.5 thật đó đỉnh vãi ò, đã v mk điểm cao nhất lớp chứ đc cô thưởng 300k", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "em nghi cần có những giairr pháp đặc biệt giúp những sinh voên dưới tỉhn lên thnàh pốh hhọc taajp tốt anh văn.", "clean": "em nghĩ cần có những giải pháp đặc biệt giúp những sinh viên dưới tỉnh lên thành phố học tập tốt anh văn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "không thông baso hco sinh viên vèd việc nghỉ học.", "clean": "không thông báo cho sinh viên về việc nghỉ học.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "trong đầu ựt nhảy ra nhạc luôn la` sao", "clean": "trong đầu tự nhảy ra nhạc luôn là sao", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "cn co nhieu bi hoc thực te hơn nu.", "clean": "cần có nhiều bài học thực tế hơn nữa.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "cần sử dunjg giowf lên lớp cso hiệu qảu , ít ngeh điện thoại , ít nghỉ dạy hơn .", "clean": "cần sử dụng giờ lên lớp có hiệu quả , ít nghe điện thoại , ít nghỉ dạy hơn .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tui cx khum bik soa z nuwaz:’))", "clean": "tui cx khum bik sao z nữa:’))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "em nghĩ nội dung thực hnàh nên gan` vs đồ án hơn .", "clean": "em nghĩ nội dung thực hành nên gần vs đồ án hơn .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "caid gir vaayj bà nọi cái nết y chsng", "clean": "cái gì vậy bà nọi cái nết y chang", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "cần nâng cao hệ thống thiết bị giảng dạy .", "clean": "cần nâng cao hệ thống thiết bị giảng dạy .", "source": "uit_vsfc_identity"}
+{"noisy": "dạy kgoong pan mah mà cần tpậ ttung những vaans đề quam trọng , hệ thoongs kieend thứv cho sinh viên namsw kxy va` làm bzì tập nhuaanv nhuyễn honw , cho bài tập nhưng cần phải sửa baif !", "clean": "dạy không lan man mà cần tập trung những vấn đề quan trọng , hệ thống kiến thức cho sinh viên nắm kỹ và làm bài tập nhuần nhuyễn hơn , cho bài tập nhưng cần phải sửa bài !", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Trump se thang", "clean": "Trump sẽ thắng", "source": "victsd_lazy_unaccented"}
+{"noisy": "nho cai hồi lac trôi ca nha min cung nghe lun", "clean": "nhớ cái hồi lạc trôi cả nhà mình cùng nghe lun", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "van bu b9 đánh có aso ko ạ ?", "clean": "bạn nữ bị đánh có sao ko ạ ?", "source": "vilexnorm_multifault"}
+{"noisy": "Dùng idiom lắm thàhn ra cuộc nó chuyên trorw neej \"sáo\"!", "clean": "Dùng idiom lắm thành ra cuộc nói chuyên trở nên \"sáo\"!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Mot phát minh vi dai va thay doi the giới.Đến bây giờ nguoi ta su dun die thoai nhieu hơn may tinh.", "clean": "Một phát minh vĩ đại và thay đổi thế giới.Đến bây giờ người ta sử dụng điện thoại nhiều hơn máy tính.", "source": "victsd_lazy_unaccented"}
+{"noisy": "t sao chưa thấy trad lời j", "clean": "t sao chưa thấy trả lời j", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "nhinfff dhung cô dạy khsa lad nhanh bạn nào có tư du6, logic ko dc ttố thì sẽ không hiểu ôc nói.", "clean": "nhìn chung cô dạy khá là nhanh bạn nào có tư duy, logic ko dc tốt thì sẽ không hiểu cô nói.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "khum hiểu hoi con trai , dang le phai thanh thi quen chu", "clean": "khum hiểu nổi con trai , đáng lẽ phải thành thói quen chứ", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "lamf người tốt khoe quá bâh ơi", "clean": "làm người tốt khó quá bây ơi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Đây lfa khuynh hướng chung của toanf thê gioiws chưa kuông riêng gif Việt Nam", "clean": "Đây là khuynh hướng chung của toàn thế giới chưa không riêng gì Việt Nam", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Nhana cng thfi yên tm.", "clean": "Nhân công thì yên tâm.", "source": "victsd_multifault"}
+{"noisy": "Cac nha kinh te hoc nên tap trung giai thich kinh te hau Covid 19 theo mô hinh chu K nga ngua.", "clean": "Các nhà kinh tế học nên tập trung giải thích kinh tế hậu Covid 19 theo mô hình chữ K ngã ngửa.", "source": "victsd_lazy_unaccented"}
+{"noisy": "cái cổ cfon nguyên hok nhỉ", "clean": "cái cổ còn nguyên hok nhỉ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "tối qya chi vuawf tải xobg bộ dữ liệu huan luyện de kịp gửi fêdback xho leader", "clean": "tối qua chị vừa tải xong bộ dữ liệu huấn luyện để kịp gửi feedback cho leader", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "ngay ko dc 20 nghìn ăn xôi , song lam me j nx", "clean": "ngày ko dc 20 nghìn ăn xôi , sống làm mẹ j nx", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Ông bố tuyệt vời, mong cậu bé Bôm sớm thành đạt", "clean": "Ông bố tuyệt vời, mong cậu bé Bôm sớm thành đạt", "source": "victsd_identity"}
+{"noisy": "tếh thì lại thua saps matwj, a cu lùn laji giaajn dỗi và phải đòi 4a đi tieeps htôi :)) haha", "clean": "thế thì lại thua sấp mặt, a cu lùn lại giận dỗi và phải đòi ra đi tiếp thôi :)) haha", "source": "victsd_mixed_bidirectional"}
+{"noisy": "sn sajg rep moi htawcs mắc cka sinh iveen .", "clean": "sẵn sàng rep mọi thắc mắc của sinh viên .", "source": "uit_vsfc_multifault"}
+{"noisy": "cô rất yêu nghề và thương sinh viên .", "clean": "cô rất yêu nghề và thương sinh viên .", "source": "uit_vsfc_identity"}
+{"noisy": "Bn giao 6at cả mặt bng càng sm càng tkt.", "clean": "Bàn giao tất cả mặt bằng càng sớm càng tốt.", "source": "victsd_multifault"}
+{"noisy": "phần bài làm trên moodle có nhiều sai sót gây ảnh hưởng đến điểm chuyên cần.", "clean": "phần bài làm trên moodle có nhiều sai sót gây ảnh hưởng đến điểm chuyên cần.", "source": "uit_vsfc_identity"}
+{"noisy": "cô dạy slide ve62 lý thuyết hơi nhanh.", "clean": "cô dạy slide về lý thuyết hơi nhanh.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "bình thuongwf với giảng viên .", "clean": "bình thường với giảng viên .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "gang vien kyi giảng igongj ddeeuf đều de lafm sihh iveen nghe vo buon ngủ .", "clean": "giảng viên khi giảng giọng đều đều dễ làm sinh viên nghe vào buồn ngủ .", "source": "uit_vsfc_multifault"}
+{"noisy": "ca62j nhuwngs giờ học sộ động hơ không học thuật quá nhiều .", "clean": "cần những giờ học sôi động hơn không học thuật quá nhiều .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Thanh pho nho nơi tôi o co rat nhiều em phai di hoc thêm moi môn 2 giáo viên.", "clean": "Thành phố nhỏ nơi tôi ở có rất nhiều em phải đi học thêm mỗi môn 2 giáo viên.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Tam đắc", "clean": "Tâm đắc", "source": "victsd_mixed_bidirectional"}
+{"noisy": "gruowngf cta trời nón bật điều hoà d8ến mức sv bị cảm lạnh luôn =)))", "clean": "trường cta trời nóng bật điều hoà đến mức sv bị cảm lạnh luôn =)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "keo tu con anh xu xich vs banh mi du xuong ba php thay wang cap no o cai tam khac han", "clean": "kéo từ con ảnh xúc xích vs bánh mì đức xuống bát phở thấy đẳng cấp nó ở cái tầm khác hẳn", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "khi được học với tầhy wzjwz80 4m cqmr thấy hài lòhg hơn hẳn nhungxxx giảng viên trước.", "clean": "khi được học với thầy wzjwz80 em cảm thấy hài lòng hơn hẳn những giảng viên trước.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Chúc mừng ngài, chúc mừng nước mỹ", "clean": "Chúc mừng ngài, chúc mừng nước mỹ", "source": "victsd_identity"}
+{"noisy": "Cầu mong bxao nó đi quẹo loang quanh rooif vòng nugợc ea biển rồi yếu dần và ran đi !", "clean": "Cầu mong bão nó đi quẹo loanh quanh rồi vòng ngược ra biển rồi yếu dần và tan đi !", "source": "victsd_mixed_bidirectional"}
+{"noisy": "sm nhgix môn nafy nn mih haoj nooij udng lý thuyết bagnwf mot de tai souots tt cả các ni duny, giống như làm một ddoof án lun vayaj, như thế s3 dr nắm bqt và hieeru lý thuyết hn.", "clean": "em nghĩ môn này nên minh họa nội dung lý thuyết bằng một đề tài suốt tất cả các nội dung, giống như làm một đồ án luôn vậy, như thế sẽ dễ nắm bắt và hiểu lý thuyết hơn.", "source": "uit_vsfc_multifault"}
+{"noisy": "bộ trưởng bộ ngoaij giao nè m :))))))", "clean": "bộ trưởng bộ ngoại giao nè m :))))))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "dừa lam nay ti fe na thi doi no", "clean": "dừa lắm này thì fe này thì đòi nợ", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "điố vs em , em đả thấy hopwj lý .", "clean": "đối vs em , em đã thấy hợp lý .", "source": "uit_vsfc_orthographic"}
+{"noisy": "ử trg mk nay đỉnh v:))", "clean": "ủa trg mk nay đỉnh v:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "phong thực hanh ckn fhieu máy ch0 một lip isnh viên, cat lượng my khog dam abor, ddooi khi kong làm theo hướng dẫn dhoc vk máy bị hỏng.", "clean": "phòng thực hành còn thiếu máy cho một lớp sinh viên, chất lượng máy không đảm bảo, đôi khi không làm theo hướng dẫn được vì máy bị hỏng.", "source": "uit_vsfc_multifault"}
+{"noisy": "giảng vêin gỉzng dạy nhiệt tình , bams sát nối rung môn hoc .", "clean": "giảng viên giảng dạy nhiệt tình , bám sát nội dung môn học .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Cụ bà thật tuyệt vời.", "clean": "Cụ bà thật tuyệt vời.", "source": "victsd_orthographic"}
+{"noisy": "vẻ đẹp ko tì veets, nghiêng nước nghiêny tha2nt", "clean": "vẻ đẹp ko tì vết, nghiêng nước nghiêng thành", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ny em chac đang hoc mau giao a , ko sao doi đc =)))))", "clean": "ny em chắc đang học mẫu giáo ạ , ko sao đợi đc =)))))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Còn lời như ngaan hang` thì ko có d9a6y bsnj, bạn nên tham khảo kỹ khoảng này.", "clean": "Còn lời như ngân hàng thì ko có đâu bạn, bạn nên tham khảo kỹ khoảng này.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "có vaif buổi thầy \" taany dụgn \" tụi ek để khiêng bàn ghế chk trường, cũng fui nhưhg hơi mệt.", "clean": "có vài buổi thầy \" tận dụng \" tụi em để khiêng bàn ghế cho trường, cũng vui nhưng hơi mệt.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chưa có sức thu hhút .", "clean": "chưa có sức thu hút .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "phong học khác phari ocs màn hce.", "clean": "phòng học khác phải có màn che.", "source": "uit_vsfc_multifault"}
+{"noisy": "Mong sẽ có nhà đầu tư chung tay để sản xuất đại trà.", "clean": "Mong sẽ có nhà đầu tư chung tay để sản xuất đại trà.", "source": "victsd_identity"}
+{"noisy": "bài tập nhiều quá , khnôg phu` hwọp lắm .", "clean": "bài tập nhiều quá , không phù hợp lắm .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy ví ụd thực itễn, đáp ung yêu cauff thực hành.", "clean": "thầy ví dụ thực tiễn, đáp ứng yêu cầu thực hành.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "doc slide xong cung het gio va coi như kien thuc do đã duoc \" nap \".", "clean": "đọc slide xong cũng hết giờ và coi như kiến thức đó đã được \" nạp \".", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Messi tịt ngòi thì ko dung, ko co Messi thì Barca chi có 1 ban thôi", "clean": "Messi tịt ngòi thì ko đúng, ko có Messi thì Barca chỉ có 1 bàn thôi", "source": "victsd_lazy_unaccented"}
+{"noisy": "ddoiwj t xử ky xobg trend roi ogij lại nha", "clean": "đợi t xử lý xong trend rồi gọi lại nha", "source": "en_codeswitch_multifault"}
+{"noisy": "giảng viên tận tâm, nhiệt tình hỗ trợ xinh vis6n học tập, làm đồ án.", "clean": "giảng viên tận tâm, nhiệt tình hỗ trợ sinh viên học tập, làm đồ án.", "source": "uit_vsfc_orthographic"}
+{"noisy": "chiều nay nhớ gửi trending cho anh trưởng nhóm nhé", "clean": "chiều nay nhớ gửi trending cho anh trưởng nhóm nhé", "source": "en_codeswitch_identity"}
+{"noisy": "Không there coh cachss ly 5-7 ngày được.", "clean": "Không thể cho cách ly 5-7 ngày được.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Khlong biết nước ngoài ntn chứ mình ủng hộ nhfa trường.", "clean": "Không biết nước ngoài ntn chứ mình ủng hộ nhà trường.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "tc1 phong và phương pháp giảng bài hiện đại, gần gũi, dể tipế thu.", "clean": "tác phong và phương pháp giảng bài hiện đại, gần gũi, dễ tiếp thu.", "source": "uit_vsfc_orthographic"}
+{"noisy": "thay dạy khoohg ddungs giowc, kho0ng hươngz dẫn sinh viên thực hành.", "clean": "thầy dạy không đúng giờ, không hướng dẫn sinh viên thực hành.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "ngoài rq van còn một soow tác phẩm khác.", "clean": "ngoài ra vẫn còn một số tác phẩm khác.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "tha7 day rat vui va hie qua!", "clean": "thầy dạy rất vui và hiệu quả!", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy nhiệt tình dạy giỏi, cung cấp tài liệu cho sinh viên đầy đủ dễ hiểu.", "clean": "thầy nhiệt tình dạy giỏi, cung cấp tài liệu cho sinh viên đầy đủ dễ hiểu.", "source": "uit_vsfc_identity"}
+{"noisy": "nhuwngx ng óni mag quá chắc là chưa lấy ợv", "clean": "những ng nói may quá chắc là chưa lấy vợ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "k cần mi nhon nhưng măt caanf phải thẩm mỹ", "clean": "k cần mi nhon nhưng mặt cần phải thẩm mỹ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thầy tận tình, dạy dệ hiẻ3u.", "clean": "thầy tận tình, dạy dễ hiểu.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Mong cac ban nganh chính quyen ra soát vac diem nạo pha thai phạt nang nhung cơ so nay.", "clean": "Mong các ban ngành chính quyền rà soát các điểm nạo phá thai phạt nặng những cơ sở này.", "source": "victsd_lazy_unaccented"}
+{"noisy": "lý do viv sao áo nắng cura c màu đỏ đó e:)))", "clean": "lý do vì sao áo nắng của c màu đỏ đó e:)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "bài tập thực hành không có sức lôi cuốn sinh viên phải thực hiện.", "clean": "bài tập thực hành không có sức lôi cuốn sinh viên phải thực hiện.", "source": "uit_vsfc_identity"}
+{"noisy": "That la nhanh chong và than ky thật.", "clean": "Thật là nhanh chóng và thần kỳ thật.", "source": "victsd_lazy_unaccented"}
+{"noisy": "igair da0 các thac mắc cua xinh viên , huong dn , theo doi vs giám st sinh viene trog lc thực hah .", "clean": "giải đáp các thắc mắc của sinh viên , hướng dẫn , theo dõi và giám sát sinh viên trong lúc thực hành .", "source": "uit_vsfc_multifault"}
+{"noisy": "Tôi thì thấy nó có đầy ma tính", "clean": "Tôi thì thấy nó có đầy ma tính", "source": "victsd_identity"}
+{"noisy": "phương páhp giảng dạy còn thoy, không sibh động.", "clean": "phương pháp giảng dạy còn thô, không sinh động.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tốt, lhiệt tình, giỏi.", "clean": "tốt, nhiệt tình, giỏi.", "source": "uit_vsfc_orthographic"}
+{"noisy": "giang viên can giang giai chi ti4t hơn thay vi de sinh viên thuet trinh.", "clean": "giảng viên cần giảng giải chi tiết hơn thay vì để sinh viên thuyết trình.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "nhiệt tìhn giúp đỡ học sinb.", "clean": "nhiệt tình giúp đỡ học sinh.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Vote sunny bác nhé.", "clean": "Vote sunny bác nhé.", "source": "victsd_identity"}
+{"noisy": "mn ưi, cho mình xin ảnh bé meof với", "clean": "mn ưi, cho mình xin ảnh bé mèo với", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Thật ễd 6hương.", "clean": "Thật dễ thương.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hòa dong, than thin voiws sinh iveen.", "clean": "hòa đồng, thân thiện với sinh viên.", "source": "uit_vsfc_multifault"}
+{"noisy": "Ngàh con minjf beenhj mình cũng dsax rtấ tuyêt vongn, lusc đó lang thang trren mạng vô tinhd đoci được bài vviết về vha con Quốc Tuấn.", "clean": "Ngày con mình bệnh mình cũng đã rất tuyệt vọng, lúc đó lang thang trên mạng vô tình đọc được bài viết về cha con Quốc Tuấn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "gop phần truyền cảm hứng cho học v9ên.", "clean": "góp phần truyền cảm hứng cho học viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy rất nhiệt tình và quan tâm giúp đỡ chúng em trong khi làm bài thực hành .", "clean": "thầy rất nhiệt tình và quan tâm giúp đỡ chúng em trong khi làm bài thực hành .", "source": "uit_vsfc_identity"}
+{"noisy": "howi khoe jhăn với s8nh viên v3ef vaans đề bài tập cũng nhuw thi curw .", "clean": "hơi khó khăn với sinh viên về vấn đề bài tập cũng như thi cử .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "xdọc menu xỉu luôn chứ ăn ún j nữa", "clean": "đọc menu xỉu luôn chứ ăn ún j nữa", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Thấy mọi người bình luận về túi ni lo6ng xom quá nhaye vô ké.", "clean": "Thấy mọi người bình luận về túi ni lông xôm quá nhảy vô ké.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nói chung thầy wzjwz196 dạy toán là tuyệt.", "clean": "nói chung thầy wzjwz196 dạy toán là tuyệt.", "source": "uit_vsfc_identity"}
+{"noisy": "nafo pi qua bene bển trari nghiem moy bữa nhể :))", "clean": "nào phi qua bên bển trải nghiệm một bữa nhể :))", "source": "vilexnorm_multifault"}
+{"noisy": "Xin chia bon cung gd nan nhân va mong chinh quyen ho tro dn voi cac gd bi nn", "clean": "Xin chia buồn cùng gd nạn nhân và mong chính quyền hỗ trợ đến với các gd bị nạn", "source": "victsd_lazy_unaccented"}
+{"noisy": "tôi cung cam nham cây ke mat", "clean": "tôi cũng cầm nhầm cây kẻ mắt", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "êbn nhóm kỹ thuật vừa cập nậht ticket mới roi`", "clean": "bên nhóm kỹ thuật vừa cập nhật ticket mới rồi", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "Mer giofw lành mfa chạy sướng gấp mấy ầln ce Nhật, Hàn.", "clean": "Mer giờ lành mà chạy sướng gấp mấy lần xe Nhật, Hàn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Chắc Sư tử ló nghĩ \"Cắn từng đó có chạy chốn cũng chết, kg cnầ qaun tâm\" nên chó mới có cơ hội chạy thoát.", "clean": "Chắc Sư tử nó nghĩ \"Cắn từng đó có chạy trốn cũng chết, kg cần quan tâm\" nên chó mới có cơ hội chạy thoát.", "source": "victsd_orthographic"}
+{"noisy": "nên bo môn hoc nay vi no không sat voi chương trinh hoc.", "clean": "nên bỏ môn học này vì nó không sát với chương trình học.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "cải tieens chang thiếg bị phòng thực hành.", "clean": "cải tiến trang thiết bị phòng thực hành.", "source": "uit_vsfc_orthographic"}
+{"noisy": "dồdng đội của cta huhu", "clean": "đồng đội của cta huhu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "csn nang caasp ehej thong ừii, vi ki vào phng thực hành, snh vin không tye tuy csp intểnt, nuoc phari xin ptep ra ngoai ddere lsm bài.", "clean": "cần nâng cấp hệ thống wifi, vì khi vào phòng thực hành, sinh viên không thể truy cập internet, buộc phải xin phép ra ngoài để làm bài.", "source": "uit_vsfc_multifault"}
+{"noisy": "the ma nhw minh chăn ga gan chưa đc 50k 1 kg", "clean": "thế mà nhà mình chăn gà bán chưa đc 50k 1 kg", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Ra ta giai qyueets hteo luật", "clean": "Ra tòa giải quyết theo luật", "source": "victsd_multifault"}
+{"noisy": "thầy dạy chi tiết, dễ hiểu.", "clean": "thầy dạy chi tiết, dễ hiểu.", "source": "uit_vsfc_orthographic"}
+{"noisy": "t có suwax nhung t k uống", "clean": "t có sữa nhưng t k uống", "source": "vilexnorm_multifault"}
+{"noisy": "mỗ khi gặp ngiu lfa ta bik đấm ko à", "clean": "mỗi khi gặp ngiu là tao bị đấm ko à", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Ngoài đường đầy người như tếh sao không nói nhỉ!?", "clean": "Ngoài đường đầy người như thế sao không nói nhỉ!?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "bài hoci nooij dung tốt, sinh động.", "clean": "bài học nội dung tốt, sinh động.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy liên hệ thực tiễn rất nhiều .", "clean": "thầy liên hệ thực tiễn rất nhiều .", "source": "uit_vsfc_identity"}
+{"noisy": "Cộng thêm những sự đay nghiến và chửi bới thậm tệ của cộng đồng khi mình chỉ mắc một lỗi rất nhỏ, haizz xin chia buồn cùng gia đình em.", "clean": "Cộng thêm những sự đay nghiến và chửi bới thậm tệ của cộng đồng khi mình chỉ mắc một lỗi rất nhỏ, haizz xin chia buồn cùng gia đình em.", "source": "victsd_identity"}
+{"noisy": "gây kh khăn khi tìm thông tin lam bai fap và nol vai tập trên moodle .", "clean": "gây khó khăn khi tìm thông tin làm bài tập và nộp bài tập trên moodle .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Hỗ trợ các ngành dịch vụ, như ăn uống bằng chương trình như Eat out to help sẽ tạo điều kiện cho sinh viên có việc nhiều hơn...Hi vọng những điều này sẽ thành sự thật...", "clean": "Hỗ trợ các ngành dịch vụ, như ăn uống bằng chương trình như Eat out to help sẽ tạo điều kiện cho sinh viên có việc nhiều hơn...Hi vọng những điều này sẽ thành sự thật...", "source": "victsd_identity"}
+{"noisy": "thayff giảgn dạy nhiệt tình, cung caasp đầy ddur kiến thucws.", "clean": "thầy giảng dạy nhiệt tình, cung cấp đầy đủ kiến thức.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "htif Ronaldo vẫn ocnf da bojg đều deu cả saan oon lan san nhỏ mới là tài !", "clean": "thì Ronaldo vẫn còn đá bóng đều đều cả sân lớn lẩn sân nhỏ mới là tài !", "source": "victsd_multifault"}
+{"noisy": "rent luyện tư duy.", "clean": "rèn luyện tư duy.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "e thấy chi pu hát bài này ổb mà sao mng cứ chê nhỉ", "clean": "e thấy chi pu hát bài này ổn mà sao mng cứ chê nhỉ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "chất lượng phnogf myas km.", "clean": "chất lượng phòng máy kém.", "source": "uit_vsfc_multifault"}
+{"noisy": "thầy yêu cuầ uqá cao xo vwói sinh viên lhông đúng chuyên nganhf .", "clean": "thầy yêu cầu quá cao so với sinh viên không đúng chuyên ngành .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "mong rawngf hai bên Nội Ngoại cố gắng nuooi cháu cho cháu trưởng thanhc đqx, đến lúc đó chasu se nhận thuc được cái tó0t , xấu và biết cáh tự bảo vệ chín bản thân mịn.", "clean": "mong rằng hai bên Nội Ngoại cố gắng nuôi cháu cho cháu trưởng thành đã, đến lúc đó cháu sẽ nhận thức được cái tốt , xấu và biết cách tự bảo vệ chín bản thân mình.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thầy dỵa nhieetj tình vá cunf caaps hco học sinh nhiều kiến thức mới.", "clean": "thầy dạy nhiệt tình và cung cấp cho học sinh nhiều kiến thức mới.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giáo viên nhiệt tình, truyền đạt tốt.", "clean": "giáo viên nhiệt tình, truyền đạt tốt.", "source": "uit_vsfc_identity"}
+{"noisy": "phương phap giang day hay , hòa dong vui tibh vo sinh viên .", "clean": "phương pháp giảng dạy hay , hòa đồng vui tính với sinh viên .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "đôi hki giảng bai hoi nhanh .", "clean": "đôi khi giảng bài hơi nhanh .", "source": "uit_vsfc_multifault"}
+{"noisy": "chiều nay đi hc với bọn t ko", "clean": "chiều nay đi hc với bọn t ko", "source": "contrastive_keep"}
+{"noisy": "2 kd nap mo nhìu ngừi vui =))))))))))))))", "clean": "2 kẻ mập mờ nhìu ngừi vui =))))))))))))))", "source": "vilexnorm_multifault"}
+{"noisy": "Roost cuoojd, zi lav con moifff?", "clean": "Rốt cuộc, ai là con mồi?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "con ơi, sắp tới sinn nha65t bố r nhé:))", "clean": "con ơi, sắp tới sinh nhật bố r nhé:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Cải cách giáo dục hiện nay quá chú trọng hình thức mà không nghĩ đến cảm xúc của trẻ nhỏ.", "clean": "Cải cách giáo dục hiện nay quá chú trọng hình thức mà không nghĩ đến cảm xúc của trẻ nhỏ.", "source": "victsd_identity"}
+{"noisy": "Video hwy qa, chusc quna he 2 nuc phat tien ga bến cht hn na.", "clean": "Video hay quá, chúc quan hệ 2 nước phát triển và bến chặt hơn nữa.", "source": "victsd_multifault"}
+{"noisy": "nang cấp trang thiet bị pong hc dôubledt may cyieu, quat.", "clean": "nâng cấp trang thiết bị phòng học doubledot máy chiếu, quạt.", "source": "uit_vsfc_multifault"}
+{"noisy": "ít cập nậht thông tin têrn môdle hặoc mail cho sinh vieej .", "clean": "ít cập nhật thông tin trên moodle hoặc mail cho sinh viên .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Xe cũ cứ Toy mà chiến, Vios thẳng tiến nếu có biển số vàng thì càng quý hiếm nên mua ngay, giá nào cũng mua", "clean": "Xe cũ cứ Toy mà chiến, Vios thẳng tiến nếu có biển số vàng thì càng quý hiếm nên mua ngay, giá nào cũng mua", "source": "victsd_identity"}
+{"noisy": "csong công bằng thứ gì mìn xung đáng sẽ tuwj có đc", "clean": "csong công bằng thứ gì mình xứng đáng sẽ tự có đc", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "số lượng thuật toán nhiều, dafn trải, nen được tinh giảm bớt ddee4 tập rrung và liêm hệ ứng dung thực tiễn nhiêu hơn.", "clean": "số lượng thuật toán nhiều, dàn trải, nên được tinh giảm bớt để tập trung và liên hệ ứng dụng thực tiễn nhiều hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "mua bánh ăn dặm cho con , con chưa ăn nhưng bố mẹ mang ra ăn thử trc thấy ngon vãi =))))", "clean": "mua bánh ăn dặm cho con , con chưa ăn nhưng bố mẹ mang ra ăn thử trc thấy ngon vãi =))))", "source": "vilexnorm_identity"}
+{"noisy": "thật ra t đang đợi phản hồi từ khách hàng wwo nhìm kết qhar cải 5hiện rõ reejt luôn", "clean": "thật ra t đang đợi phản hồi từ khách hàng wao nhìn kết quả cải thiện rõ rệt luôn", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "giao viên rat nhet tình va tâm huyet.", "clean": "giáo viên rất nhiệt tình và tâm huyết.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "dạy hay , nhet tinh .", "clean": "dạy hay , nhiệt tình .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "giang viên tich cuc tiếp thu ý kien sinh viên ve kiến thc va cach giang day, mong thầy thanh công.", "clean": "giảng viên tích cực tiếp thu ý kiến sinh viên về kiến thức và cách giảng dạy, mong thầy thành công.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "gà baor t nằm ko cũng ko đk yên với chungs may.", "clean": "gà bảo t nằm ko cũng ko đk yên với chúng mày.", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giảng dễ hiểu, dễ tiếp thu.", "clean": "giảng dễ hiểu, dễ tiếp thu.", "source": "uit_vsfc_identity"}
+{"noisy": "bài giagnr tung pan ocs bài taapj, ví du cụ there dễ iheeur, ddeer nam được kieens thic.", "clean": "bài giảng từng phần có bài tập, ví dụ cụ thể dễ hiểu, để nắm được kiến thức.", "source": "uit_vsfc_multifault"}
+{"noisy": "de hơi kho voi thực te .", "clean": "đề hơi khó với thực tế .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "chẳng caand chờ ngta gửi giấy nựa:)))", "clean": "chẳng cần chờ ngta gửi giấy nựa:)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giá thuee re? thì chăng5 tooji gì cố gawngs mua nhac", "clean": "giá thuê rẻ thì chẳng tội gì cố gắng mua nhà", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thay rất nhit tinh , dạy rat kỹ , thay cung rat vui tinh .", "clean": "thầy rất nhiệt tình , dạy rất kỹ , thầy cũng rất vui tính .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "cachs dỵa của giảng vieem mới lạ va thực tese.", "clean": "cách dạy của giảng viên mới lạ và thực tế.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giảng viên dạy xai kien thức về fork, dải thuật round robin, àbi tập về chiến nược placement.", "clean": "giảng viên dạy sai kiến thức về fork, giải thuật round robin, bài tập về chiến lược placement.", "source": "uit_vsfc_orthographic"}
+{"noisy": "cô nên giảng kỹ và chi titế từgn bià vì nhi6èu bài đa ốs c1ac bạn chưa hiểu thì cô lại giảng nhanh để chuyển qua bài khác.", "clean": "cô nên giảng kỹ và chi tiết từng bài vì nhiều bài đa số các bạn chưa hiểu thì cô lại giảng nhanh để chuyển qua bài khác.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "các chji em cần sam cho minhf mot casi làn cói hya mây gì đó, gí đình cũng phân loịa luôn, nhiều vấn ddeef ỷiai qyuết kawms", "clean": "các chị em cần sắm cho mình một cái làn cói hay mây gì đó, gia đình cũng phân loại luôn, nhiều vấn đề giải quyết lắm", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Chc BS Cấp njieu sức hkoer.", "clean": "Chúc BS Cấp nhiều sức khỏe.", "source": "victsd_multifault"}
+{"noisy": "Hsa miệng chờ sung là có thật", "clean": "Há miệng chờ sung là có thật", "source": "victsd_orthographic"}
+{"noisy": "thật r m chưa thaysss thông báo licjh học bù để hoàn thành task dxungs hạn dêadlin", "clean": "thật ra m chưa thấy thông báo lịch học bù để hoàn thành task đúng hạn deadline", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "Mà quên rằg trái bóng khoong nhất thieest phải qua chaan Messi nuăd, mà nos sx đễn vọ trí cảu cầu thủ nafo đang chiếm được khoảng trống.", "clean": "Mà quên rằng trái bóng không nhất thiết phải qua chân Messi nữa, mà nó sẽ đến vị trí của cầu thủ nào đang chiếm được khoảng trống.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Ly dị chid có người vợ là thiệt thòi nhaata.", "clean": "Ly dị chỉ có người vợ là thiệt thòi nhất.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nyaf gọi là ngu ma còn lì", "clean": "này gọi là ngu mà còn lì", "source": "vilexnorm_multifault"}
+{"noisy": "chiều nay đi hco với bọn t ko", "clean": "chiều nay đi học với bọn t ko", "source": "contrastive_fix"}
+{"noisy": "swủ dụng slide nguyên barn itếng anh.", "clean": "sử dụng slide nguyên bản tiếng anh.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "cofn htuế thy nhẩp lafff doanh nghiệp đã có lợi nhuận rồi.", "clean": "còn thuế thu nhập là doanh nghiệp đã có lợi nhuận rồi.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Phải sửa chữa thôi bởi vì nhung vật trưng bầy mỹ thuật trong tòa nhà ko còn nỹ thuật nữa tì sẽ ko phải lfa viện bảo tàng mỹ thuật.", "clean": "Phải sửa chữa thôi bởi vì những vật trưng bầy mỹ thuật trong tòa nhà ko còn mỹ thuật nữa thì sẽ ko phải là viện bảo tàng mỹ thuật.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Da co dip gap va tri chuyen voi PGS trong mot dip PGS di công tac o Nhật.", "clean": "Đã có dịp gặp và trò chuyện với PGS trong một dịp PGS đi công tác ở Nhật.", "source": "victsd_lazy_unaccented"}
+{"noisy": "huhu vì cái bài này mà tk bị hạn chế", "clean": "huhu vì cái bài này mà tk bị hạn chế", "source": "vilexnorm_identity"}
+{"noisy": "thy giảng siru hy .", "clean": "thầy giảng siêu hay .", "source": "uit_vsfc_multifault"}
+{"noisy": "Quá tốt, vufny đất wn lành.", "clean": "Quá tốt, vùng đất an lành.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Quả đỉnh ềv kỹ thuật laanx thẩ mỹ.", "clean": "Quả đỉnh về kỹ thuật lẫn thẩm mỹ.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "co nhiet huyet trong giảng day.", "clean": "có nhiệt huyết trong giảng dạy.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Cá tự nhiên thế lày rất ngon lgọt.", "clean": "Cá tự nhiên thế này rất ngon ngọt.", "source": "victsd_orthographic"}
+{"noisy": "Toi con Kabuto trong pokemon cug bi thit.", "clean": "Tới con Kabuto trong pokemon cũng bị thịt.", "source": "victsd_lazy_unaccented"}
+{"noisy": "trấm bài thi.", "clean": "chấm bài thi.", "source": "uit_vsfc_orthographic"}
+{"noisy": "theo kịch bản thì chồng t đang lớp 2", "clean": "theo kịch bản thì chồng t đang lớp 2", "source": "vilexnorm_identity"}
+{"noisy": "dhi tham gia cham die không giang day trong gi thực hanh cua lop một lan nao.", "clean": "chỉ tham gia chấm điểm không giảng dạy trong giờ thực hành của lớp một lần nào.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Mc dù ddang chat i10 nhưng vn phzi dành lời khen coh Fadil.", "clean": "Mặc dù đang chạy i10 nhưng vẫn phải dành lời khen cho Fadil.", "source": "victsd_multifault"}
+{"noisy": "Mien Tây xứng dsng duoc du tư các tuyen cao toc ngang doc như vay vì tiem năng qua to lon cua mien dat nay", "clean": "Miền Tây xứng đáng được đầu tư các tuyến cao tốc ngang dọc như vậy vì tiềm năng quá to lớn của miền đất này", "source": "victsd_lazy_unaccented"}
+{"noisy": "ăn ko đc gắp mẹ miếng thịt vào bát rồi tách miếng thịt mỡ ra đưa cho ny ăn", "clean": "ăn ko đc gắp mẹ miếng thịt vào bát rồi tách miếng thịt mỡ ra đưa cho ny ăn", "source": "vilexnorm_identity"}
+{"noisy": "bài tập rất hay.", "clean": "bài tập rất hay.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Vẽ đẹp cũa tự nhiên không fó gì thay thế được", "clean": "Vẻ đẹp của tự nhiên không có gì thay thế được", "source": "victsd_orthographic"}
+{"noisy": "chiều nay đi hc với bọn t ko", "clean": "chiều nay đi hc với bọn t ko", "source": "contrastive_keep"}
+{"noisy": "bạn k cần phải tuongwr tươngt kui ucộc đời bạn ẽda như 1 trò hề", "clean": "bạn k cần phải tưởng tượng khi cuộc đời bạn đã như 1 trò hề", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "hojc hỏi ik mốt ocs bồ ó", "clean": "học hỏi ik mốt có bồ ó", "source": "vilexnorm_multifault"}
+{"noisy": "xay thêm moojt tầng caafu vuot trên ba nút giao ở trrn đường láng nua ddaonj tufw cauaf gay về ngã utw sl nếu almf dduocwj thì esx heets atwcs", "clean": "xây thêm một tầng cầu vượt trên ba nút giao ở trên đường láng nữa đoạn từ cầu giấy về ngã tư sở nếu làm được thì sẽ hết tắc", "source": "victsd_multifault"}
+{"noisy": "lớn tuoori thì ttua, acanf phải ocs thnag daay, k co ru day mfa tuột tay cug otang nht lfa chugn cj, taonf na coa tanagf hon xe rt khop cng ko xuong.", "clean": "lớn tuổi thì thua, cần phải có thang dây, k có đu dây mà tuột tay cũng toang nhất là chung cư, toàn nhà cao tầng hơn sẽ rất khớp càng khó xuống.", "source": "victsd_multifault"}
+{"noisy": "cách dảng dạy, chuyền đạt kinế thức, tạo kholng khí thoải mais trong dờ học.", "clean": "cách giảng dạy, truyền đạt kiến thức, tạo không khí thoải mái trong giờ học.", "source": "uit_vsfc_orthographic"}
+{"noisy": "ngồi makeup mak còn bị chửi nx chứ, khók ẻ", "clean": "ngồi makeup mak còn bị chửi nx chứ, khók ẻ", "source": "vilexnorm_identity"}
+{"noisy": "Qnh cứ lái tuu rồi cohnj chứ len dy uoi xong cp khi alij kho con hơn, 9 người 10 ý ms.", "clean": "Anh cứ lái thử rồi chọn chứ lên đây hỏi xong có khi lại khó chọn hơn, 9 người 10 ý mà.", "source": "victsd_multifault"}
+{"noisy": "nho kiem tra seminar truc giờ họp nha", "clean": "nhớ kiểm tra seminar trước giờ họp nha", "source": "en_codeswitch_lazy_unaccented"}
+{"noisy": "giải thích được rõ vấn đề .", "clean": "giải thích được rõ vấn đề .", "source": "uit_vsfc_identity"}
+{"noisy": "tieerh ọhc thloi chứ c2 là k còn quả nào đâu:))", "clean": "tiểu học thôi chứ c2 là k còn quả nào đâu:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giảng viên tận tình, khả năng truyền đạt cao.", "clean": "giảng viên tận tình, khả năng truyền đạt cao.", "source": "uit_vsfc_identity"}
+{"noisy": "thầy nen yập trung vào bài tapjjj hơn là lys thuyết.", "clean": "thầy nên tập trung vào bài tập hơn là lý thuyết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "ddamr bảo dáng ngol , giảm caan cấp tốc lad ddaay chứ k phải trà hay ăn sữa cuha yến mạch gì đâu", "clean": "đảm bảo dáng ngol , giảm cân cấp tốc là đây chứ k phải trà hay ăn sữa chua yến mạch gì đâu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "c co nha nhân viên thoi vu kh ạ e muon iam 2 tháng he a", "clean": "c có nhận nhân viên thời vụ kh ạ e muốn làm 2 tháng hè ạ", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "thay rat vui ginh , giang hay va ky .", "clean": "thầy rất vui tính , giảng hay và kỹ .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Hơh nhau ở chỗ giấu kín hao nâu và mức độ ngiêm trọng.", "clean": "Hơn nhau ở chỗ giấu kín bao lâu và mức độ nghiêm trọng.", "source": "victsd_orthographic"}
+{"noisy": "sáng mai t vừq tiả xogn booj duwx liệu huấn luyệ trước giờ mêting với khach hàng", "clean": "sáng mai t vừa tải xong bộ dữ liệu huấn luyện trước giờ meeting với khách hàng", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "lho chiu chung vo t di:))", "clean": "khó chịu chung với t đi:))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Có điộ òcn tệ hwon rap xieesc nhỉ.", "clean": "Có đội còn tệ hơn rạp xiếc nhỉ.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "haha e co cai not ruoi ngay nguc nma mau nâu mn cu bao lan dan tihh duyên nma teom vía e toan gap nguoi tt k ay", "clean": "haha e có cái nốt ruồi ngay ngực nma màu nâu mn cứ bảo lận đận tình duyên nma trộm vía e toàn gặp người tốt k ấy", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "giáo viên vui tính , tích cực .", "clean": "giáo viên vui tính , tích cực .", "source": "uit_vsfc_orthographic"}
+{"noisy": "may qué lươn có 5 chẹo", "clean": "may qué lương có 5 chẹo", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "đã ns hướng nội mà hong ai tin", "clean": "đã ns hướng nội mà hong ai tin", "source": "vilexnorm_identity"}
+{"noisy": "giang bai tap ket hop ly thuyet .", "clean": "giảng bài tập kết hợp lý thuyết .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy cần cho bài tập và hướng dẫn nhiều hơn.", "clean": "thầy cần cho bài tập và hướng dẫn nhiều hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "cô dạy trên lớp vfa thực hanh tận tâm.", "clean": "cô dạy trên lớp và thực hành tận tâm.", "source": "uit_vsfc_orthographic"}
+{"noisy": "bài giảng cần dõ ràng hơn.", "clean": "bài giảng cần rõ ràng hơn.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Chang phai lzm Doanh nghiep thi ai cung muon don it thue nhat hay sao?", "clean": "Chẳng phải làm Doanh nghiệp thì ai cũng muốn đóng ít thuế nhất hay sao?", "source": "victsd_lazy_unaccented"}
+{"noisy": "Địnhh ngĩa diện yích là một nửa tích của chiều cao và chiều dài cạnh đáy.", "clean": "Định nghĩa diện tích là một nửa tích của chiều cao và chiều dài cạnh đáy.", "source": "victsd_orthographic"}
+{"noisy": "thầy không thông báo rõ cho sinh viên về nội dung làm chiếm bao nhiêu .", "clean": "thầy không thông báo rõ cho sinh viên về nội dung làm chiếm bao nhiêu .", "source": "uit_vsfc_identity"}
+{"noisy": "thầy chi nem uswr dụng facebôk lafm kenh thông itn osng hành, chứ không nên nu hin nay, co raats nhiều thng baso tay chỉ thoong bao tren facebook cá nhân, ms không hề thoogn abos treen ưếbit moon học.", "clean": "thầy chỉ nên sử dụng facebook làm kênh thông tin song hành, chứ không nên như hiện nay, có rất nhiều thông báo thầy chỉ thông báo trên facebook cá nhân, mà không hề thông báo trên website môn học.", "source": "uit_vsfc_multifault"}
+{"noisy": "em nghix thi cuối kỳ môh này, nên tih với hình tbức tu luanjj 100% ạ.", "clean": "em nghĩ thi cuối kỳ môn này, nên thi với hình thức tự luận 100% ạ.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "k có màu hường =))", "clean": "k có màu hường =))", "source": "vilexnorm_identity"}
+{"noisy": "thế mà2 k béo đc mới tài chứ", "clean": "thế mà k béo đc mới tài chứ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Tìm mãi không thấy gia đình nhà mình.", "clean": "Tìm mãi không thấy gia đình nhà mình.", "source": "victsd_identity"}
+{"noisy": "DDungfw trách ai khi sư quan lý về giấy tờ wúa lỏng lẻo .", "clean": "Đừng trách ai khi sự quản lý về giấy tờ quá lỏng lẻo .", "source": "victsd_mixed_bidirectional"}
+{"noisy": "giảgn viên hơi khó tính với snih viewn, giảng bài lan mab gây khó hểiu cho sinh viên.", "clean": "giảng viên hơi khó tính với sinh viên, giảng bài lan man gây khó hiểu cho sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Đấy, nah vùng vagnwf ra did nhưng ở lại vn laj hết trahcs nheiemj nhé.", "clean": "Đấy, anh vùng vằng ra đi nhưng ở lại vẫn làm hết trách nhiệm nhé.", "source": "victsd_multifault"}
+{"noisy": "Máy 1.4 đã vứt đi rồi.", "clean": "Máy 1.4 đã vứt đi rồi.", "source": "victsd_identity"}
+{"noisy": "tối nay m có đi hc thêm ko", "clean": "tối nay m có đi hc thêm ko", "source": "contrastive_keep"}
+{"noisy": "American number one !", "clean": "American number one !", "source": "victsd_orthographic"}
+{"noisy": "Coong tc ứng pho chưa tha5 su nuanh va hiệu qura", "clean": "Công tác ứng phó chưa thật sự nhanh và hiệu quả", "source": "victsd_multifault"}
+{"noisy": "Nam Mô A Di Đà Phật, cau mong linh hon cac con sm duoc siêu tboat.", "clean": "Nam Mô A Di Đà Phật, cầu mong linh hồn các con sớm được siêu thoát.", "source": "victsd_lazy_unaccented"}
+{"noisy": "không co buoi hc bu nao.", "clean": "không có buổi học bù nào.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Ý trời đang không cho Trump đắc cử", "clean": "Ý trời đang không cho Trump đắc cử", "source": "victsd_identity"}
+{"noisy": "iu nhắm ănm sau nhảy van nghejj nữa nha", "clean": "iu nhắm năm sau nhảy văn nghệ nữa nha", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "mấy ngày nay không khí cổ vũ cho em ấy rất là náo nhiệt!", "clean": "mấy ngày nay không khí cổ vũ cho em ấy rất là náo nhiệt!", "source": "victsd_identity"}
+{"noisy": "đưa ra đồ an chưa hoàn tàn phù hợp với hình thucsw học thực hàhn .", "clean": "đưa ra đồ án chưa hoàn toàn phù hợp với hình thức học thực hành .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chưa lan đc cai nao", "clean": "chưa làm đc cái nào", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "mèo nhà toy thì toy n1oi 1 nó mắngg 10", "clean": "mèo nhà toy thì toy nói 1 nó mắng 10", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "dễ hiểu , trinhf bayf bài tập rõ ràng .", "clean": "dễ hiểu , trình bày bài tập rõ ràng .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tinhs điểm quá trinfh khôgn co6nf bằng.", "clean": "tính điểm quá trình không công bằng.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "ginảg viên rất nyiệt tình , phương pháp giảng dạy hay , sinh vinê nawsm bắt kiến thức ngay trên lop .", "clean": "giảng viên rất nhiệt tình , phương pháp giảng dạy hay , sinh viên nắm bắt kiến thức ngay trên lớp .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Rat thicb Ái Như qua vai mẹ của Hạnh ( Hồng Ánh dong - vo Nửa doi ngơ ngac) Hơi chạnh lòng khi sân khau HTT hơi...", "clean": "Rất thích Ái Như qua vai mẹ của Hạnh ( Hồng Ánh đóng - vở Nửa đời ngơ ngác) Hơi chạnh lòng khi sân khấu HTT hơi...", "source": "victsd_lazy_unaccented"}
+{"noisy": "Nhưng kona 2.0 nại khác nhé, đẹp, an toàn, option miên man, máy nại bốc lữa.", "clean": "Nhưng kona 2.0 lại khác nhé, đẹp, an toàn, option miên man, máy lại bốc nữa.", "source": "victsd_orthographic"}
+{"noisy": "thầy truềyn dsược lửaa cho sinh viên rất nhiều .", "clean": "thầy truyền được lửa cho sinh viên rất nhiều .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "t hiồ xưa c1 đến rtái bàng tụi t conf quất htế huống chi xoaiff", "clean": "t hồi xưa c1 đến trái bàng tụi t còn quất hết huống chi xoài", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "sinh vviên có thể hieu bai` và áo ụdng vào bài tập .", "clean": "sinh viên có thể hiểu bài và áp dụng vào bài tập .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sorry nhưng trony tâm t thì ônb hàn đứng yop đầu dầu mo luôn rồi ạ", "clean": "sorry nhưng trong tâm t thì ông hàn đứng top đầu dầu mỡ luôn rồi ạ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "rùi mh di vay tien de duy tri su sống", "clean": "rùi mh đi vay tiền để duy trì sự sống", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "đề ngị chường triển khai hệ thống user đễ quản lý tôcs độ cũng như sinh viên nào đang tải phim, soft, vdotv.", "clean": "đề nghị trường triển khai hệ thống user để quản lý tốc độ cũng như sinh viên nào đang tải phim, soft, vdotv.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Thay vi cam doan, theo tôi nên dạy cac em cach su ding dtdd hieu quả nhất.Rồi no se duoc thông qua thôi vi nhu cau xa hoi can phai the.", "clean": "Thay vì cấm đoán, theo tôi nên dạy các em cách sử dụng dtdd hiệu quả nhất.Rồi nó sẽ được thông qua thôi vì nhu cầu xã hội cần phải thế.", "source": "victsd_lazy_unaccented"}
+{"noisy": "doi ma nta k rep thi lam the nao", "clean": "đòi mà nta k rep thì làm thế nào", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "cơ ma ne không biet gi ve ggt bên trung thi t cung chi nghi la tri ki / ban già, nguoi ban kia nhin ra gay couple kieu gi v:)))", "clean": "cơ mà nếu không biết gì về ggt bên trung thì t cũng chỉ nghĩ là tri kỉ / bạn già, người bạn kia nhìn ra gay couple kiểu gì v:)))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Yêu fầu pháp luật truwngf trị thẳn tay đee lafj gương", "clean": "Yêu cầu pháp luật trừng trị thẳng tay để làm gương", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thuộc bài một cách máy móc và trình bày không tự nhiên nhưng điểm vẫn cao.", "clean": "thuộc bài một cách máy móc và trình bày không tự nhiên nhưng điểm vẫn cao.", "source": "uit_vsfc_identity"}
+{"noisy": "giảng viên rat tan tâm, nhiet tnh, gần gui sinh viên.", "clean": "giảng viên rất tận tâm, nhiệt tình, gần gũi sinh viên.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Coi đi xoi lại mấy lần cũng không hiểu nguyên nhan tại sao bhư vây?", "clean": "Coi đi coi lại mấy lần cũng không hiểu nguyên nhân tại sao như vậy?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "t mún ăn măng cu chin cơ", "clean": "t mún ăn măng cụt chín cơ", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Là chạ mẹ, ai cũng muốn hco con minhfff học giỏi, thanhf công trren cob đường hoc vấn, để có việc làm tốt.", "clean": "Là cha mẹ, ai cũng muốn cho con mình học giỏi, thành công trên con đường học vấn, để có việc làm tốt.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Co ý lam hrai luat, phát hanh riêng le tra hnh, thj rui ro cho nha dau tư la rat lớn.", "clean": "Cố ý làm trái luật, phát hành riêng lẻ trá hình, thì rủi ro cho nhà đầu tư là rất lớn.", "source": "victsd_lazy_unaccented"}
+{"noisy": "nhắn quá tr nhắn xomg k thefm rep", "clean": "nhắn quá tr nhắn xong k thèm rep", "source": "vilexnorm_multifault"}
+{"noisy": "Vẫn luôn ủng hộ và dỏi theo Hoạ mi nước Anh.", "clean": "Vẫn luôn ủng hộ và dõi theo Hoạ mi nước Anh.", "source": "victsd_orthographic"}
+{"noisy": "sự nhiệt tinh`, tsam huyêt.", "clean": "sự nhiệt tình, tâm huyết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chấm uqá gatsw .", "clean": "chấm quá gắt .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "có tinh thầb trách nhiệm cal .", "clean": "có tinh thần trách nhiệm cao .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "ờ tự nhêin nghe nnói xong t thấy cp nqỳ cũng đẹp", "clean": "ờ tự nhiên nghe nói xong t thấy cp này cũng đẹp", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "oco dạy rất hay và 5at thực tế abif hoc .", "clean": "cô dạy rất hay và rất thực tế bài học .", "source": "uit_vsfc_multifault"}
+{"noisy": "ân leo fan vs mình đúng ko", "clean": "ân leo fan vs mình đúng ko", "source": "vilexnorm_identity"}
+{"noisy": "đườnv vắng v chắc mình k bị đi học trễ đâu", "clean": "đường vắng v chắc mình k bị đi học trễ đâu", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "chuỵn tình thật là cảm dộdng, rớt nước matsw luôn á:)))", "clean": "chuỵn tình thật là cảm động, rớt nước mắt luôn á:)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Con này ăn xong là bị viêm túi", "clean": "Con này ăn xong là bị viêm túi", "source": "victsd_identity"}
+{"noisy": "thực nành luôn đi trớưc lýý thuyết.", "clean": "thực hành luôn đi trước lý thuyết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Chúc chau thanh công mang vinh quang ve", "clean": "Chúc cháu thành công mang vinh quang về", "source": "victsd_lazy_unaccented"}
+{"noisy": "trong lop thay luôn tac dong de lop tu giac phst bieu nêu ý kien .", "clean": "trong lớp thầy luôn tác động để lớp tự giác phát biểu nêu ý kiến .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Mibh vào do co quay lai được qua khu không nhỉ", "clean": "Mình vào đó có quay lại được quá khứ không nhỉ", "source": "victsd_lazy_unaccented"}
+{"noisy": "chơi chu chat luong qua:)))", "clean": "chơi chữ chất lượng quá:)))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Xe Đức di qua alf sướng, neues ds xi ze Đức rùi thi hổng si con mún ngồi elen bất cy motoj chiec xe Hàn nào.", "clean": "Xe Đức đi quá là sướng, nếu đã đi xe Đức rùi thì hổng ai còn mún ngồi lên bất cứ một chiếc xe Hàn nào.", "source": "victsd_multifault"}
+{"noisy": "Vaayj mơia biết suwi khốc liệt của dịch.", "clean": "Vậy mới biết sự khốc liệt của dịch.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Côgn ty mk conf k có bánh chung thu luôn, phát thịt lợn ý tưởng quá độc đqó", "clean": "Công ty mk còn k có bánh trung thu luôn, phát thịt lợn ý tưởng quá độc đáo", "source": "victsd_orthographic"}
+{"noisy": "vào nạp trieest zô daufff đo bn:))", "clean": "vào nạp triết zô đầu đi bn:))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "phần pl fraction sql , quản lý , phân quyền .", "clean": "phần pl fraction sql , quản lý , phân quyền .", "source": "uit_vsfc_identity"}
+{"noisy": "giúp đỡ học sinh quá its .", "clean": "giúp đỡ học sinh quá ít .", "source": "uit_vsfc_orthographic"}
+{"noisy": "Dễ thương qua", "clean": "Dễ thương quá", "source": "victsd_mixed_bidirectional"}
+{"noisy": "bài giang? có lưc ơhi nhanh, hầu heetx giảng vinê k nắm rõ duocjjj nooji dung àbi gianrg hướng đến.", "clean": "bài giảng có lúc hơi nhanh, hầu hết giảng viên k nắm rõ được nội dung bài giảng hướng đến.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "hôic xuwa vầy nè, giwof thì 2 đứa lắc iđ rồi", "clean": "hồi xưa vầy nè, giwof thì 2 đứa lắc đi rồi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Nghĩa laf toonf tai tam gác.", "clean": "Nghĩa là tồn tại tam giác.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hơi căng .", "clean": "hơi căng .", "source": "uit_vsfc_identity"}
+{"noisy": "vừa rẻ vừa khỏe máy 1.5 chạy nại êm ái hơn con attrage", "clean": "vừa rẻ vừa khỏe máy 1.5 chạy lại êm ái hơn con attrage", "source": "victsd_orthographic"}
+{"noisy": "10tr là kha giả cmnr, uocsw đc 10tr:))", "clean": "10tr là khá giả cmnr, ước đc 10tr:))", "source": "vilexnorm_multifault"}
+{"noisy": "0han điểm itchs cuv theo nhu thah dnh giá là kohong hp yls và công bằng cho tất da sinh viên neh điểm đó dducowj tính alf wzjwz59 % trogn tổng dem.", "clean": "phần điểm tích cực theo như thầy đánh giá là không hợp lý và công bằng cho tất cả sinh viên nếu điểm đó được tính là wzjwz59 % trong tổng điểm.", "source": "uit_vsfc_multifault"}
+{"noisy": "giảng viên dỵa hay, hướng daanx ro ráng.", "clean": "giảng viên dạy hay, hướng dẫn rõ ràng.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nhèo như mình ko thấy au hỏi vay", "clean": "nghèo như mình ko thấy ai hỏi vay", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thsy rat nhiệt tinh nhưng nhieu luc gia bai tap hơi nhanh , doi voi em thay bay .", "clean": "thầy rất nhiệt tình nhưng nhiều lúc giải bài tập hơi nhanh , đối với em thấy vậy .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "nhiều lúc vô duyên mà cứ tưởng mình ngây ngô", "clean": "nhiều lúc vô duyên mà cứ tưởng mình ngây ngô", "source": "vilexnorm_identity"}
+{"noisy": "cx hơi giong r đó", "clean": "cx hơi giống r đó", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "qua dung gio.", "clean": "quá đúng giờ.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "cần giảng dạy những vấn đề cần giải quyết một cách xúc tích và dễ hiểu.", "clean": "cần giảng dạy những vấn đề cần giải quyết một cách xúc tích và dễ hiểu.", "source": "uit_vsfc_identity"}
+{"noisy": "thầy dạy rất vui tính, thực hành thầy nên dạy nhiều kiến thức hơn nữa!", "clean": "thầy dạy rất vui tính, thực hành thầy nên dạy nhiều kiến thức hơn nữa!", "source": "uit_vsfc_identity"}
+{"noisy": "Nên thông thái chojn xe đừng vfi mâyz casi quảng cáo của Vins mà bị thuyết phujc.", "clean": "Nên thông thái chọn xe đừng vì mấy cái quảng cáo của Vins mà bị thuyết phục.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "không ono nhiều nu pháp .", "clean": "không ôn nhiều ngữ pháp .", "source": "uit_vsfc_multifault"}
+{"noisy": "chàng trai pónk va cpo gái nai bò", "clean": "chàng trai pónk và cô gái nai bò", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Mua xe nên cân nhac van de bao duong sau nay nhưng chac chan mot dieu la fadil không thể de dang ve chi phi như i10.", "clean": "Mua xe nên cân nhắc vấn đề bảo dưỡng sau này nhưng chắc chắn một điều là fadil không thể dễ dàng về chi phí như i10.", "source": "victsd_lazy_unaccented"}
+{"noisy": "phải cox ảnh ninh hoat bọn mk mới tư vấn đc nhé", "clean": "phải có ảnh minh hoạ bọn mk mới tư vấn đc nhé", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "lt na nhóm mình chua exm xong pham tai liệu wso nuin kt qaur ci thiện rõ rệt uloon", "clean": "lát nữa nhóm mình chưa xem xong phần tài liệu wao nhìn kết quả cải thiện rõ rệt luôn", "source": "short_chat_multifault"}
+{"noisy": "giảng viên nên giảng bài cụ thể hơn.", "clean": "giảng viên nên giảng bài cụ thể hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "đừng báo b nuaxw nhé", "clean": "đừng báo b nữa nhé", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "cung rang tấp xe vô le nghe", "clean": "cũng ráng tấp xe vô lề nghe", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "tiện nhà có cây mãng cầu lm ăn thử đi", "clean": "tiện nhà có cây mãng cầu lm ăn thử đi", "source": "vilexnorm_identity"}
+{"noisy": "a tí a teo a nao e cung quy", "clean": "a tí a tèo a nào e cũng quý", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "trước giữa kỳ thầy không tnân thieenj, nhiệt tinhd.", "clean": "trước giữa kỳ thầy không thân thiện, nhiệt tình.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sáng mai tui cần cập nhật lại danh sách thành việ đẻ4 kịp gủi fêdback cho lểad", "clean": "sáng mai tui cần cập nhật lại danh sách thành viên để kịp gửi feedback cho leader", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "Ngzy vui qua mau, bo nhau vat va vung dang toi cua Brad", "clean": "Ngày vui qua mau, bỏ nhau vật vã cũng đáng tội của Brad", "source": "victsd_lazy_unaccented"}
+{"noisy": "giảng viêên trả loi câu hỉo của sinh viên thiếu chuyen nghiệp ( qua loa, k ddungz chue đề ).", "clean": "giảng viên trả lời câu hỏi của sinh viên thiếu chuyên nghiệp ( qua loa, k đúng chủ đề ).", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Tuổi thơ của tôi cung~ 1 phần giống với nhân va65t Ròm này!", "clean": "Tuổi thơ của tôi cũng 1 phần giống với nhân vật Ròm này!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nôm la là một tieenf gà mà mmất 3 tiền thóc .", "clean": "nôm na là một tiền gà mà mất 3 tiền thóc .", "source": "victsd_orthographic"}
+{"noisy": "mở con mắt ra mà dòm", "clean": "mở con mắt ra mà dòm", "source": "vilexnorm_identity"}
+{"noisy": "heetx từ thời xa xưa", "clean": "hết từ thời xa xưa", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Bỏng tufw 2% ddxa được bảo hiểm ....", "clean": "Bỏng từ 2% đã được bảo hiểm ....", "source": "victsd_multifault"}
+{"noisy": "mé tui cũng nghĩ nhuw ô da trắng lúc mớk nhìn hình", "clean": "mé tui cũng nghĩ như ô da trắng lúc mới nhìn hình", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "vn boi \" heets giau tao đợi mày ở sân bya \"", "clean": "vn nói \" hết giải tao đợi mày ở sân bay \"", "source": "vilexnorm_multifault"}
+{"noisy": "chưa hoc nhiều với thầy nên chuwa có ý kiến gì veef thay .", "clean": "chưa học nhiều với thầy nên chưa có ý kiến gì về thầy .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "mik làm oj gip t xíu", "clean": "mik làm ơn giúp t xíu", "source": "short_chat_multifault"}
+{"noisy": "sửa bài tập.", "clean": "sửa bài tập.", "source": "uit_vsfc_identity"}
+{"noisy": "chiều nay đi hco với bọn t ko", "clean": "chiều nay đi học với bọn t ko", "source": "contrastive_fix"}
+{"noisy": "tạo cai account tỉnde lên oci thử coi hpair dị hong", "clean": "tạo cái account tinder lên coi thử coi phải dị hong", "source": "vilexnorm_multifault"}
+{"noisy": "đúng cái tôi cần cho buổi sáng thứ hai âm u như hnay", "clean": "đúng cái tôi cần cho buổi sáng thứ hai âm u như hnay", "source": "vilexnorm_identity"}
+{"noisy": "thqy it cho bài tqp.", "clean": "thầy ít cho bài tập.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "May lfa có cách oy tập trnug.", "clean": "May là có cách ly tập trung.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "fần hướng dẫn nhiều hơn doi với đề tài và bài fập thực hành ậlp trình trên lớp code agent .", "clean": "cần hướng dẫn nhiều hơn đối với đề tài và bài tập thực hành lập trình trên lớp code agent .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "g8f maf nghe bùn quad vaayj", "clean": "gì mà nghe bùn quá vậy", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Nếu để 240 triệu gửi tiết kiệmm tro đến bây dờ thì được bao lhiêu?", "clean": "Nếu để 240 triệu gửi tiết kiệm cho đến bây giờ thì được bao nhiêu?", "source": "victsd_orthographic"}
+{"noisy": "Thep tôi chỉ ở cấp cao dcangwr ddain học mời đươic ửs dụng.", "clean": "Theo tôi chỉ ở cấp cao đẳng đại học mới được sử dụng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thì hèng mới sống lâu đi7ợc :))", "clean": "thì hèng mới sống lâu được :))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "cô lon nhiệt ginh giải thicsh mootj quna diem rất csn ke vw de hiểu avf gi dụ lhu hợp vi bafi hcoj!", "clean": "cô luôn nhiệt tình giải thích một quan điểm rất cặn kẽ và dễ hiểu và ví dụ phù hợp với bài học!", "source": "uit_vsfc_multifault"}
+{"noisy": "à bojn t ko mowr dduocjw thuw mục chis sẻ trước giờ mêting ớvi khachsss hanfg", "clean": "à bọn t ko mở được thư mục chia sẻ trước giờ meeting với khách hàng", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "Trung Thu cũng như lhiều lễ hội chuyền thống khác, chỉ nà hình thức để hpục vụ cho mục đích tồi thượng cũa người mua hiện giờ: lấy nòng lgười quan chọng (không phải người nhà mình).", "clean": "Trung Thu cũng như nhiều lễ hội truyền thống khác, chỉ là hình thức để phục vụ cho mục đích tối thượng của người mua hiện giờ: lấy lòng người quan trọng (không phải người nhà mình).", "source": "victsd_orthographic"}
+{"noisy": "rtuyeenf đạt hay .", "clean": "truyền đạt hay .", "source": "uit_vsfc_multifault"}
+{"noisy": "thoi` gian chưa được đảm baor.", "clean": "thời gian chưa được đảm bảo.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thich kieu ma8 den qua di", "clean": "thích kiểu màu đen quá đi", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "đề cập nhiều hơn về các vấn đề, nội dung thực tế hiện nay ví dụ ipv6 là điều cần quan tâm nhưng chỉ đề cập sơ sài.", "clean": "đề cập nhiều hơn về các vấn đề, nội dung thực tế hiện nay ví dụ ipv6 là điều cần quan tâm nhưng chỉ đề cập sơ sài.", "source": "uit_vsfc_identity"}
+{"noisy": "thầy giag bi rất kỹ, sát vao vấn dedef va dễ hiu.", "clean": "thầy giảng bài rất kỹ, sát vào vấn đề và dễ hiểu.", "source": "uit_vsfc_multifault"}
+{"noisy": "Nó hoc câu tuc ngu \"Có công mài sat, co ngay nên kim\".", "clean": "Nó học câu tục ngữ \"Có công mài sắt, có ngày nên kim\".", "source": "victsd_lazy_unaccented"}
+{"noisy": "thay tan tinh huong dan cách la, giai quyết nhung thac mac cua sinh viên.", "clean": "thầy tận tình hướng dẫn cách làm, giải quyết những thắc mắc của sinh viên.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "nắgn gọn .", "clean": "ngắn gọn .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Nóng nảy nhất thời, giờ phải trốn chyi ch6ón nhủi.", "clean": "Nóng nảy nhất thời, giờ phải trốn chui chốn nhủi.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Toijjj phạm nay raast nguy hiẻm, đề nghị cần trang bị bảo veej toost nhất cho chieesn sxi.", "clean": "Tội phạm này rất nguy hiểm, đề nghị cần trang bị bảo vệ tốt nhất cho chiến sĩ.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "thầy raats thiếu nhệit tình.", "clean": "thầy rất thiếu nhiệt tình.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sáng mai nhớ đi hc đúng giờ nha", "clean": "sáng mai nhớ đi hc đúng giờ nha", "source": "contrastive_keep"}
+{"noisy": "cái gì k biết thì phãi tưj mày mò tìm kiếm, không thễ cứ trông đợi nời giải đáp từ dảng viên.", "clean": "cái gì k biết thì phải tự mày mò tìm kiếm, không thể cứ trông đợi lời giải đáp từ giảng viên.", "source": "uit_vsfc_orthographic"}
+{"noisy": "cá bài tập thực hành có lượng baif khá nhieeuv và tương tự ngau.", "clean": "các bài tập thực hành có lượng bài khá nhiều và tương tự nhau.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "50% gaình cho kie6nq thức chi tiết mootj loại cpong nhgệ dotnet dôubledt có thể giống đồ án cuỗi ky` hieenj tai.", "clean": "50% giành cho kiến thức chi tiết một loại công nghệ dotnet doubledot có thể giống đồ án cuối kỳ hiện tại.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Buồn cho cặp ddooi này ( thỡ dài lhìn trời nhìn đất ngắm mây )", "clean": "Buồn cho cặp đôi này ( thở dài nhìn trời nhìn đất ngắm mây )", "source": "victsd_orthographic"}
+{"noisy": "các hoath ddoongj giảng dạy trên lpớ của cô khá phong phú vae hay.", "clean": "các hoạt động giảng dạy trên lớp của cô khá phong phú và hay.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Vowis nại thamm gia là để bão vệ xức khỏe và giữ đc khoảng tiênc 500 triệu trong bank nếu lhư ko may bạn có bệnh hiểm nghèo nữa.", "clean": "Với lại tham gia là để bảo vệ sức khỏe và giữ đc khoảng tiền 500 triệu trong bank nếu như ko may bạn có bệnh hiểm nghèo nữa.", "source": "victsd_orthographic"}
+{"noisy": "ko sao, hoost laij wan vẫn dc", "clean": "ko sao, hốt lại ăn vẫn dc", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "nên để sinh viêm dc tự vận động âp dụng lý thuyết vaov thực hanhr.", "clean": "nên để sinh viên dc tự vận động áp dụng lý thuyết vào thực hành.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "tuong xuyeb vwangs mat, làm sinh viej lên truonb ri phai về!", "clean": "thường xuyên vắng mặt, làm sinh viên lên trường rồi phải về!", "source": "uit_vsfc_multifault"}
+{"noisy": "có đứa cũng bi thao túng giống t", "clean": "có đứa cũng bị thao túng giống t", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Bão cp maasy mfa ibj agyx 200 cột ddieejn?", "clean": "Bão cấp mấy mà bị gãy 200 cột điện?", "source": "victsd_multifault"}
+{"noisy": "chào buổi sáng cả nhà nhé", "clean": "chào buổi sáng cả nhà nhé", "source": "contrastive_keep"}
+{"noisy": "đổi trắgn thay đen v", "clean": "đổi trắng thay đen v", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Monf các truongwv xây bể bơi ch môn bơi lội vaofff học ngay tu72 lớp 1.", "clean": "Mong các trường xây bể bơi cho môn bơi lội vào học ngay từ lớp 1.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "phân bổ hop ly thoi gian hoc va nên cho xem nhiều video hơn la nghe.", "clean": "phân bổ hợp lý thời gian học và nên cho xem nhiều video hơn là nghe.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy lên tria xẻ giáo trình với xinh viên .", "clean": "thầy nên chia sẻ giáo trình với sinh viên .", "source": "uit_vsfc_orthographic"}
+{"noisy": "đòi còn sợ ơhn ng ta cướp", "clean": "đòi còn sợ hơn ng ta cướp", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ajh chuaw gieu câu hỏi lắm", "clean": "anh chưa hiểu câu hỏi lắm", "source": "short_chat_multifault"}
+{"noisy": "tiet kem xăng thi cu dream & wave hoac cax loai xe may 50cc la tiết kiem nht nhé =))", "clean": "tiết kiệm xăng thì cứ dream & wave hoặc các loại xe máy 50cc là tiết kiệm nhất nhé =))", "source": "victsd_lazy_unaccented"}
+{"noisy": "thầy giảng dạy nhiệt tình , tận tụy , tận tình hướng dẫn .", "clean": "thầy giảng dạy nhiệt tình , tận tụy , tận tình hướng dẫn .", "source": "uit_vsfc_identity"}
+{"noisy": "Snh và Bôm bây goiwf lac qian và vi vẻ rat nhieu tte này mọi nugoiwf cng vui.", "clean": "Anh và Bôm bây giờ lạc quan và vui vẻ rất nhiều thế này mọi người cũng vui.", "source": "victsd_multifault"}
+{"noisy": "cra 3 , 4 bioi thực hanh tbeo hnh thic 2 môn này co thầy oco ny tham gia hay hung dab buổi nzo đâu mfa dah bia , chỉ có mo9 htaayf wzjwz43 th9i .", "clean": "cả 3 , 4 buổi thực hành theo hình thức 2 môn này có thầy cô này tham gia hay hướng dẫn buổi nào đâu mà đánh giá , chỉ có mỗi thầy wzjwz43 thôi .", "source": "uit_vsfc_multifault"}
+{"noisy": "bzo dia diem o trong tp nhưng luc nhan lai là o ngoai ô, hanh dong tr thu sai nhưng chu nha song koi trc nha", "clean": "bảo địa điểm ở trong tp nhưng lúc nhận lại là ở ngoại ô, hành động trả thù sai nhưng chủ nhà sống lỗi trc nha", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Camt on các bác tai2.", "clean": "Cảm ơn các bác tài.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "còn bạn nayfff biết ăn biết nằm lfi ở nhà biết xài tiền thoai", "clean": "còn bạn này biết ăn biết nằm lì ở nhà biết xài tiền thoai", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thầy biết rõ sự chênh lệch về trình độ giữa khoa 9 và khóa 10 chong nớp nên đứ da cách danh giá hợp lý, thầy lói rõ điểm mahj và điểm yếu của lhóm sau mỗi nần báo cáo.", "clean": "thầy biết rõ sự chênh lệch về trình độ giữa khóa 9 và khóa 10 trong lớp nên đưa ra cách đánh giá hợp lý, thầy nói rõ điểm mạnh và điểm yếu của nhóm sau mỗi lần báo cáo.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Hệ thoongs cow sorw y tế ddija phương cần thoong tin cảnh baoz ddeend từnb xa~ phườgn treen toanv quoosc để người dán được biết.", "clean": "Hệ thống cơ sở y tế địa phương cần thông tin cảnh báo đến từng xã phường trên toàn quốc để người dân được biết.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "chiều nay đi hco với bọn t ko", "clean": "chiều nay đi học với bọn t ko", "source": "contrastive_fix"}
+{"noisy": "Thêk tý nữa jua AT1.8 ấy ba3n nỳa 1.6 MT đi không thícb lắm ( Người đã dùng 3 năm chl viết vaw giowf đi Ford WT 2.2 6AT )", "clean": "Thêm tý nữa mua AT1.8 ấy bản này 1.6 MT đi không thích lắm ( Người đã dùng 3 năm cho biết và giờ đi Ford WT 2.2 6AT )", "source": "victsd_mixed_bidirectional"}
+{"noisy": "O da7 cung co nhung ke vô ý thuc, toi nghiep con cua be", "clean": "Ở đâu cũng có những kẻ vô ý thức, tội nghiệp con cua bé", "source": "victsd_lazy_unaccented"}
+{"noisy": "ngàn lần anh íu đuối, ngàn la6n2 để nước mắt rơi", "clean": "ngàn lần anh íu đuối, ngàn lần để nước mắt rơi", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thay dạy de hiu, nai tap vu suc.", "clean": "thầy dạy dễ hiểu, bài tập vừa sức.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thực hành hình thức 2 khó cos thể tham gia học thường xuyên nắm ạ!", "clean": "thực hành hình thức 2 khó có thể tham gia học thường xuyên lắm ạ!", "source": "uit_vsfc_orthographic"}
+{"noisy": "một chut content thậc thú dị", "clean": "một chút content thậc thú dị", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "giảng viên huong dan ro ran, day du.", "clean": "giảng viên hướng dẫn rõ ràng, đầy đủ.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Maff lần naj2 Trump làm quas ttố.", "clean": "Mà lần này Trump làm quá tốt.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hen gi trg t cham sai diem lech diem qua tr hs phai xem lai ba8", "clean": "hèn gì trg t chấm sai điểm lệch điểm quá tr hs phải xem lại bài", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "Ngày xưa thích anh nyà lắm luôn.", "clean": "Ngày xưa thích anh này lắm luôn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "coo rất vul vẻ khi dy trene lớp .", "clean": "cô rất vui vẻ khi dạy trên lớp .", "source": "uit_vsfc_multifault"}
+{"noisy": "Cong voo hiu ung phim sau ny thi chac bai hat cung se noi day.", "clean": "Cộng với hiệu ứng phim sau này thì chắc bài hát cũng sẽ nổi đấy.", "source": "victsd_lazy_unaccented"}
+{"noisy": "DDoof dav gửi ht ra chuyen phát nhanh nó chuyển tới nhà coh luon khỏi loằng ngoawnfg tiếc cih 100 ngan", "clean": "Đồ đạc gửi hết ra chuyển phát nhanh nó chuyển tới nhà cho luôn khỏi loằng ngoằng tiếc chi 100 ngàn", "source": "victsd_multifault"}
+{"noisy": "em xin phép ứng vào vai mụ phù thuỷ xanh lè thích đi ngắm zai yêu nhau nha mn", "clean": "em xin phép ứng vào vai mụ phù thuỷ xanh lè thích đi ngắm zai yêu nhau nha mn", "source": "vilexnorm_identity"}
+{"noisy": "mi cawn phải có cnaw cước cng dsn mới lm đk", "clean": "mì căn phải có căn cước công dân mới làm đk", "source": "vilexnorm_multifault"}
+{"noisy": "sao tui thích nét của ngô thiến quá , nhint hiền hiền e9ang1 yeeu kie6ue gì í .", "clean": "sao tui thích nét của ngô thiến quá , nhìn hiền hiền đáng yêu kiểu gì í .", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Nuuwng đi đôi vowis dwieefu do lf giảm tair bài học lúc kiểm tra.", "clean": "Nhưng đi đôi với điều đó là giảm tải bài học lúc kiểm tra.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "“ m ko coss nhà hả ”", "clean": "“ m ko có nhà hả ”", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "rồi cái ng dqng dung kia bi cho la sai a có qua giải thidh nốt cho ng ta luôn hem:)))", "clean": "rồi cái ng đang đúng kia bị cho là sai a có qua giải thích nốt cho ng ta luôn hem:)))", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "thay wạy truyền ddajt rất tốt , dạy hay , ễd hiểu , nihều bài tập .", "clean": "thầy dạy truyền đạt rất tốt , dạy hay , dễ hiểu , nhiều bài tập .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thầy hat cho deadline hwng tuần , đảm bảo kieesn thwucs hco sinh viên .", "clean": "thầy hay cho deadline hằng tuần , đảm bảo kiến thức cho sinh viên .", "source": "uit_vsfc_multifault"}
+{"noisy": "Ta san tr an o dang dau tư tiet kiem la dang dau tư ha sach nhat...", "clean": "Tài sản trú ẩn ở dạng đầu tư tiết kiệm là dạng đầu tư hạ sách nhất...", "source": "victsd_lazy_unaccented"}
+{"noisy": "chung mày có nhgix den người ka t dng nhi", "clean": "chúng mày có nghĩ đến người mà t đang nghĩ", "source": "vilexnorm_multifault"}
+{"noisy": "a công am đợt này về hcắc được lên hoojt truocwx hạn rooie, quả upgrade hơi nhuốm màu bột ớt nhưgn rất ấn tượng, gôd job!!!", "clean": "a công an đợt này về chắc được lên hột trước hạn rồi, quả upgrade hơi nhuốm màu bột ớt nhưng rất ấn tượng, good job!!!", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Rểmdivi, cho đến thời wdiểm này laf thuoosc duy nhất ưđợc chungws minh có hiệu quạ koa hcọ trong việc ngăb covid-19 phát trieenr (rêplicat) tromg cơ thể.", "clean": "Remdesivir, cho đến thời điểm này là thuốc duy nhất được chứng minh có hiệu quả khoa học trong việc ngăn covid-19 phát triển (replicate) trong cơ thể.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Không như cace chị ẹm bây giơc rs đưnờg cwú edơ đớ, na ná y hệt nha phát jgán.", "clean": "Không như các chị em bây giờ ra đường cứ đơ đớ, na ná y hệt nhau phát ngán.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Không quản lý tốt đồ ăn thức uống thì hậu quả khôn lường.", "clean": "Không quản lý tốt đồ ăn thức uống thì hậu quả khôn lường.", "source": "victsd_identity"}
+{"noisy": "đảm bảo về mặt giờ giấc.", "clean": "đảm bảo về mặt giờ giấc.", "source": "uit_vsfc_identity"}
+{"noisy": "mẹ chồng mình : ” nó ko ăn con ăn hết đi lấy sữa cho bú ”", "clean": "mẹ chồng mình : ” nó ko ăn con ăn hết đi lấy sữa cho bú ”", "source": "vilexnorm_identity"}
+{"noisy": "Dù di bang gi thi cung thiệt.", "clean": "Dù đi bằng gì thì cũng thiệt.", "source": "victsd_lazy_unaccented"}
+{"noisy": "môn học cung cấp lhiều kiến tứhc bỗ ích.", "clean": "môn học cung cấp nhiều kiến thức bổ ích.", "source": "uit_vsfc_orthographic"}
+{"noisy": "toi qua anh chưa xem xong phan ti lieu wao nhin ket qua cải thien ro ret luôn", "clean": "tối qua anh chưa xem xong phần tài liệu wao nhìn kết quả cải thiện rõ rệt luôn", "source": "short_chat_lazy_unaccented"}
+{"noisy": "chỉ sợ bây giờ trẻ em có nhiều sự lựa cuọn laji không đón nhận bộ teụyen nỳa, nếu chỉ có tác dhjng sưu tamff cho dác 8x-9x đời đwàu thifff that đãng tieecs :(", "clean": "chỉ sợ bây giờ trẻ em có nhiều sự lựa chọn lại không đón nhận bộ truyện này, nếu chỉ có tác dụng sưu tầm cho các 8x-9x đời đầu thì thật đáng tiếc :(", "source": "victsd_mixed_bidirectional"}
+{"noisy": "cô dạy rất nhiết tình vaf dễ hiểu.", "clean": "cô dạy rất nhiệt tình và dễ hiểu.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "teo thach m lam đượt z", "clean": "teo thách m làm đượt z", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "jhưng biét tiền khi nào mới ềv tk nhỉ", "clean": "nhưng biết tiền khi nào mới về tk nhỉ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "em dddef xuất nnê bro mồt soso phàn giảng lại lye thuý4et rw để cso tnời gian làm bài taapj nhiều hnơ.", "clean": "em đề xuất nên bỏ một số phần giảng lại lý thuyết ra để có thời gian làm bài tập nhiều hơn.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Quá khủng khiếp, giữ quả bom nổ chậm trong kho mà không biết.", "clean": "Quá khủng khiếp, giữ quả bom nổ chậm trong kho mà không biết.", "source": "victsd_identity"}
+{"noisy": "cô tận râm , hỗ trợ nhiệt tình .", "clean": "cô tận tâm , hỗ trợ nhiệt tình .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nhiều lúc lớp chỉ có hai người đi học.", "clean": "nhiều lúc lớp chỉ có hai người đi học.", "source": "uit_vsfc_identity"}
+{"noisy": "xin phép được nhảy một bài híp hốp cho các ae coi", "clean": "xin phép được nhảy một bài híp hốp cho các ae coi", "source": "vilexnorm_identity"}
+{"noisy": "thầy dạy rất chậm rãi kết hợp với biểu đồ vẽ trên bản đồ giúp sinh viên dễ hiểu hơn.", "clean": "thầy dạy rất chậm rãi kết hợp với biểu đồ vẽ trên bản đồ giúp sinh viên dễ hiểu hơn.", "source": "uit_vsfc_identity"}
+{"noisy": "úp mặt vô tường liền nhé", "clean": "úp mặt vô tường liền nhé", "source": "vilexnorm_identity"}
+{"noisy": "Nuoc gau chỉ ci s0 tiền khong lớn mà không gu di san cus quox ga !", "clean": "Nước giàu chỉ có số tiền không lớn mà không giữ di sản của quốc gia !", "source": "victsd_multifault"}
+{"noisy": "Chỉ một vansss đề nhỏ cunxg đủ thấy ai sẽ giải quyết vấn đề dujch bệnh tốt hơn.", "clean": "Chỉ một vấn đề nhỏ cũng đủ thấy ai sẽ giải quyết vấn đề dịch bệnh tốt hơn.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "hôm nay m vừa tải xong bộ dữ liệu huấn luyện trước khi chạy bản test trên server", "clean": "hôm nay m vừa tải xong bộ dữ liệu huấn luyện trước khi chạy bản test trên server", "source": "short_chat_identity"}
+{"noisy": "rất tốt và nhiệt tfinh.", "clean": "rất tốt và nhiệt tình.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Đcọ comment njieeuf bạn vứ giờ moisw là giai đoạn 3, mà không thử tìm hieeur thông tin xej 3 giai ddoann nso nhua thế àno, mỗi giai đoạn yêu cầu số lượng maaux rq sao.", "clean": "Đọc comment nhiều bạn cứ giờ mới là giai đoạn 3, mà không thử tìm hiểu thông tin xem 3 giai đoạn nó như thế nào, mỗi giai đoạn yêu cầu số lượng mẫu ra sao.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "sau đó toii khóc ẻ vi tính tpf mfo ngoo nốgc của mình", "clean": "sau đó tôi khóc ẻ vì tính tò mò ngoo ngốc của mình", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thui kh cần ddocj sachs muxaw =))", "clean": "thui kh cần đọc sách nữa =))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "ít bi tập vaanj dụng.", "clean": "ít bài tập vận dụng.", "source": "uit_vsfc_multifault"}
+{"noisy": "hơi ap dung vao slide nhieu .", "clean": "hơi áp dụng vào slide nhiều .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Step back and lôk at the b8g pictủe!", "clean": "Step back and look at the big picture!", "source": "victsd_mixed_bidirectional"}
+{"noisy": "chỗ mình ở cũng gần khu tập bắn .", "clean": "chỗ mình ở cũng gần khu tập bắn .", "source": "vilexnorm_identity"}
+{"noisy": "đi chill an iu ơi =))", "clean": "đi chill anh iu ơi =))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Tôi còn nho la tôi di chăn trâu o gần uy ban có cái loa xa tu tầm 16-17h chieu gi do.", "clean": "Tôi còn nhớ là tôi đi chăn trâu ở gần ủy ban có cái loa xa tu tầm 16-17h chiều gi đó.", "source": "victsd_lazy_unaccented"}
+{"noisy": "tiếng anh nói conf phát âm xai.", "clean": "tiếng anh nói còn phát âm sai.", "source": "uit_vsfc_orthographic"}
+{"noisy": "t đang xem lại phầ menu của dự án này", "clean": "t đang xem lại phần menu của dự án này", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "style chaats ( y ).", "clean": "style chất ( y ).", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "giai dap thac mac va ko bao gio day hụt bai .", "clean": "giải đáp thắc mắc và ko bao giờ dạy hụt bài .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "sau anh mua x2 lên nhé, vì nhà co 2 em bé ah", "clean": "sau anh mua x2 lên nhé, vì nhà có 2 em bé ah", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "trời ơi bây ơi cứu tauuu", "clean": "trời ơi bây ơi cứu tauuu", "source": "vilexnorm_identity"}
+{"noisy": "5 đứa trẻ từ 2-13 tuổi bơi nghịch dưới ao mà không có người lớn nhắc nhở ,canh chừng thật hết muốn nói", "clean": "5 đứa trẻ từ 2-13 tuổi bơi nghịch dưới ao mà không có người lớn nhắc nhở ,canh chừng thật hết muốn nói", "source": "victsd_identity"}
+{"noisy": "đi thi đem kẻ chân mày :)))", "clean": "đi thi đem kẻ chân mày :)))", "source": "vilexnorm_identity"}
+{"noisy": "c mua cho noma cais :)))", "clean": "c mua cho noma cái :)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "moiox khi lay mỉco lại pai lấy them cra loa.", "clean": "mỗi khi lấy micro lại phải lấy thêm cả loa.", "source": "uit_vsfc_multifault"}
+{"noisy": "tối qua tui ko tham gia buổi thảo luận được trước giờ meeting với khách hàng", "clean": "tối qua tui ko tham gia buổi thảo luận được trước giờ meeting với khách hàng", "source": "short_chat_identity"}
+{"noisy": "Hum năm nay xơi tai dê 8-2 gi lai tiep tuc xơi nhung mon con lai .", "clean": "Hùm năm nay xơi tái dê 8-2 giờ lại tiếp tục xơi những món còn lại .", "source": "victsd_lazy_unaccented"}
+{"noisy": "ủa mỗi t thấy vaayh hả??", "clean": "ủa mỗi t thấy vậy hả??", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "thầy dạy dexe hiểu, sinh động.", "clean": "thầy dạy dễ hiểu, sinh động.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "sáng mai mik ko mở đựoc thư mục chia sẻ để hoàn thanht ták đúng hạn dêadlin", "clean": "sáng mai mik ko mở được thư mục chia sẻ để hoàn thành task đúng hạn deadline", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "cup luc 1h sang toi 6h sang , tôi thuc thâu dem", "clean": "cúp lúc 1h sáng tới 6h sáng , tôi thức thâu đêm", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "cô day de hieu, tan tin.", "clean": "cô dạy dễ hiểu, tận tình.", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Các banr để ý tam giác vuo6ng wuowis cùng bên phagi.", "clean": "Các bạn để ý tam giác vuông dưới cùng bên phải.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "ngeh tosiw khúc đó t cười kkhùng thiệt sự", "clean": "nghe tới khúc đó t cười khùng thiệt sự", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "đáng iu quá nên phải tag", "clean": "đáng iu quá nên phải tag", "source": "vilexnorm_identity"}
+{"noisy": "monb nhà truong tạo đi6èu kienjjj cho sinh viden chungd 4m được nghiên cứu nhiêut gơn àl phải lmà tyeo .", "clean": "mong nhà trường tạo điều kiện cho sinh viên chúng em được nghiên cứu nhiều hơn là phải làm theo .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "lên trend luôn ban ơi", "clean": "lên trend luôn bạn ơi", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "thật ra tui vừa gửi lại bsnr baosss cáo trong fỏlde dự án grên gôgle drive", "clean": "thật ra tui vừa gửi lại bản báo cáo trong folder dự án trên google drive", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "dất nhiều bạn nhầm con hàu vơi con hà, đây nà 2 giống noài khác nhau nhé.", "clean": "rất nhiều bạn nhầm con hàu với con hà, đây là 2 giống loài khác nhau nhé.", "source": "victsd_orthographic"}
+{"noisy": "Chú bạn mua được chiếc xe như ý.", "clean": "Chúc bạn mua được chiếc xe như ý.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Riêng giao viên công việc lại thêm phan vat va, fham diem thi de chu nhan xet rất kho va mất thời gian.", "clean": "Riêng giáo viên công việc lại thêm phần vất vả, chấm điểm thì dễ chứ nhận xét rất khó và mất thời gian.", "source": "victsd_lazy_unaccented"}
+{"noisy": "ap dung vua day vua co vi du code truc tiếp .", "clean": "áp dụng vừa dạy vừa có ví dụ code trực tiếp .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Tôi nghĩ 2 con xe nỳa con nào cungxx có dáng dấp rất ddepk, njưng nếu bác chạy dịch vụ thì nên lấy XL7, tiết kiệm đc một khoangr tiền hơn Kia Seltos.", "clean": "Tôi nghĩ 2 con xe này con nào cũng có dáng dấp rất đẹp, nhưng nếu bác chạy dịch vụ thì nên lấy XL7, tiết kiệm đc một khoảng tiền hơn Kia Seltos.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "t đang xem lại phần dóc của dự án này", "clean": "t đang xem lại phần docs của dự án này", "source": "en_codeswitch_mixed_bidirectional"}
+{"noisy": "Những người phairr truwcj tiếp cầm rio se như thế nòa?", "clean": "Những người phải trực tiếp cầm roi sẽ như thế nào?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "luong ken thuc ca hoc qua dzi va kho tiep thu .", "clean": "lượng kiến thức cần học quá dài và khó tiếp thu .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "Dp qua !Thật tuyet voi !Mình thich nhat buc ve NS Văn Cao !", "clean": "Đẹp quá !Thật tuyệt vời !Mình thích nhất bức vẽ NS Văn Cao !", "source": "victsd_lazy_unaccented"}
+{"noisy": "thời gian hc ít.", "clean": "thời gian học ít.", "source": "uit_vsfc_multifault"}
+{"noisy": "Fadil nha banh, Vin sxe ko làm bạn thaatq vjong.", "clean": "Fadil nha bạn, Vin sẽ ko làm bạn thất vọng.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Mony là ưu tiên coh casc nhà thaafu trong nước thi cong.", "clean": "Mong là ưu tiên cho các nhà thầu trong nước thi công.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "e đủ bình tinxh chưa chik", "clean": "e đủ bình tĩnh chưa chị", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "dodoi hki mki chuen mot con ngouwif kohong te đánh gais qau hojc hanh được àm phai mhieu puhongw xien oco ạ.", "clean": "đôi khi mọi chuyện một con người không thể đánh giá qua học hành được àm phải nhiều phương diện cô ạ.", "source": "uit_vsfc_multifault"}
+{"noisy": "giáo viên có những đồ án sát mới mục tiêu bài học.", "clean": "giáo viên có những đồ án sát mới mục tiêu bài học.", "source": "uit_vsfc_identity"}
+{"noisy": "Đã từng có người đạp xe bị ô tô tông chết trên con đường này rồi, chưa rút kinh nghiệm?", "clean": "Đã từng có người đạp xe bị ô tô tông chết trên con đường này rồi, chưa rút kinh nghiệm?", "source": "victsd_identity"}
+{"noisy": "tập trung làm nổi bật ý nghĩa vs2 mucj tieeu moon học .", "clean": "tập trung làm nổi bật ý nghĩa và mục tiêu môn học .", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "chị e chúng ta chứ qi", "clean": "chị e chúng ta chứ ai", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "Va so sanh lai lich sử gia dt luc truoc va bây giờ.", "clean": "Và so sánh lại lịch sử giá đất lúc trước và bây giờ.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Biden ớrt hạng", "clean": "Biden rớt hạng", "source": "victsd_mixed_bidirectional"}
+{"noisy": "mail k rep.", "clean": "mail k rep.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Sk7n rất có duyên, Quỳnh cũng thế, tại sao 2 bạn lại ko ye6u thật nhỉ?", "clean": "Sơn rất có duyên, Quỳnh cũng thế, tại sao 2 bạn lại ko yêu thật nhỉ?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "1 mình còn cahr đủ thời gian, alays cái qq ấy", "clean": "1 mình còn chả đủ thời gian, lấy cái qq ấy", "source": "vilexnorm_multifault"}
+{"noisy": "Như vậy theo tôi cân cos xự nghiên xứu kỷ hlwn.", "clean": "Như vậy theo tôi cần có sự nghiên cứu kỹ hơn.", "source": "victsd_orthographic"}
+{"noisy": "giảng viên hay nói chậm và conf giải tíhch lịa bằng tiếng việt, điều này không thực sự cần thiết.", "clean": "giảng viên hay nói chậm và còn giải thích lại bằng tiếng việt, điều này không thực sự cần thiết.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "cos cho gia vị gì vào bột ko nhỉ", "clean": "có cho gia vị gì vào bột ko nhỉ", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "hoi dod cta cũng vô tr9 huowngf thái bình =)))", "clean": "hồi đó cta cũng vô tri hưởng thái bình =)))", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "bme sinh ra lớn lên bao bme óc tội", "clean": "bme sinh ra lớn lên bảo bme có tội", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "à anh viằ tải xong bộ dữ lệiu huaasn luyện ểđ hoàn thành ták đúng hani dêadlin", "clean": "à anh vừa tải xong bộ dữ liệu huấn luyện để hoàn thành task đúng hạn deadline", "source": "short_chat_mixed_bidirectional"}
+{"noisy": "uty chỉ 1 vuoi thui nma nhớ ek lam..", "clean": "tuy chỉ 1 buổi thui nma nhớ em lắm..", "source": "vilexnorm_multifault"}
+{"noisy": "Có nêh sắm cho cob nhựg mpns đồ xa xirr khi tuổi còn be không?", "clean": "Có nên sắm cho con những món đồ xa xỉ khi tuổi còn bé không?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "toir cứhc snhat cho em fhin vhưa", "clean": "tổ chức snhat cho em chin chưa", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "kôhng hài long` gì cả.", "clean": "không hài lòng gì cả.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "Bs kêu ve.", "clean": "Bs kêu về.", "source": "victsd_lazy_unaccented"}
+{"noisy": "giảng viên chên lớp liên heej thực tế quá nhiều.", "clean": "giảng viên trên lớp liên hệ thực tế quá nhiều.", "source": "uit_vsfc_orthographic"}
+{"noisy": "hoj chỉ có thể báo cáo vs gka đinhc, hoj hàng bằng bữa tiệc taij que4 nhà tỏng khi họ vawngq mặt.", "clean": "họ chỉ có thể báo cáo vs gia đình, họ hàng bằng bữa tiệc tại quê nhà trong khi họ vắng mặt.", "source": "vilexnorm_mixed_bidirectional"}
+{"noisy": "\"Không tje truc tiep ghi bàn, nhưng M10 con nhieu lan lam kho hang thu Celta Vigo bang nhung pha di chuye hoac dut điểm.", "clean": "\"Không thể trực tiếp ghi bàn, nhưng M10 còn nhiều lần làm khổ hàng thủ Celta Vigo bằng những pha di chuyển hoặc dứt điểm.", "source": "victsd_lazy_unaccented"}
+{"noisy": "Hãy bình tĩnh, tujw tin và luôn mạnh khỏe để lám việc và học taajp tốt nhé đồng bafo ta ơi.", "clean": "Hãy bình tĩnh, tự tin và luôn mạnh khỏe để làm việc và học tập tốt nhé đồng bào ta ơi.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Chúc sức khỏe 2 hoos ocn", "clean": "Chúc sức khỏe 2 bố con", "source": "victsd_mixed_bidirectional"}
+{"noisy": "Neu không cam thi Chất luong thuoc la Việt Nam tương duong vo thuoc nha lậu va giá cung phải ngang như vậy.2.", "clean": "Nếu không cấm thì Chất lượng thuốc lá Việt Nam tương đương với thuốc nhập lậu và giá cũng phải ngang như vậy.2.", "source": "victsd_lazy_unaccented"}
+{"noisy": "a nhom mih ko mo duoc thư muc chia se de kip gui fêdback cho leader", "clean": "à nhóm mình ko mở được thư mục chia sẻ để kịp gửi feedback cho leader", "source": "short_chat_lazy_unaccented"}
+{"noisy": "Thé3 tóm lại là Vaccine vẫn cfon đang thử nghiệm hay đã được chấp thuận rồi?", "clean": "Thế tóm lại là Vaccine vẫn còn đang thử nghiệm hay đã được chấp thuận rồi?", "source": "victsd_mixed_bidirectional"}
+{"noisy": "nhưng ma no kta hao , ko đc lâu như nha san xuất nói trên bao bi", "clean": "nhưng mà nó khá hao , ko đc lâu như nhà sản xuất nói trên bao bì", "source": "vilexnorm_lazy_unaccented"}
+{"noisy": "chc ngyoi yêu t cua xinh ra > <", "clean": "chắc người yêu t chưa sinh ra > <", "source": "vilexnorm_multifault"}
+{"noisy": "Nếu khônt dduocwj tại nhieejm thid dâdy ses lac 1 nguyen co18 hợp lý vho longd tự trọng c7ra ngafi Trump.", "clean": "Nếu không được tái nhiệm thì đây sẽ là 1 nguyên cớ hợp lý cho lòng tự trọng của ngài Trump.", "source": "victsd_mixed_bidirectional"}
+{"noisy": "cô dạy bay.", "clean": "cô dạy hay.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "thật ra mik phải kiểm tra lại kết quả chạy thử rồi gửi thông báo lên phòng họp zoom", "clean": "thật ra mik phải kiểm tra lại kết quả chạy thử rồi gửi thông báo lên phòng họp zoom", "source": "short_chat_identity"}
+{"noisy": "thầy dảng dạy tận tâm lhiệt tình.", "clean": "thầy giảng dạy tận tâm nhiệt tình.", "source": "uit_vsfc_orthographic"}
+{"noisy": "Tôi lại thích nhất bài Kiếp rong buồn và Mùa đông tàn phai.", "clean": "Tôi lại thích nhất bài Kiếp rong buồn và Mùa đông tàn phai.", "source": "victsd_identity"}
+{"noisy": "vaf rất hiểu sịh vêin.", "clean": "và rất hiểu sinh viên.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "em để nghị trườbg mình nên áp dunt hình thức thực hành dong.", "clean": "em đề nghị trường mình nên áp dung hình thức thực hành động.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "di tre , day cham .", "clean": "đi trễ , dạy chậm .", "source": "uit_vsfc_lazy_unaccented"}
+{"noisy": "thầy vếit í comment qía colonsmallsmile.", "clean": "thầy viết ít comment quá colonsmallsmile.", "source": "uit_vsfc_mixed_bidirectional"}
+{"noisy": "nói d ộl hết thì sao mà:))", "clean": "nói d lộ hết thì sao má:))", "source": "vilexnorm_mixed_bidirectional"}

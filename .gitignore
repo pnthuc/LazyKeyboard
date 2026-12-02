@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv/
+
+# Model weights & checkpoints (keep lightweight training_stats.json logs)
+models/*/*
+!models/*/training_stats.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx

@@ -1,0 +1,1574 @@
+{
+  "nom_small": {
+    "label": "Nôm-Small (Off-the-shelf 132M)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 72.18,
+      "DR": 87.25,
+      "DF": 79.0,
+      "CP": 40.74,
+      "CR": 49.24,
+      "CF": 44.59,
+      "WordAcc": 68.05,
+      "DiacriticRecall": 73.22,
+      "ExactMatch": 1.75,
+      "SPR": 47.23,
+      "SPR_abbrev": 38.92,
+      "SPR_english": 53.33,
+      "SPR_entity": 97.37,
+      "OCR": 20.49,
+      "HallucinationRate": 12.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2872,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 84.07,
+      "DR": 79.55,
+      "DF": 81.75,
+      "CP": 51.2,
+      "CR": 48.44,
+      "CF": 49.78,
+      "WordAcc": 74.77,
+      "DiacriticRecall": 75.48,
+      "ExactMatch": 5.75,
+      "SPR": 82.76,
+      "SPR_abbrev": 82.06,
+      "SPR_english": 78.33,
+      "SPR_entity": 98.68,
+      "OCR": 9.18,
+      "HallucinationRate": 2.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2248,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 183,
+        "recall_pct": 64.66
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 94,
+        "recall_pct": 34.43
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 82,
+        "recall_pct": 35.04
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 47,
+        "recall_pct": 33.33
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 7,
+        "recall_pct": 13.46
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 501,
+        "recall_pct": 62.78
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 256,
+        "recall_pct": 58.18
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 181,
+        "recall_pct": 63.96
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 94,
+        "recall_pct": 34.43
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 80,
+        "recall_pct": 34.19
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 45,
+        "recall_pct": 31.91
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 9,
+        "recall_pct": 17.31
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 498,
+        "recall_pct": 62.41
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 244,
+        "recall_pct": 55.45
+      }
+    }
+  },
+  "nom_base": {
+    "label": "Nôm-Base (Off-the-shelf 226M)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 75.45,
+      "DR": 88.09,
+      "DF": 81.28,
+      "CP": 44.7,
+      "CR": 52.19,
+      "CF": 48.16,
+      "WordAcc": 71.04,
+      "DiacriticRecall": 74.51,
+      "ExactMatch": 2.75,
+      "SPR": 53.36,
+      "SPR_abbrev": 38.41,
+      "SPR_english": 83.33,
+      "SPR_entity": 98.68,
+      "OCR": 17.47,
+      "HallucinationRate": 5.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2774,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 89.33,
+      "DR": 82.11,
+      "DF": 85.57,
+      "CP": 55.36,
+      "CR": 50.88,
+      "CF": 53.03,
+      "WordAcc": 77.69,
+      "DiacriticRecall": 76.52,
+      "ExactMatch": 8.75,
+      "SPR": 90.67,
+      "SPR_abbrev": 88.83,
+      "SPR_english": 92.78,
+      "SPR_entity": 100.0,
+      "OCR": 5.98,
+      "HallucinationRate": 0.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2184,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 201,
+        "recall_pct": 71.02
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 103,
+        "recall_pct": 37.73
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 91,
+        "recall_pct": 38.89
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 49,
+        "recall_pct": 34.75
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 6,
+        "recall_pct": 11.54
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 9,
+        "recall_pct": 5.81
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 525,
+        "recall_pct": 65.79
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 256,
+        "recall_pct": 58.18
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 195,
+        "recall_pct": 68.9
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 99,
+        "recall_pct": 36.26
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 89,
+        "recall_pct": 38.03
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 49,
+        "recall_pct": 34.75
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 6,
+        "recall_pct": 11.54
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 9,
+        "recall_pct": 5.81
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 520,
+        "recall_pct": 65.16
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 242,
+        "recall_pct": 55.0
+      }
+    }
+  },
+  "vit5_naive_vsec": {
+    "label": "ViT5-base (Naive VSEC)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 80.92,
+      "DR": 53.2,
+      "DF": 64.2,
+      "CP": 23.56,
+      "CR": 15.49,
+      "CF": 18.69,
+      "WordAcc": 63.25,
+      "DiacriticRecall": 55.99,
+      "ExactMatch": 1.75,
+      "SPR": 92.21,
+      "SPR_abbrev": 93.91,
+      "SPR_english": 85.56,
+      "SPR_entity": 94.74,
+      "OCR": 7.64,
+      "HallucinationRate": 32.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1562,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 94.17,
+      "DR": 24.49,
+      "DF": 38.88,
+      "CP": 48.06,
+      "CR": 12.5,
+      "CF": 19.84,
+      "WordAcc": 66.29,
+      "DiacriticRecall": 58.57,
+      "ExactMatch": 2.5,
+      "SPR": 98.94,
+      "SPR_abbrev": 99.66,
+      "SPR_english": 97.22,
+      "SPR_entity": 97.37,
+      "OCR": 0.92,
+      "HallucinationRate": 2.5,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 618,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 69,
+        "recall_pct": 24.38
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 58,
+        "recall_pct": 21.25
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 51,
+        "recall_pct": 21.79
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 25,
+        "recall_pct": 17.73
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 11,
+        "recall_pct": 21.15
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 9,
+        "recall_pct": 5.81
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 33,
+        "recall_pct": 4.14
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 112,
+        "recall_pct": 25.45
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 61,
+        "recall_pct": 21.55
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 47,
+        "recall_pct": 17.22
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 37,
+        "recall_pct": 15.81
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 17,
+        "recall_pct": 12.06
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 9,
+        "recall_pct": 17.31
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 8,
+        "recall_pct": 5.16
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 28,
+        "recall_pct": 3.51
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 90,
+        "recall_pct": 20.45
+      }
+    }
+  },
+  "bartpho_lazykb": {
+    "label": "BARTpho-Cold (LazyKB-v1)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 84.75,
+      "DR": 57.79,
+      "DF": 68.72,
+      "CP": 18.58,
+      "CR": 12.67,
+      "CF": 15.07,
+      "WordAcc": 63.0,
+      "DiacriticRecall": 56.16,
+      "ExactMatch": 1.75,
+      "SPR": 94.69,
+      "SPR_abbrev": 97.29,
+      "SPR_english": 86.67,
+      "SPR_entity": 93.42,
+      "OCR": 6.33,
+      "HallucinationRate": 37.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1620,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 89.02,
+      "DR": 26.26,
+      "DF": 40.56,
+      "CP": 34.09,
+      "CR": 10.06,
+      "CF": 15.53,
+      "WordAcc": 64.72,
+      "DiacriticRecall": 57.23,
+      "ExactMatch": 1.75,
+      "SPR": 98.23,
+      "SPR_abbrev": 98.82,
+      "SPR_english": 96.11,
+      "SPR_entity": 98.68,
+      "OCR": 1.97,
+      "HallucinationRate": 10.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 701,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 52,
+        "recall_pct": 18.37
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 56,
+        "recall_pct": 20.51
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 45,
+        "recall_pct": 19.23
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 23,
+        "recall_pct": 16.31
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 12,
+        "recall_pct": 23.08
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 36,
+        "recall_pct": 4.51
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 77,
+        "recall_pct": 17.5
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 39,
+        "recall_pct": 13.78
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 49,
+        "recall_pct": 17.95
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 34,
+        "recall_pct": 14.53
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 19,
+        "recall_pct": 13.48
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 10,
+        "recall_pct": 19.23
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 28,
+        "recall_pct": 3.51
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 60,
+        "recall_pct": 13.64
+      }
+    }
+  },
+  "vit5_lazykb": {
+    "label": "ViT5-Cold (LazyKB-v1)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 83.68,
+      "DR": 69.91,
+      "DF": 76.18,
+      "CP": 29.22,
+      "CR": 24.41,
+      "CF": 26.6,
+      "WordAcc": 66.22,
+      "DiacriticRecall": 61.17,
+      "ExactMatch": 4.25,
+      "SPR": 94.21,
+      "SPR_abbrev": 96.62,
+      "SPR_english": 85.56,
+      "SPR_entity": 96.05,
+      "OCR": 8.31,
+      "HallucinationRate": 39.75,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1985,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 93.49,
+      "DR": 31.44,
+      "DF": 47.06,
+      "CP": 58.95,
+      "CR": 19.82,
+      "CF": 29.67,
+      "WordAcc": 68.81,
+      "DiacriticRecall": 62.34,
+      "ExactMatch": 4.75,
+      "SPR": 98.7,
+      "SPR_abbrev": 98.82,
+      "SPR_english": 97.78,
+      "SPR_entity": 100.0,
+      "OCR": 1.33,
+      "HallucinationRate": 5.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 799,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 84,
+        "recall_pct": 29.68
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 93,
+        "recall_pct": 34.07
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 82,
+        "recall_pct": 35.04
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 40,
+        "recall_pct": 28.37
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 24,
+        "recall_pct": 46.15
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 110,
+        "recall_pct": 13.78
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 147,
+        "recall_pct": 33.41
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 68,
+        "recall_pct": 24.03
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 68,
+        "recall_pct": 24.91
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 73,
+        "recall_pct": 31.2
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 28,
+        "recall_pct": 19.86
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 19,
+        "recall_pct": 36.54
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 98,
+        "recall_pct": 12.28
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 117,
+        "recall_pct": 26.59
+      }
+    }
+  },
+  "byt5_lazykb": {
+    "label": "ByT5-small (LazyKB-v1)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 95.89,
+      "DR": 48.15,
+      "DF": 64.11,
+      "CP": 33.28,
+      "CR": 16.71,
+      "CF": 22.25,
+      "WordAcc": 67.68,
+      "DiacriticRecall": 60.7,
+      "ExactMatch": 3.0,
+      "SPR": 97.64,
+      "SPR_abbrev": 97.97,
+      "SPR_english": 95.56,
+      "SPR_entity": 100.0,
+      "OCR": 1.26,
+      "HallucinationRate": 0.75,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1193,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 97.69,
+      "DR": 42.76,
+      "DF": 59.48,
+      "CP": 37.79,
+      "CR": 16.54,
+      "CF": 23.01,
+      "WordAcc": 68.02,
+      "DiacriticRecall": 60.72,
+      "ExactMatch": 3.5,
+      "SPR": 99.29,
+      "SPR_abbrev": 99.83,
+      "SPR_english": 97.22,
+      "SPR_entity": 100.0,
+      "OCR": 0.62,
+      "HallucinationRate": 0.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1040,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 90,
+        "recall_pct": 31.8
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 72,
+        "recall_pct": 26.37
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 82,
+        "recall_pct": 35.04
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 53,
+        "recall_pct": 37.59
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 18,
+        "recall_pct": 34.62
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 13,
+        "recall_pct": 1.63
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 69,
+        "recall_pct": 15.68
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 90,
+        "recall_pct": 31.8
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 72,
+        "recall_pct": 26.37
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 81,
+        "recall_pct": 34.62
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 51,
+        "recall_pct": 36.17
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 18,
+        "recall_pct": 34.62
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 0,
+        "recall_pct": 0.0
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 13,
+        "recall_pct": 1.63
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 68,
+        "recall_pct": 15.45
+      }
+    }
+  },
+  "qwen25_lazykb": {
+    "label": "Qwen2.5-0.5B (LazyKB-v1)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 89.69,
+      "DR": 86.74,
+      "DF": 88.19,
+      "CP": 44.3,
+      "CR": 42.85,
+      "CF": 43.56,
+      "WordAcc": 74.58,
+      "DiacriticRecall": 70.42,
+      "ExactMatch": 8.75,
+      "SPR": 94.1,
+      "SPR_abbrev": 94.92,
+      "SPR_english": 91.67,
+      "SPR_entity": 93.42,
+      "OCR": 6.08,
+      "HallucinationRate": 22.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2298,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 95.97,
+      "DR": 65.11,
+      "DF": 77.58,
+      "CP": 61.54,
+      "CR": 41.75,
+      "CF": 49.75,
+      "WordAcc": 76.91,
+      "DiacriticRecall": 72.8,
+      "ExactMatch": 10.25,
+      "SPR": 98.7,
+      "SPR_abbrev": 99.49,
+      "SPR_english": 96.11,
+      "SPR_entity": 98.68,
+      "OCR": 1.67,
+      "HallucinationRate": 2.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 1612,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 148,
+        "recall_pct": 52.3
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 122,
+        "recall_pct": 44.69
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 129,
+        "recall_pct": 55.13
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 77,
+        "recall_pct": 54.61
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 29,
+        "recall_pct": 55.77
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 17,
+        "recall_pct": 10.97
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 286,
+        "recall_pct": 35.84
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 210,
+        "recall_pct": 47.73
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 142,
+        "recall_pct": 50.18
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 121,
+        "recall_pct": 44.32
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 129,
+        "recall_pct": 55.13
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 77,
+        "recall_pct": 54.61
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 28,
+        "recall_pct": 53.85
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 17,
+        "recall_pct": 10.97
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 273,
+        "recall_pct": 34.21
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 205,
+        "recall_pct": 46.59
+      }
+    }
+  },
+  "vit5_cold_v2": {
+    "label": "ViT5-Cold (LazyKB-v2, 6K)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 83.99,
+      "DR": 82.11,
+      "DF": 83.04,
+      "CP": 34.83,
+      "CR": 34.05,
+      "CF": 34.43,
+      "WordAcc": 69.1,
+      "DiacriticRecall": 63.6,
+      "ExactMatch": 5.75,
+      "SPR": 94.21,
+      "SPR_abbrev": 95.77,
+      "SPR_english": 86.67,
+      "SPR_entity": 100.0,
+      "OCR": 9.54,
+      "HallucinationRate": 44.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2323,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 92.91,
+      "DR": 38.59,
+      "DF": 54.53,
+      "CP": 65.15,
+      "CR": 27.06,
+      "CF": 38.24,
+      "WordAcc": 71.27,
+      "DiacriticRecall": 65.31,
+      "ExactMatch": 6.0,
+      "SPR": 99.29,
+      "SPR_abbrev": 99.66,
+      "SPR_english": 97.78,
+      "SPR_entity": 100.0,
+      "OCR": 1.8,
+      "HallucinationRate": 4.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 987,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 79,
+        "recall_pct": 27.92
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 95,
+        "recall_pct": 34.8
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 84,
+        "recall_pct": 35.9
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 45,
+        "recall_pct": 31.91
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 19,
+        "recall_pct": 36.54
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 69,
+        "recall_pct": 44.52
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 262,
+        "recall_pct": 32.83
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 156,
+        "recall_pct": 35.45
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 59,
+        "recall_pct": 20.85
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 75,
+        "recall_pct": 27.47
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 69,
+        "recall_pct": 29.49
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 37,
+        "recall_pct": 26.24
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 16,
+        "recall_pct": 30.77
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 48,
+        "recall_pct": 30.97
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 206,
+        "recall_pct": 25.81
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 133,
+        "recall_pct": 30.23
+      }
+    }
+  },
+  "nom_small_lazykb_v2": {
+    "label": "LazyKB-v2-Small (Continual 132M, 6K)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 91.34,
+      "DR": 90.61,
+      "DF": 90.98,
+      "CP": 66.78,
+      "CR": 66.25,
+      "CF": 66.51,
+      "WordAcc": 83.97,
+      "DiacriticRecall": 85.45,
+      "ExactMatch": 12.5,
+      "SPR": 87.49,
+      "SPR_abbrev": 91.2,
+      "SPR_english": 70.0,
+      "SPR_entity": 100.0,
+      "OCR": 5.23,
+      "HallucinationRate": 2.75,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2357,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 95.5,
+      "DR": 85.73,
+      "DF": 90.35,
+      "CP": 72.67,
+      "CR": 65.24,
+      "CF": 68.75,
+      "WordAcc": 85.31,
+      "DiacriticRecall": 85.47,
+      "ExactMatch": 16.5,
+      "SPR": 96.58,
+      "SPR_abbrev": 98.48,
+      "SPR_english": 88.89,
+      "SPR_entity": 100.0,
+      "OCR": 2.46,
+      "HallucinationRate": 0.5,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2133,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 220,
+        "recall_pct": 77.74
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 160,
+        "recall_pct": 58.61
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 154,
+        "recall_pct": 65.81
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 94,
+        "recall_pct": 66.67
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 37,
+        "recall_pct": 71.15
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 30,
+        "recall_pct": 19.35
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 586,
+        "recall_pct": 73.43
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 293,
+        "recall_pct": 66.59
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 217,
+        "recall_pct": 76.68
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 158,
+        "recall_pct": 57.88
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 153,
+        "recall_pct": 65.38
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 93,
+        "recall_pct": 65.96
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 36,
+        "recall_pct": 69.23
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 30,
+        "recall_pct": 19.35
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 579,
+        "recall_pct": 72.56
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 284,
+        "recall_pct": 64.55
+      }
+    }
+  },
+  "nom_base_lazykb_v2": {
+    "label": "LazyKB-v2-Base (Continual 226M, 6K)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 95.58,
+      "DR": 91.92,
+      "DF": 93.71,
+      "CP": 80.57,
+      "CR": 77.48,
+      "CF": 79.0,
+      "WordAcc": 89.86,
+      "DiacriticRecall": 89.07,
+      "ExactMatch": 28.0,
+      "SPR": 94.45,
+      "SPR_abbrev": 94.75,
+      "SPR_english": 92.78,
+      "SPR_entity": 96.05,
+      "OCR": 2.59,
+      "HallucinationRate": 0.75,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2285,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 98.02,
+      "DR": 89.77,
+      "DF": 93.72,
+      "CP": 83.78,
+      "CR": 76.73,
+      "CF": 80.1,
+      "WordAcc": 90.5,
+      "DiacriticRecall": 88.99,
+      "ExactMatch": 32.0,
+      "SPR": 98.7,
+      "SPR_abbrev": 100.0,
+      "SPR_english": 93.89,
+      "SPR_entity": 100.0,
+      "OCR": 1.1,
+      "HallucinationRate": 0.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2176,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 236,
+        "recall_pct": 83.39
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 189,
+        "recall_pct": 69.23
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 192,
+        "recall_pct": 82.05
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 111,
+        "recall_pct": 78.72
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 47,
+        "recall_pct": 90.38
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 128,
+        "recall_pct": 82.58
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 619,
+        "recall_pct": 77.57
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 319,
+        "recall_pct": 72.5
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 234,
+        "recall_pct": 82.69
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 190,
+        "recall_pct": 69.6
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 192,
+        "recall_pct": 82.05
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 111,
+        "recall_pct": 78.72
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 46,
+        "recall_pct": 88.46
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 128,
+        "recall_pct": 82.58
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 609,
+        "recall_pct": 76.32
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 313,
+        "recall_pct": 71.14
+      }
+    }
+  },
+  "lazykb_flagship_small_v3": {
+    "label": "LazyKB-Flagship-v3-Small (132M, 24K)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 91.75,
+      "DR": 91.75,
+      "DF": 91.75,
+      "CP": 72.01,
+      "CR": 72.01,
+      "CF": 72.01,
+      "WordAcc": 86.28,
+      "DiacriticRecall": 87.97,
+      "ExactMatch": 17.5,
+      "SPR": 86.78,
+      "SPR_abbrev": 90.52,
+      "SPR_english": 68.89,
+      "SPR_entity": 100.0,
+      "OCR": 5.03,
+      "HallucinationRate": 4.0,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2376,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 96.19,
+      "DR": 87.21,
+      "DF": 91.48,
+      "CP": 78.13,
+      "CR": 70.83,
+      "CF": 74.3,
+      "WordAcc": 87.65,
+      "DiacriticRecall": 87.97,
+      "ExactMatch": 20.75,
+      "SPR": 96.93,
+      "SPR_abbrev": 98.82,
+      "SPR_english": 89.44,
+      "SPR_entity": 100.0,
+      "OCR": 2.1,
+      "HallucinationRate": 1.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2154,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 238,
+        "recall_pct": 84.1
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 183,
+        "recall_pct": 67.03
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 180,
+        "recall_pct": 76.92
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 116,
+        "recall_pct": 82.27
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 45,
+        "recall_pct": 86.54
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 40,
+        "recall_pct": 25.81
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 587,
+        "recall_pct": 73.56
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 322,
+        "recall_pct": 73.18
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 236,
+        "recall_pct": 83.39
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 180,
+        "recall_pct": 65.93
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 177,
+        "recall_pct": 75.64
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 114,
+        "recall_pct": 80.85
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 44,
+        "recall_pct": 84.62
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 40,
+        "recall_pct": 25.81
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 580,
+        "recall_pct": 72.68
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 312,
+        "recall_pct": 70.91
+      }
+    }
+  },
+  "lazykb_flagship_base_v3": {
+    "label": "LazyKB-Flagship-v3-Base (226M, 24K)",
+    "raw": {
+      "num_sentences": 400,
+      "DP": 96.33,
+      "DR": 94.91,
+      "DF": 95.61,
+      "CP": 83.13,
+      "CR": 81.9,
+      "CF": 82.51,
+      "WordAcc": 91.78,
+      "DiacriticRecall": 90.83,
+      "ExactMatch": 34.75,
+      "SPR": 95.4,
+      "SPR_abbrev": 95.26,
+      "SPR_english": 93.89,
+      "SPR_entity": 100.0,
+      "OCR": 2.21,
+      "HallucinationRate": 0.75,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2341,
+      "total_protected_tokens": 847
+    },
+    "guarded": {
+      "num_sentences": 400,
+      "DP": 98.49,
+      "DR": 93.27,
+      "DF": 95.81,
+      "CP": 85.69,
+      "CR": 81.14,
+      "CF": 83.35,
+      "WordAcc": 92.32,
+      "DiacriticRecall": 90.68,
+      "ExactMatch": 39.25,
+      "SPR": 99.29,
+      "SPR_abbrev": 100.0,
+      "SPR_english": 96.67,
+      "SPR_entity": 100.0,
+      "OCR": 0.87,
+      "HallucinationRate": 0.25,
+      "total_tokens": 6275,
+      "total_true_errors": 2376,
+      "total_flagged_errors": 2250,
+      "total_protected_tokens": 847
+    },
+    "phenomena_raw": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 246,
+        "recall_pct": 86.93
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 207,
+        "recall_pct": 75.82
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 212,
+        "recall_pct": 90.6
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 122,
+        "recall_pct": 86.52
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 48,
+        "recall_pct": 92.31
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 140,
+        "recall_pct": 90.32
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 637,
+        "recall_pct": 79.82
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 334,
+        "recall_pct": 75.91
+      }
+    },
+    "phenomena_guarded": {
+      "1_PreIME_Swap": {
+        "total": 283,
+        "recovered": 246,
+        "recall_pct": 86.93
+      },
+      "2_Broken_Telex_QWERTY": {
+        "total": 273,
+        "recovered": 207,
+        "recall_pct": 75.82
+      },
+      "3_Raw_Telex_VNI": {
+        "total": 234,
+        "recovered": 211,
+        "recall_pct": 90.17
+      },
+      "4_Delayed_Modifier": {
+        "total": 141,
+        "recovered": 122,
+        "recall_pct": 86.52
+      },
+      "5_Expressive_Repeat": {
+        "total": 52,
+        "recovered": 48,
+        "recall_pct": 92.31
+      },
+      "6_Reverse_IME_English": {
+        "total": 155,
+        "recovered": 140,
+        "recall_pct": 90.32
+      },
+      "7_Lazy_Unaccented": {
+        "total": 798,
+        "recovered": 627,
+        "recall_pct": 78.57
+      },
+      "8_QWERTY_Char_Slip": {
+        "total": 440,
+        "recovered": 327,
+        "recall_pct": 74.32
+      }
+    }
+  }
+}

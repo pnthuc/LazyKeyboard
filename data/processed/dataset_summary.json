@@ -1,0 +1,12 @@
+{
+  "train_realistic": 9000,
+  "train_naive_vsec": 9000,
+  "val_realistic": 800,
+  "val_naive_vsec": 800,
+  "test_conv_mixed": 300,
+  "test_heavy_telex": 300,
+  "test_clean_preservation": 300,
+  "test_context_ablation": 300,
+  "test_vsec_real": 300,
+  "extra_protected_vocab_size": 472
+}

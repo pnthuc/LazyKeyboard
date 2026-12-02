@@ -1,0 +1,572 @@
+[
+  {
+    "noisy": "xin chao",
+    "clean": "xin chào",
+    "outputs": {
+      "nom_base": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "vit5_lazykb": {
+        "raw": "xin chao",
+        "guarded": "xin chao"
+      },
+      "qwen25_lazykb": {
+        "raw": "xin chao",
+        "guarded": "xin chao"
+      },
+      "vit5_cold_v2": {
+        "raw": "xin chao",
+        "guarded": "xin chao"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      }
+    }
+  },
+  {
+    "noisy": "xn xhao",
+    "clean": "xin chào",
+    "outputs": {
+      "nom_base": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "vit5_lazykb": {
+        "raw": "xn xhao",
+        "guarded": "xn xhao"
+      },
+      "qwen25_lazykb": {
+        "raw": "xn xanh",
+        "guarded": "xn xhao"
+      },
+      "vit5_cold_v2": {
+        "raw": "xn xhao",
+        "guarded": "xn xhao"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "xn o",
+        "guarded": "xn xhao"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "xn xhao",
+        "guarded": "xn xhao"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "xin chào",
+        "guarded": "xin chào"
+      }
+    }
+  },
+  {
+    "noisy": "m la ai",
+    "clean": "m là ai",
+    "outputs": {
+      "nom_base": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "vit5_lazykb": {
+        "raw": "m la ai",
+        "guarded": "m la ai"
+      },
+      "qwen25_lazykb": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "vit5_cold_v2": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "m là ai",
+        "guarded": "m là ai"
+      }
+    }
+  },
+  {
+    "noisy": "sao cha thay thay doi j",
+    "clean": "sao chả thấy thay đổi j",
+    "outputs": {
+      "nom_base": {
+        "raw": "sao cha thay thay đổi j",
+        "guarded": "sao cha thay thay đổi j"
+      },
+      "vit5_lazykb": {
+        "raw": "sao cha thay đổi doi j",
+        "guarded": "sao cha thay thay doi j"
+      },
+      "qwen25_lazykb": {
+        "raw": "sao cha thay thay đi j",
+        "guarded": "sao cha thay thay đi j"
+      },
+      "vit5_cold_v2": {
+        "raw": "sao cha thay đổi thế j",
+        "guarded": "sao cha thay thay doi j"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "sao cha thấy thay đổi j",
+        "guarded": "sao cha thấy thay đổi j"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "sao cha thay thay đổi j",
+        "guarded": "sao cha thay thay đổi j"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "sao cha thấy thay đổi j",
+        "guarded": "sao cha thấy thay đổi j"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "sao cha thấy thay đổi j",
+        "guarded": "sao cha thấy thay đổi j"
+      }
+    }
+  },
+  {
+    "noisy": "co j hot hon bth a",
+    "clean": "có j hot hơn bth à",
+    "outputs": {
+      "nom_base": {
+        "raw": "có j hot hơn bth a",
+        "guarded": "có j hot hơn bth a"
+      },
+      "vit5_lazykb": {
+        "raw": "co j hot hon bth a",
+        "guarded": "co j hot hon bth a"
+      },
+      "qwen25_lazykb": {
+        "raw": "có j hot hong bth a",
+        "guarded": "có j hot hong bth a"
+      },
+      "vit5_cold_v2": {
+        "raw": "có j hot hơn bth a",
+        "guarded": "có j hot hơn bth a"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "có j hớt hơn bth a",
+        "guarded": "có j hớt hơn bth a"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "có j hot hơn bth a",
+        "guarded": "có j hot hơn bth a"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "có j hót hơn bth ạ",
+        "guarded": "có j hót hơn bth a"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "có j hot hơn bth à",
+        "guarded": "có j hot hơn bth a"
+      }
+    }
+  },
+  {
+    "noisy": "đi hc ko",
+    "clean": "đi hc ko",
+    "outputs": {
+      "nom_base": {
+        "raw": "đi hè không",
+        "guarded": "đi hc ko"
+      },
+      "vit5_lazykb": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "qwen25_lazykb": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "vit5_cold_v2": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "đi hc ko",
+        "guarded": "đi hc ko"
+      }
+    }
+  },
+  {
+    "noisy": "đi hco ko",
+    "clean": "đi học ko",
+    "outputs": {
+      "nom_base": {
+        "raw": "đi cho không",
+        "guarded": "đi cho ko"
+      },
+      "vit5_lazykb": {
+        "raw": "đi hco ko",
+        "guarded": "đi hco ko"
+      },
+      "qwen25_lazykb": {
+        "raw": "đi cho ko",
+        "guarded": "đi cho ko"
+      },
+      "vit5_cold_v2": {
+        "raw": "đi hco ko",
+        "guarded": "đi hco ko"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "đi cho ko",
+        "guarded": "đi cho ko"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "đi học ko",
+        "guarded": "đi học ko"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "đi cho ko",
+        "guarded": "đi cho ko"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "đi học ko",
+        "guarded": "đi học ko"
+      }
+    }
+  },
+  {
+    "noisy": "t ko đi hcọ dduowch đâu",
+    "clean": "t ko đi học được đâu",
+    "outputs": {
+      "nom_base": {
+        "raw": "ta không đi học được đến đâu",
+        "guarded": "t ko đi học được đến đâu"
+      },
+      "vit5_lazykb": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      },
+      "qwen25_lazykb": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      },
+      "vit5_cold_v2": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "t ko đi học được bước đâu",
+        "guarded": "t ko đi học dduowch đâu"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "t ko đi học được đâu",
+        "guarded": "t ko đi học được đâu"
+      }
+    }
+  },
+  {
+    "noisy": "t ko di dduocjw daud",
+    "clean": "t ko đi được đâu",
+    "outputs": {
+      "nom_base": {
+        "raw": "t k) đd được jwaudau",
+        "guarded": "t ko đd được daud"
+      },
+      "vit5_lazykb": {
+        "raw": "t ko di chuyển daud",
+        "guarded": "t ko di dduocjw daud"
+      },
+      "qwen25_lazykb": {
+        "raw": "t ko đi được đâu",
+        "guarded": "t ko đi được đâu"
+      },
+      "vit5_cold_v2": {
+        "raw": "t ko đi được đâu daud",
+        "guarded": "t ko đi được đâu daud"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "t ko đi được đâu đâu",
+        "guarded": "t ko đi được đâu đâu"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "t ko đi được đâu",
+        "guarded": "t ko đi được đâu"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "t ko đi được đâu",
+        "guarded": "t ko đi được đâu"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "t ko đi được đâu",
+        "guarded": "t ko đi được đâu"
+      }
+    }
+  },
+  {
+    "noisy": "t ko đi hcoj dau",
+    "clean": "t ko đi học đâu",
+    "outputs": {
+      "nom_base": {
+        "raw": "t không đi chồm đầu",
+        "guarded": "t ko đi chồm đầu"
+      },
+      "vit5_lazykb": {
+        "raw": "t ko đi học dau",
+        "guarded": "t ko đi học dau"
+      },
+      "qwen25_lazykb": {
+        "raw": "t ko đi học đâu",
+        "guarded": "t ko đi học đâu"
+      },
+      "vit5_cold_v2": {
+        "raw": "t ko đi học dau",
+        "guarded": "t ko đi học dau"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "t ko đi h đâu",
+        "guarded": "t ko đi hcoj đâu"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "t ko đi học đâu",
+        "guarded": "t ko đi học đâu"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "t ko đi h đâu",
+        "guarded": "t ko đi hcoj đâu"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "t ko đi học đâu",
+        "guarded": "t ko đi học đâu"
+      }
+    }
+  },
+  {
+    "noisy": "đi học đi maf",
+    "clean": "đi học đi mà",
+    "outputs": {
+      "nom_base": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      },
+      "vit5_lazykb": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      },
+      "qwen25_lazykb": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      },
+      "vit5_cold_v2": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "đi học đi",
+        "guarded": "đi học đi maf"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "đi học đi",
+        "guarded": "đi học đi maf"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "đi học đi mà",
+        "guarded": "đi học đi mà"
+      }
+    }
+  },
+  {
+    "noisy": "mafff",
+    "clean": "mà",
+    "outputs": {
+      "nom_base": {
+        "raw": "mafff",
+        "guarded": "mafff"
+      },
+      "vit5_lazykb": {
+        "raw": "phải",
+        "guarded": "mafff"
+      },
+      "qwen25_lazykb": {
+        "raw": "mà mà",
+        "guarded": "mà mà"
+      },
+      "vit5_cold_v2": {
+        "raw": "mà",
+        "guarded": "mà"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "",
+        "guarded": "mafff"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "mà",
+        "guarded": "mà"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "",
+        "guarded": "mafff"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "mà",
+        "guarded": "mà"
+      }
+    }
+  },
+  {
+    "noisy": "ưao",
+    "clean": "wao",
+    "outputs": {
+      "nom_base": {
+        "raw": "ưới",
+        "guarded": "ưới"
+      },
+      "vit5_lazykb": {
+        "raw": "ưao",
+        "guarded": "ưao"
+      },
+      "qwen25_lazykb": {
+        "raw": "sao",
+        "guarded": "sao"
+      },
+      "vit5_cold_v2": {
+        "raw": "ưao",
+        "guarded": "ưao"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "ưa ưao",
+        "guarded": "ưao"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "ưao",
+        "guarded": "ưao"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "",
+        "guarded": "ưao"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "wao",
+        "guarded": "wao"
+      }
+    }
+  },
+  {
+    "noisy": "mai con` phair mêting",
+    "clean": "mai còn phải meeting",
+    "outputs": {
+      "nom_base": {
+        "raw": "mái cong phair mêting",
+        "guarded": "mái cong phair mêting"
+      },
+      "vit5_lazykb": {
+        "raw": "mai con phair mêting",
+        "guarded": "mai con phair mêting"
+      },
+      "qwen25_lazykb": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      },
+      "vit5_cold_v2": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "mai còn phải mêting",
+        "guarded": "mai còn phải mêting"
+      }
+    }
+  },
+  {
+    "noisy": "t ko đi hcọ dduowch đâu, mai còn phải meeting nữa",
+    "clean": "t ko đi học được đâu, mai còn phải meeting nữa",
+    "outputs": {
+      "nom_base": {
+        "raw": "ta không đi học được đến đâu, mãi còn phải meeting nữa",
+        "guarded": "t ko đi học được đến đâu, mãi còn phải meeting nữa"
+      },
+      "vit5_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "qwen25_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "vit5_cold_v2": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "nom_small_lazykb_v2": {
+        "raw": "t ko đi học được bước đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học dduowch đâu, mai còn phải meeting nữa"
+      },
+      "nom_base_lazykb_v2": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "lazykb_flagship_small_v3": {
+        "raw": "t ko đi học được bước đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học dduowch đâu, mai còn phải meeting nữa"
+      },
+      "lazykb_flagship_base_v3": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      }
+    }
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "lazykb_flagship_small_v3": {
+    "GPU_BF16_Tight_SDPA": {
+      "p50_ms": 413.08,
+      "p95_ms": 800.54,
+      "mean_ms": 467.46,
+      "memory_mb": 268.9
+    },
+    "GPU_BF16_Daemon_With_Gate": {
+      "p50_ms": 492.03,
+      "p95_ms": 756.85,
+      "mean_ms": 479.13,
+      "memory_mb": 268.9,
+      "gate_skip_rate_pct": 6.7
+    },
+    "CPU_FP32": {
+      "p50_ms": 1212.35,
+      "p95_ms": 1758.23,
+      "mean_ms": 1214.81,
+      "memory_mb": 501.9
+    },
+    "CPU_INT8_Dynamic": {
+      "p50_ms": 953.57,
+      "p95_ms": 1340.05,
+      "mean_ms": 977.84,
+      "memory_mb": 145.5
+    }
+  },
+  "lazykb_flagship_base_v3": {
+    "GPU_BF16_Tight_SDPA": {
+      "p50_ms": 1276.65,
+      "p95_ms": 1923.67,
+      "mean_ms": 1269.28,
+      "memory_mb": 458.2
+    },
+    "GPU_BF16_Daemon_With_Gate": {
+      "p50_ms": 1209.62,
+      "p95_ms": 2690.18,
+      "mean_ms": 1409.59,
+      "memory_mb": 458.2,
+      "gate_skip_rate_pct": 6.7
+    },
+    "CPU_FP32": {
+      "p50_ms": 2034.26,
+      "p95_ms": 3059.96,
+      "mean_ms": 2131.64,
+      "memory_mb": 861.9
+    },
+    "CPU_INT8_Dynamic": {
+      "p50_ms": 1703.34,
+      "p95_ms": 3274.69,
+      "mean_ms": 1972.49,
+      "memory_mb": 250.0
+    }
+  }
+}

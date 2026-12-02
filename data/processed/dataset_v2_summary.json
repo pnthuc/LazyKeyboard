@@ -1,0 +1,17 @@
+{
+  "train_v2": 7347,
+  "val_v2": 523,
+  "test_realworld_v2": 400,
+  "test_v2_phenomenon_counts": {
+    "lazy_unaccented_clause": 798,
+    "qwerty_key_slip": 212,
+    "delayed_free_modifier": 141,
+    "pre_ime_transpose": 283,
+    "raw_telex_leak": 234,
+    "broken_telex_qwerty": 273,
+    "diacritic_drop_shift": 131,
+    "reverse_ime_english": 155,
+    "char_omit_or_dup": 97,
+    "expressive_key_repeat": 52
+  }
+}

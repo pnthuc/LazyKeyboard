@@ -1,0 +1,218 @@
+{
+  "models": {
+    "BARTpho-syllable": {
+      "1_clean": {
+        "fertility_tokens_per_word": 1.166,
+        "avg_tokens_per_sentence": 15.37,
+        "chars_per_token": 3.434,
+        "relative_inflation_vs_clean": 1.0
+      },
+      "2_diacritic_drop": {
+        "fertility_tokens_per_word": 1.568,
+        "avg_tokens_per_sentence": 20.67,
+        "chars_per_token": 2.501,
+        "relative_inflation_vs_clean": 1.345
+      },
+      "3_pre_ime_swap_qwerty": {
+        "fertility_tokens_per_word": 2.373,
+        "avg_tokens_per_sentence": 31.29,
+        "chars_per_token": 1.732,
+        "relative_inflation_vs_clean": 2.035
+      },
+      "4_heavy_telex_deformity": {
+        "fertility_tokens_per_word": 2.211,
+        "avg_tokens_per_sentence": 29.15,
+        "chars_per_token": 2.182,
+        "relative_inflation_vs_clean": 1.896
+      }
+    },
+    "ViT5-base": {
+      "1_clean": {
+        "fertility_tokens_per_word": 1.151,
+        "avg_tokens_per_sentence": 15.17,
+        "chars_per_token": 3.479,
+        "relative_inflation_vs_clean": 1.0
+      },
+      "2_diacritic_drop": {
+        "fertility_tokens_per_word": 1.473,
+        "avg_tokens_per_sentence": 19.42,
+        "chars_per_token": 2.662,
+        "relative_inflation_vs_clean": 1.28
+      },
+      "3_pre_ime_swap_qwerty": {
+        "fertility_tokens_per_word": 2.257,
+        "avg_tokens_per_sentence": 29.76,
+        "chars_per_token": 1.821,
+        "relative_inflation_vs_clean": 1.961
+      },
+      "4_heavy_telex_deformity": {
+        "fertility_tokens_per_word": 2.315,
+        "avg_tokens_per_sentence": 30.53,
+        "chars_per_token": 2.083,
+        "relative_inflation_vs_clean": 2.011
+      }
+    },
+    "Qwen2.5-0.5B": {
+      "1_clean": {
+        "fertility_tokens_per_word": 1.272,
+        "avg_tokens_per_sentence": 16.78,
+        "chars_per_token": 3.146,
+        "relative_inflation_vs_clean": 1.0
+      },
+      "2_diacritic_drop": {
+        "fertility_tokens_per_word": 1.627,
+        "avg_tokens_per_sentence": 21.45,
+        "chars_per_token": 2.41,
+        "relative_inflation_vs_clean": 1.279
+      },
+      "3_pre_ime_swap_qwerty": {
+        "fertility_tokens_per_word": 2.221,
+        "avg_tokens_per_sentence": 29.28,
+        "chars_per_token": 1.85,
+        "relative_inflation_vs_clean": 1.746
+      },
+      "4_heavy_telex_deformity": {
+        "fertility_tokens_per_word": 2.214,
+        "avg_tokens_per_sentence": 29.2,
+        "chars_per_token": 2.178,
+        "relative_inflation_vs_clean": 1.741
+      }
+    },
+    "ByT5-small": {
+      "1_clean": {
+        "fertility_tokens_per_word": 5.184,
+        "avg_tokens_per_sentence": 68.35,
+        "chars_per_token": 0.772,
+        "relative_inflation_vs_clean": 1.0
+      },
+      "2_diacritic_drop": {
+        "fertility_tokens_per_word": 4.397,
+        "avg_tokens_per_sentence": 57.98,
+        "chars_per_token": 0.892,
+        "relative_inflation_vs_clean": 0.848
+      },
+      "3_pre_ime_swap_qwerty": {
+        "fertility_tokens_per_word": 5.164,
+        "avg_tokens_per_sentence": 68.09,
+        "chars_per_token": 0.796,
+        "relative_inflation_vs_clean": 0.996
+      },
+      "4_heavy_telex_deformity": {
+        "fertility_tokens_per_word": 5.076,
+        "avg_tokens_per_sentence": 66.94,
+        "chars_per_token": 0.95,
+        "relative_inflation_vs_clean": 0.979
+      }
+    }
+  },
+  "example_probe": {
+    "sentence": "t ko đi hcọ dduowch đâu, mai còn phải meeting nữa",
+    "splits": {
+      "BARTpho-syllable": {
+        "num_tokens": 16,
+        "pieces_preview": [
+          "t",
+          "ko",
+          "đi",
+          "h",
+          "c",
+          "ọ",
+          "d",
+          "duo",
+          "wch",
+          "đâu",
+          ",",
+          "mai",
+          "còn",
+          "phải",
+          "meeting",
+          "nữa"
+        ]
+      },
+      "ViT5-base": {
+        "num_tokens": 18,
+        "pieces_preview": [
+          "t",
+          "ko",
+          "đi",
+          "h",
+          "c",
+          "ọ",
+          "d",
+          "du",
+          "ow",
+          "ch",
+          "đâu",
+          ",",
+          "mai",
+          "còn",
+          "phải",
+          "me",
+          "eting",
+          "nữa"
+        ]
+      },
+      "Qwen2.5-0.5B": {
+        "num_tokens": 16,
+        "pieces_preview": [
+          "t",
+          " ko",
+          " đi",
+          " hc",
+          "ọ",
+          " d",
+          "du",
+          "ow",
+          "ch",
+          " đâu",
+          ",",
+          " mai",
+          " còn",
+          " phải",
+          " meeting",
+          " nữa"
+        ]
+      },
+      "ByT5-small": {
+        "num_tokens": 59,
+        "pieces_preview": [
+          "t",
+          " ",
+          "k",
+          "o",
+          " ",
+          "Ä",
+          "",
+          "i",
+          " ",
+          "h",
+          "c",
+          "á",
+          "»",
+          "",
+          " ",
+          "d",
+          "d",
+          "u",
+          "o",
+          "w",
+          "c",
+          "h",
+          " ",
+          "Ä",
+          "",
+          "Ã",
+          "¢",
+          "u",
+          ",",
+          " ",
+          "m",
+          "a",
+          "i",
+          " ",
+          "c"
+        ]
+      }
+    }
+  }
+}

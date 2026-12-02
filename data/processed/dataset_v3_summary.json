@@ -1,0 +1,30 @@
+{
+  "train_v3_count": 24000,
+  "val_v3_count": 1000,
+  "source_distribution": {
+    "vilexnorm_mixed_bidirectional": 3417,
+    "uit_vsfc_mixed_bidirectional": 3393,
+    "vilexnorm_multifault": 1014,
+    "uit_vsfc_identity": 1203,
+    "victsd_orthographic": 858,
+    "short_chat_lazy_unaccented": 171,
+    "vilexnorm_lazy_unaccented": 1289,
+    "victsd_multifault": 1101,
+    "uit_vsfc_multifault": 1203,
+    "victsd_mixed_bidirectional": 3105,
+    "victsd_lazy_unaccented": 1180,
+    "victsd_identity": 1083,
+    "uit_vsfc_lazy_unaccented": 1309,
+    "contrastive_keep": 290,
+    "uit_vsfc_orthographic": 1048,
+    "short_chat_mixed_bidirectional": 441,
+    "contrastive_fix": 289,
+    "short_chat_identity": 123,
+    "vilexnorm_identity": 911,
+    "short_chat_multifault": 132,
+    "en_codeswitch_identity": 56,
+    "en_codeswitch_lazy_unaccented": 81,
+    "en_codeswitch_mixed_bidirectional": 248,
+    "en_codeswitch_multifault": 55
+  }
+}

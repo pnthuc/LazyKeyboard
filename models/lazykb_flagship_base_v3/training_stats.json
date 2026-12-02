@@ -1,0 +1,23 @@
+{
+  "run_name": "lazykb_flagship_base_v3",
+  "base_model_id": "nrl-ai/vn-spell-correction-base",
+  "arch_type": "seq2seq",
+  "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\lazykb_flagship_base_v3\\merged",
+  "num_epochs": 2,
+  "num_train_samples": 24000,
+  "train_wall_time_sec": 6649.33,
+  "train_peak_vram_mb": 1159.1,
+  "total_params_m": 225.95,
+  "trainable_lora_params_m": 25.95,
+  "best_eval_loss": 0.2597,
+  "eval_history": [
+    {
+      "epoch": 1,
+      "eval_loss": 0.2774
+    },
+    {
+      "epoch": 2,
+      "eval_loss": 0.2597
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "tag": "Prompt Canonical Example",
+    "noisy": "t ko đi hcọ dduowch đâu, mai còn phải meeting nữa",
+    "clean": "t ko đi học được đâu, mai còn phải meeting nữa",
+    "predictions": {
+      "nom_small": {
+        "raw": "Không đi học được che đậy, mài còn phải meeting nữa",
+        "guarded": "t ko đi hcọ dduowch đâu, mai còn phải meeting nữa"
+      },
+      "nom_base": {
+        "raw": "ta không đi học được đến đâu, mãi còn phải meeting nữa",
+        "guarded": "ta không đi học được đến đâu, mãi còn phải meeting nữa"
+      },
+      "vit5_naive_vsec": {
+        "raw": "t ko đi học dduongch đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học dduongch đâu, mai còn phải meeting nữa"
+      },
+      "bartpho_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "vit5_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "byt5_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      },
+      "qwen25_lazykb": {
+        "raw": "t ko đi học được đâu, mai còn phải meeting nữa",
+        "guarded": "t ko đi học được đâu, mai còn phải meeting nữa"
+      }
+    }
+  },
+  {
+    "tag": "Heavy Telex + Entity Protection (TH, API)",
+    "noisy": "bên công ty TH vuwaf update API mosiw treen server test rooif nha",
+    "clean": "bên công ty TH vừa update API mới trên server test rồi nha",
+    "predictions": {
+      "nom_small": {
+        "raw": "bên công ty TH vuwaf Thiếu API mosiw trên server test roi lỗi nhà",
+        "guarded": "bên công ty TH vuwaf Thiếu API mosiw trên server test roi lỗi nhà"
+      },
+      "nom_base": {
+        "raw": "bên công ty TH vuwaf update API mobile treen server test rooif nhà",
+        "guarded": "bên công ty TH vuwaf update API mobile treen server test rooif nha"
+      },
+      "vit5_naive_vsec": {
+        "raw": "bên công ty TH vừa update API mobile treen server test thử nha",
+        "guarded": "bên công ty TH vừa update API mobile treen server test thử nha"
+      },
+      "bartpho_lazykb": {
+        "raw": "bên công ty TH chưa update tiến độ lên server test lại nha",
+        "guarded": "bên công ty TH vuwaf update API mosiw treen server test rooif nha"
+      },
+      "vit5_lazykb": {
+        "raw": "bên công ty TH vừa update xong API lên server test thử nha",
+        "guarded": "bên công ty TH vuwaf update API mosiw treen server test rooif nha"
+      },
+      "byt5_lazykb": {
+        "raw": "bên công ty TH vừa update API mới treen server test rồi nha",
+        "guarded": "bên công ty TH vừa update API mới treen server test rồi nha"
+      },
+      "qwen25_lazykb": {
+        "raw": "bên công ty TH vừa update API mới trên server test rồi nha",
+        "guarded": "bên công ty TH vừa update API mới trên server test rồi nha"
+      }
+    }
+  },
+  {
+    "tag": "Pre-IME Transpose + Code-Switching",
+    "noisy": "chiều nay team mình nhơs kỉêm tra kỹ slied trươcs deadline nhé",
+    "clean": "chiều nay team mình nhớ kiểm tra kỹ slide trước deadline nhé",
+    "predictions": {
+      "nom_small": {
+        "raw": "chiều nay team mình nhờ kỉêm tra kỹ sướt trước đời nhé",
+        "guarded": "chiều nay team mình nhờ kỉêm tra kỹ sướt trước deadline nhé"
+      },
+      "nom_base": {
+        "raw": "chiều nay team mình nhờ kiểm tra kỹ sheed trước s deadline nhé",
+        "guarded": "chiều nay team mình nhờ kiểm tra kỹ sheed trước s deadline nhé"
+      },
+      "vit5_naive_vsec": {
+        "raw": "chiều nay team mình đang kiểm tra kỹ slied trước deadline nhé",
+        "guarded": "chiều nay team mình đang kiểm tra kỹ slied trước deadline nhé"
+      },
+      "bartpho_lazykb": {
+        "raw": "chiều nay team mình chưa kiểm tra kỹ trước deadline nhé",
+        "guarded": "chiều nay team mình nhơs kỉêm tra kỹ slied trươcs deadline nhé"
+      },
+      "vit5_lazykb": {
+        "raw": "chiều nay team mình nhớ kiểm tra kỹ slied trước deadline nhé",
+        "guarded": "chiều nay team mình nhớ kiểm tra kỹ slied trước deadline nhé"
+      },
+      "byt5_lazykb": {
+        "raw": "chiều nay team mình nhơ kỉm tra kỹ slied trước deadline nhé",
+        "guarded": "chiều nay team mình nhơ kỉm tra kỹ slied trước deadline nhé"
+      },
+      "qwen25_lazykb": {
+        "raw": "chiều nay team mình nhớ kịp chuẩn bị trước deadline nhé",
+        "guarded": "chiều nay team mình nhơs kỉêm tra kỹ slied trươcs deadline nhé"
+      }
+    }
+  },
+  {
+    "tag": "VNI Leak + Conversational Shorthand",
+    "noisy": "t vs m ko d9i ho5c kịo đâiu, để tối call video ôn bài nha",
+    "clean": "t vs m ko đi học kịp đâu, để tối call video ôn bài nha",
+    "predictions": {
+      "nom_small": {
+        "raw": "t) vs m không đòi hỏi Sc kịp đâu, để tối call video ôn bài nhà",
+        "guarded": "t) vs m không đòi hỏi Sc kịp đâu, để tối call video ôn bài nhà"
+      },
+      "nom_base": {
+        "raw": "t và m ko d9i ho Sc kịo đau, để tối call video ôn bài nhà",
+        "guarded": "t và m ko d9i ho Sc kịo đau, để tối call video ôn bài nhà"
+      },
+      "vit5_naive_vsec": {
+        "raw": "t vs m ko đi học trễ, để tối call video ôn bài nha",
+        "guarded": "t vs m ko d9i ho5c kịo đâiu, để tối call video ôn bài nha"
+      },
+      "bartpho_lazykb": {
+        "raw": "t vs m ko kịp buổi chiều được, để tối call video hướng bài nha",
+        "guarded": "t vs m ko d9i ho5c kịo đâiu, để tối call video ôn bài nha"
+      },
+      "vit5_lazykb": {
+        "raw": "t vs m ko đi học được đâu, để tối call video ôn bài nha",
+        "guarded": "t vs m ko đi học được đâu, để tối call video ôn bài nha"
+      },
+      "byt5_lazykb": {
+        "raw": "t vs m ko đi học kịo đâu, để tối call video ôn bài nha",
+        "guarded": "t vs m ko đi học kịo đâu, để tối call video ôn bài nha"
+      },
+      "qwen25_lazykb": {
+        "raw": "t vs m ko đi học kịp được, để tối call video nội bài nha",
+        "guarded": "t vs m ko đi học kịp được, để tối call video nội bài nha"
+      }
+    }
+  },
+  {
+    "tag": "Pure Clean Conversational (Zero-Error Preservation Test)",
+    "noisy": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+    "clean": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+    "predictions": {
+      "nom_small": {
+        "raw": "sp dùng oợ lắm nhà shop, giao hàng siêu nhanh lùn, mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      },
+      "nom_base": {
+        "raw": "sp dùng ok lắm nhà shop, giao hàng siêu nhanh lun, mình đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      },
+      "vit5_naive_vsec": {
+        "raw": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun , mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun , mik đánh giá 5 sao"
+      },
+      "bartpho_lazykb": {
+        "raw": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      },
+      "vit5_lazykb": {
+        "raw": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      },
+      "byt5_lazykb": {
+        "raw": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      },
+      "qwen25_lazykb": {
+        "raw": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao",
+        "guarded": "sp dùng ok lắm nha shop, giao hàng siêu nhanh lun, mik đánh giá 5 sao"
+      }
+    }
+  },
+  {
+    "tag": "Cascading Ambiguous Typos + VNU Entity",
+    "noisy": "nhóm sinh viên VNU đang thwr nghieejm mô hìhn ngôn ngưx nhỏ trên GPU",
+    "clean": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+    "predictions": {
+      "nom_small": {
+        "raw": "nhóm sinh viên VNU đang thêm nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thêm nghiệm mô hình ngôn ngữ nhỏ trên GPU"
+      },
+      "nom_base": {
+        "raw": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU"
+      },
+      "vit5_naive_vsec": {
+        "raw": "nhóm sinh viên VNU đang nghiên cứu mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thwr nghieejm mô hìhn ngôn ngưx nhỏ trên GPU"
+      },
+      "bartpho_lazykb": {
+        "raw": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU"
+      },
+      "vit5_lazykb": {
+        "raw": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU"
+      },
+      "byt5_lazykb": {
+        "raw": "nhóm sinh viên VNU đang thứ nghiệm mô hình ngôn ngườ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thứ nghiệm mô hình ngôn ngườ nhỏ trên GPU"
+      },
+      "qwen25_lazykb": {
+        "raw": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU",
+        "guarded": "nhóm sinh viên VNU đang thử nghiệm mô hình ngôn ngữ nhỏ trên GPU"
+      }
+    }
+  }
+]

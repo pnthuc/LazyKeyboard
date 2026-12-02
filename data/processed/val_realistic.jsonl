@@ -1,0 +1,800 @@
+{"noisy": "mình sẽ ko vậy đâu nhỉ", "clean": "mình sẽ ko vậy đâu nhỉ", "num_errors": 0}
+{"noisy": "t đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "t đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 0}
+{"noisy": "t mà thế t ngại thối mặt", "clean": "t mà thế t ngại thối mặt", "num_errors": 0}
+{"noisy": "à quên, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "à quên, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 0}
+{"noisy": "t đòi chỉ sợ cno dỗi .", "clean": "t đòi chỉ sợ cno dỗi .", "num_errors": 0}
+{"noisy": "lm kiểu ảnh so sánh xem nó khác biệt tk nào", "clean": "lm kiểu ảnh so sánh xem nó khác biệt tk nào", "num_errors": 0}
+{"noisy": "t tưởng cảnh trong phim ko á", "clean": "t tưởng cảnh trong phim ko á", "num_errors": 0}
+{"noisy": "còn mà k nhắm đc , hoặc người yêu không hỗ trợ thì khỏi phải ăn thịt , ăn thứ khác", "clean": "còn mà k nhắm đc , hoặc người yêu không hỗ trợ thì khỏi phải ăn thịt , ăn thứ khác", "num_errors": 0}
+{"noisy": "bên VNG chưa xử lý xong lỗi đăng nhập nên kẻo trễ deadline nộp report cho manager mất", "clean": "bên VNG chưa xử lý xong lỗi đăng nhập nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "chiều nay team AI ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "chiều nay team AI ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 0}
+{"noisy": "thằng này hảo , chuẩn bị thủ tục từ con là vừa r ) )", "clean": "thằng này hảo , chuẩn bị thủ tục từ con là vừa r ) )", "num_errors": 0}
+{"noisy": "ê chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra kẻo trễ deadline nộp report cho manager mất", "clean": "ê chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "anw đọc bài thấy đôi này cuti vãi huhu", "clean": "anw đọc bài thấy đôi này cuti vãi huhu", "num_errors": 0}
+{"noisy": "ăn cơm với bố mẹ mà bới bới thế là tới công chuyện r chứ nói gì đến nhà ny ăn cơm mà bới thế", "clean": "ăn cơm với bố mẹ mà bới bới thế là tới công chuyện r chứ nói gì đến nhà ny ăn cơm mà bới thế", "num_errors": 0}
+{"noisy": "lần đầu cx như nhiều lần", "clean": "lần đầu cx như nhiều lần", "num_errors": 0}
+{"noisy": "này, team AI phải sso lưu otàn bộ cơ sở dữ liệu, nhơs nhờ mentor review kỹ phần benchmark nha", "clean": "này, team AI phải sao lưu toàn bộ cơ sở dữ liệu, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "ngta vhỉ vi lựa chọn sai lầm nên đánh đổi cả sự nghiệp , thanh xuân , tương ali , hp ..", "clean": "ngta chỉ vì lựa chọn sai lầm nên đánh đổi cả sự nghiệp , thanh xuân , tương lai , hp ..", "num_errors": 3}
+{"noisy": "kệ mí th toìi đó ik", "clean": "kệ mí th tồi đó ik", "num_errors": 1}
+{"noisy": "toi dd7af thiô nhé , toi cnũg vậy", "clean": "toi đùa thôi nhé , toi cũng vậy", "num_errors": 3}
+{"noisy": "iu để chống lão háo nào =))", "clean": "iu để chống lão hoá nào =))", "num_errors": 1}
+{"noisy": "cứ ting ting ngay thì mowix tn đc chứ cứ chpụ ảnh cầm biển thì chưa biết đc", "clean": "cứ ting ting ngay thì mới tin đc chứ cứ chụp ảnh cầm biển thì chưa biết đc", "num_errors": 3}
+{"noisy": "thèng emm mình thif nó sẽ kêu là \" gớm tocs chị xoã nhwu yêu quaiz \" =)))", "clean": "thèng em mình thì nó sẽ kêu là \" gớm tóc chị xoã như yêu quái \" =)))", "num_errors": 5}
+{"noisy": "không hiểu sao nhint ông nay thôi cũgn thấy buồn cươfi đc =)))", "clean": "không hiểu sao nhìn ông nay thôi cũng thấy buồn cười đc =)))", "num_errors": 3}
+{"noisy": "bat mẹ kieeuf : com cái cyo ăn hc đảng hoàng mà nat mẹ zị đó", "clean": "bà mẹ kiểu : con cái cho ăn hc đàng hoàng mà nạt mẹ zị đó", "num_errors": 6}
+{"noisy": "nhưng t thực sự găpj được người ạđt gpa 3,79 /4 , hcọ boorng 60% , thak bia dầdy sdur sự kiện tuwf lơn1 ddeens bes , lamd đầu àtu hco car koha và thực sưj toả sabgs :)))))", "clean": "nhưng t thực sự gặp được người đạt gpa 3,79 /4 , học bổng 60% , tham gia đầy đủ sự kiện từ lớn đến bé , làm đầu tàu cho cả khoa và thực sự toả sáng :)))))", "num_errors": 19}
+{"noisy": "nhỉ aos tím có cais áo đi tih toán kicm chăc luôn tại t cx óc những nhỏ ngựa =)", "clean": "nhỉ áo tím có cái áo đi thi toán kicm chắc luôn tại t cx có những nhỏ ngựa =)", "num_errors": 5}
+{"noisy": "hôm nay tụi mìhn ko đổi pòhng học sang tòa nhà mới được, ngaòi ra tối nay còn phải ọhp online trên Zoom với team nữa", "clean": "hôm nay tụi mình ko đổi phòng học sang tòa nhà mới được, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "ngaon maf đừng khox nuxaw :((((", "clean": "ngoan mà đừng khox nữa :((((", "num_errors": 3}
+{"noisy": "tui hát hqy mà phải hong bà dà", "clean": "tui hát hay mà phải hong bà dà", "num_errors": 1}
+{"noisy": "rồi đến lũ hầu toà laj8 do bo6c1 ddoongf hành động k sy nghĩ", "clean": "rồi đến lúc hầu toà lại do bốc đồng hành động k suy nghĩ", "num_errors": 5}
+{"noisy": "chiều nay been VNG phải sao luwk toàn ộb cow sở dữ liẹdu vì tối nay òcn phải hop5 online treeb Zoom với team nữa", "clean": "chiều nay bên VNG phải sao lưu toàn bộ cơ sở dữ liệu vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "còn đây là t khi đi đoie nợ nỡ lòng noà chứ ???", "clean": "còn đây là t khi đi đòi nợ nỡ lòng nào chứ ???", "num_errors": 2}
+{"noisy": "ữba nhớ trg c2 c3 quá quả k kịp lớn đúng bằng đầu ngona aty", "clean": "bữa nhớ trg c2 c3 quá quả k kịp lớn đúng bằng đầu ngón tay", "num_errors": 3}
+{"noisy": "lyấ cồhng có để lại hậu quả này ko ạ :)", "clean": "lấy chồng có để lại hậu quả này ko ạ :)", "num_errors": 2}
+{"noisy": "chưa kịp ăn gỏi măng cụt thì tới mangx caauf r", "clean": "chưa kịp ăn gỏi măng cụt thì tới mãng cầu r", "num_errors": 2}
+{"noisy": "mập mkwf là như tn", "clean": "mập mờ là như tn", "num_errors": 1}
+{"noisy": "thaatj ựs lat tụi mình ko kipk gioa hafng tfong buổi sangx rồi, nogài ra nhoww nhờ mentor review kỹ phânf benchmark nha", "clean": "thật sự là tụi mình ko kịp giao hàng trong buổi sáng rồi, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 11}
+{"noisy": "này, t đang chuân4 bj nội dung cho buổi bạo vệ vi2 kẻo trễ deadline nộp report cho manager mất", "clean": "này, t đang chuẩn bị nội dung cho buổi bảo vệ vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": ": ôi tăm cay vs kẹo mút của znh cả", "clean": ": ôi tăm cay vs kẹo mút của anh cả", "num_errors": 1}
+{"noisy": "này, t hpải sao ljwu toàn bô xơ aở ữd liệu nên tối nay còn phỉ hojp online trên Zoom với team nữa", "clean": "này, t phải sao lưu toàn bộ cơ sở dữ liệu nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "thâtr zu75 là team AI phải áo lưu toàn bộ cơ sở dữ liệu, xòn xuôi thì merge pull request rồi chyạ test lại nhé", "clean": "thật sự là team AI phải sao lưu toàn bộ cơ sở dữ liệu, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "sao mà bà gia nghê đẹp dữ v tr đó giờ k de ý bhưng mà nhìn post này dính bả liền", "clean": "sao mà bà gia nghê đẹp dữ v tr đó giờ k để ý nhưng mà nhìn post này dính bả liền", "num_errors": 2}
+{"noisy": "cls 0đ ớvi 1đ chứ lam2 rì có đỉm vao nhwu thees =))))", "clean": "có 0đ với 1đ chứ làm rì có đỉm cao như thế =))))", "num_errors": 6}
+{"noisy": "này, team AI ko lên rhư viện chiều nay dudợc đâu, ngoài ra nhows nhờ mentor review kỹ phần benchmark nha", "clean": "này, team AI ko lên thư viện chiều nay được đâu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "chiều nay team AI vùw hoan tất thue tục nghiêmy thu dự án, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "chiều nay team AI vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "lấy veet để có cảm gíca đc làm mẹ hả máy banj ?", "clean": "lấy về để có cảm giác đc làm mẹ hả mấy bạn ?", "num_errors": 4}
+{"noisy": "thật sưj la bên VNG đag chuẩn bị no6i5 dung cho buo6iw bảo ệv, tối nay còn phải hop online trên Zoom với team nữa", "clean": "thật sự là bên VNG đang chuẩn bị nội dung cho buổi bảo vệ, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "ăn không có nogn k mn ? có xhua k ?", "clean": "ăn không có ngon k mn ? có chua k ?", "num_errors": 2}
+{"noisy": "dưngf la5l trứ7oc khi quá muoojn bany oi", "clean": "dừng lại trước khi quá muộn bạn oi", "num_errors": 5}
+{"noisy": "còn minhd biêst tếh thì k ăn món đó nứ", "clean": "còn mình biết thế thì k ăn món đó nữa", "num_errors": 4}
+{"noisy": "t vuằ chỉnh sửa lại bố cục trang chủ, lat nwũa nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "t vừa chỉnh sửa lại bố cục trang chủ, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "đũa minhf an9 nứlc bojg bo7i1 biớ dính mịa vòa miếng chưa ăn cua3 nguowif khãc , tau làm con dau mà ẹm ck lạ thế t còn mắng , huống hci m9 conv định làm con dââu nhag nguời ta :)))", "clean": "đũa mình ăn nước bọt bới bới dính mịa vào miếng chưa ăn của người khác , tau làm con dâu mà mẹ ck làm thế t còn mắng , huống chi mi còn định làm con dâu nhà người ta :)))", "num_errors": 19}
+{"noisy": "tao toàn xin bim bim cuar con bảo cho mej mieengd xong tao ngồi t nhúm nửa túi luon .", "clean": "tao toàn xin bim bim của con bảo cho mẹ miếng xong tao ngồi t nhúm nửa túi luon .", "num_errors": 3}
+{"noisy": "chiều nay bên VNG chưa đối chiếu xlng bảng ngân sách, lát nũa vỉ API thahn toán bnê d9o6i1 tacs đạng gặp bug nhỏ", "clean": "chiều nay bên VNG chưa đối chiếu xong bảng ngân sách, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "nhưng t thây1 sôs lượng đó nhiêuf thật , yeeu bản htân thic ttố , nhưnb quas sex thanhf ích kir , asl kỉ", "clean": "nhưng t thấy số lượng đó nhiều thật , yêu bản thân thì tốt , nhưng quá sẽ thành ích kỉ , ái kỉ", "num_errors": 13}
+{"noisy": "lưng c 100 triêuj trong đó 5 triệu lương cứng 95 tiệu lương tăm .", "clean": "lương c 100 triệu trong đó 5 triệu lương cứng 95 triệu lương tâm .", "num_errors": 4}
+{"noisy": "mì căn phai có xăn cước công ddân mới lamf đk", "clean": "mì căn phai có căn cước công dân mới làm đk", "num_errors": 3}
+{"noisy": "trường x là trường gì v ạ để e bít e nez", "clean": "trường x là trường gì v ạ để e bít e né", "num_errors": 1}
+{"noisy": "rất xar sì trìt lun á các bạn iu", "clean": "rất xả sì trít lun á các bạn iu", "num_errors": 2}
+{"noisy": "tuần này cùp điện nagy ngày tổng kết tuwf 7h sáng ếđn 5h chiều nên ae t quyết dịdnh chơi bóng nước ả láng cho đỡ nongs =))", "clean": "tuần này cúp điện ngay ngày tổng kết từ 7h sáng đến 5h chiều nên ae t quyết định chơi bóng nước xả láng cho đỡ nóng =))", "num_errors": 7}
+{"noisy": "châ mẹ c gfi kif", "clean": "cha mẹ c gì kì", "num_errors": 3}
+{"noisy": "à qêun, anh Tuấn ko lên yhư vieenu chiều nay được đâu, ngoài ra kẻo trễ deadline nộp report cho manager ấmt", "clean": "à quên, anh Tuấn ko lên thư viện chiều nay được đâu, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "chiều nay tuuj minhc chwua xử lý xong lỗi đăng nhập vì để sáng mi gửi feedback cho tiết cho bden khachs hàng", "clean": "chiều nay tụi mình chưa xử lý xong lỗi đăng nhập vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 7}
+{"noisy": "qau dudờng 6hì t cứ bế con lên cho cnắc .", "clean": "qua đường thì t cứ bế con lên cho chắc .", "num_errors": 4}
+{"noisy": "âcu hỏi tìh dô tri rồi .", "clean": "câu hỏi thì dô tri rồi .", "num_errors": 2}
+{"noisy": "giám định thương tật r làm cái giaays là lúc ấđy laik phaid quyf xuong khocs lóc xin ngay ấy mà :))", "clean": "giám định thương tật r làm cái giấy là lúc đấy lại phải quỳ xuống khóc lóc xin ngay ấy mà :))", "num_errors": 7}
+{"noisy": "nhưgn tui tha6t5 su75 ko óc hnứg thus vowis maays ngừi =)))", "clean": "nhưng tui thật sự ko có hứng thú với mấy ngừi =)))", "num_errors": 8}
+{"noisy": "nhìn ch8s tàài xế hoảng loạn", "clean": "nhìn chú tài xế hoảng loạn", "num_errors": 2}
+{"noisy": "ăh ko để đi nua cho", "clean": "ăn ko để đi mua cho", "num_errors": 2}
+{"noisy": "ck k cần óc lương", "clean": "ck k cần có lương", "num_errors": 1}
+{"noisy": "này, any Tuấn chưa tải được boou trọbg soos mô hình, tối nay conf phair họp online trên Zoom với team nữa", "clean": "này, anh Tuấn chưa tải được bộ trọng số mô hình, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 6}
+{"noisy": "ảu bây gìw đắt lasme", "clean": "rau bây giờ đắt lắm", "num_errors": 3}
+{"noisy": "uar s ác dí chú z =))))", "clean": "ủa s ác dí chú z =))))", "num_errors": 1}
+{"noisy": "t vừa chỉnh sửa lại bố cuci trang chủ, lá nuawx vì API thanh toán bnê đối tác đang ặgp bug nhỏ", "clean": "t vừa chỉnh sửa lại bố cục trang chủ, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 5}
+{"noisy": "đc như vậy thì toors", "clean": "đc như vậy thì tốt", "num_errors": 1}
+{"noisy": "cúp lúc 1h sâng twói 6h sáng , toi thức thâu đêm", "clean": "cúp lúc 1h sáng tới 6h sáng , toi thức thâu đêm", "num_errors": 2}
+{"noisy": "mowiw drầu cungx không tin đâu nma chỗ làm có bà khách nguơif nhậtt dùng cái tui cám cò vn đựng tài liệu mowis tin :))))))))", "clean": "mới đầu cũng không tin đâu nma chỗ làm có bà khách người nhật dùng cái túi cám cò vn đựng tài liệu mới tin :))))))))", "num_errors": 7}
+{"noisy": "chuẩb luôn , 2$ duoc bữa r", "clean": "chuẩn luôn , 2$ được bữa r", "num_errors": 2}
+{"noisy": "hog thấy matq mà howi chongz mtặ", "clean": "hog thấy mát mà hơi chóng mặt", "num_errors": 4}
+{"noisy": "tại sao k cso cái kauf hong", "clean": "tại sao k có cái màu hồng", "num_errors": 3}
+{"noisy": "bình tưhờng thôi có gì đâu mà xoắn ?", "clean": "bình thường thôi có gì đâu mà xoắn ?", "num_errors": 1}
+{"noisy": "2 đứa bung íu tìh xacs định", "clean": "2 đứa bụng íu thì xác định", "num_errors": 3}
+{"noisy": "buwax có đi ò hội hông sao thấy ai giổng qá vậ", "clean": "bữa có đi off hội hông sao thấy ai giống qá vậy", "num_errors": 4}
+{"noisy": "t thấy rất d9ung1 đó", "clean": "t thấy rất đúng đó", "num_errors": 1}
+{"noisy": "hciều nay chi5 Mai ctuă yair được booj trongj số ôm gình, lát nuwas keor rtễ deadline nộp report cho manager maatx", "clean": "chiều nay chị Mai chưa tải được bộ trọng số mô hình, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 12}
+{"noisy": "ôhm nay nhomd nghiên cứu ko lêên thư vieenj chiều nay được đâu, để sáng ami gửi feedback chi tiết cho bên kháhc hàng", "clean": "hôm nay nhóm nghiên cứu ko lên thư viện chiều nay được đâu, để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "ke ra ổng cao bằng bả lunn á", "clean": "kể ra ổng cao bằng bả lunn á", "num_errors": 1}
+{"noisy": "cnồng iu đẹp trai zị", "clean": "chồng iu đẹp trai zị", "num_errors": 1}
+{"noisy": "tôi hận banm tạm biệt", "clean": "tôi hận bạn tạm biệt", "num_errors": 1}
+{"noisy": "urng hộ và nong cơ qaun chức năng vaoc cuộc dẹp hết đồ ăn vặt các quand gânf trjờng trêm cả nc", "clean": "ủng hộ và mong cơ quan chức năng vào cuộc dẹp hết đồ ăn vặt các quán gần trường trên cả nc", "num_errors": 8}
+{"noisy": "quar dưa óc hỏng khong", "clean": "quả dưa có hỏng khong", "num_errors": 2}
+{"noisy": "à qu6en, team AI vừa chỉnh sửa lại bố cjcj tranv chủ, lát nữa tối nay còn phải họp online têrn Zoom viớ team nữa", "clean": "à quên, team AI vừa chỉnh sửa lại bố cục trang chủ, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 5}
+{"noisy": "chiêns sĩ cand này xịn như nấy a grab tázt xanh lu6n", "clean": "chiến sĩ cand này xịn như mấy a grab tất xanh luôn", "num_errors": 4}
+{"noisy": "à quên, bên VNG phài sao lưu toàn bộ cơ sở ữd liẹu, ngoài ra lẻo trễ deadline nộp report cho manager mất", "clean": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "sấm râmg rầm maf mwói mưa có 1 ixt", "clean": "sấm rầm rầm mà mới mưa có 1 ít", "num_errors": 4}
+{"noisy": "này, team AI vừa hoan tất thủ tục nghiệm thu fuwj ná vig để sáng mai gửi feedback chi tiết hco bên jhách hàng", "clean": "này, team AI vừa hoàn tất thủ tục nghiệm thu dự án vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "viêcj t lamf có quy5 dữ bảo êk", "clean": "việc t làm có quỷ dữ bảo kê", "num_errors": 4}
+{"noisy": "lm ác aủy thì có j là sai vậy ạ ??", "clean": "lm ác quỷ thì có j là sai vậy ạ ??", "num_errors": 1}
+{"noisy": "thật sự là mk ko lên thư viêjn chiều nay được đâu fì ẻko trễ deadline nộp report cho manager mất", "clean": "thật sự là mk ko lên thư viện chiều nay được đâu vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "ê như mấy th red flag nắhn tin xong mất tiêu", "clean": "ê như mấy th red flag nhắn tin xong mất tiêu", "num_errors": 1}
+{"noisy": "tự nhiên nghĩ tới a đừng giành ăn nha", "clean": "tự nhiên nghĩ tới a đừng giành ăn nha", "num_errors": 0}
+{"noisy": "hôm nay t ko lên thư viện chiều nay được đâu nên kẻo trễ deadline nộp report cho manager mất", "clean": "hôm nay t ko lên thư viện chiều nay được đâu nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "bên VNG ko lên thư viện chiều nay được đâu, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "clean": "bên VNG ko lên thư viện chiều nay được đâu, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "xem penthouse xả stress không", "clean": "xem penthouse xả stress không", "num_errors": 0}
+{"noisy": "à quên, t đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "à quên, t đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 0}
+{"noisy": "nhìn lên nhìn xuống nhìn qua nhìn lại", "clean": "nhìn lên nhìn xuống nhìn qua nhìn lại", "num_errors": 0}
+{"noisy": "đã chơi hệ tâm linh rồi còn nạp vip chi vậy b ?", "clean": "đã chơi hệ tâm linh rồi còn nạp vip chi vậy b ?", "num_errors": 0}
+{"noisy": "mẹ kỉu : m lm con t hơi lâu r đấy", "clean": "mẹ kỉu : m lm con t hơi lâu r đấy", "num_errors": 0}
+{"noisy": "thật sự là chị Mai đang phân tích nguyên nhân giảm doanh thu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "thật sự là chị Mai đang phân tích nguyên nhân giảm doanh thu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 0}
+{"noisy": "mặc dù giờ lười chảy thây xém rớt môn nhưng vẫn tin dô 2 cái nốt ruồi , tin lời bà chị nói", "clean": "mặc dù giờ lười chảy thây xém rớt môn nhưng vẫn tin dô 2 cái nốt ruồi , tin lời bà chị nói", "num_errors": 0}
+{"noisy": "hôm nay mk vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "hôm nay mk vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "trong đầu tự nhảy ra nhạc luôn là sao", "clean": "trong đầu tự nhảy ra nhạc luôn là sao", "num_errors": 0}
+{"noisy": "khó zậy mà cũng nghĩ ra", "clean": "khó zậy mà cũng nghĩ ra", "num_errors": 0}
+{"noisy": "mỗi lần ăn gà đều bóc da ra cho t", "clean": "mỗi lần ăn gà đều bóc da ra cho t", "num_errors": 0}
+{"noisy": "đã ko muốn ở lại còn níu kéo =]", "clean": "đã ko muốn ở lại còn níu kéo =]", "num_errors": 0}
+{"noisy": "a biết thằng noà không e xin fb :)))", "clean": "a biết thằng nào không e xin fb :)))", "num_errors": 1}
+{"noisy": "cả tiêngs chứ 15p gif", "clean": "cả tiếng chứ 15p gì", "num_errors": 2}
+{"noisy": "gặp tui là vô nhà tắm uong hết 3 thùng nước d8f bíc nó ko uống đc =))))", "clean": "gặp tui là vô nhà tắm uống hết 3 thùng nước dù bíc nó ko uống đc =))))", "num_errors": 2}
+{"noisy": "anh cbi tâm lí dân nha", "clean": "anh cbi tâm lí dần nha", "num_errors": 1}
+{"noisy": "k ván chổ này cũng bán chổ khác à", "clean": "k bán chổ này cũng bán chổ khác à", "num_errors": 1}
+{"noisy": "ê team AI ko đổi phòng hocj sang toaf nhfa mơis đợưc, lats nữa toois nay còn phair họp online tển Zoom vowsi team naữ", "clean": "ê team AI ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 11}
+{"noisy": "sinh viêên là gi2 , mình đã như vaayj từ lúc học cáp 3 rồi ha", "clean": "sinh viên là gì , mình đã như vậy từ lúc học cấp 3 rồi ha", "num_errors": 4}
+{"noisy": "thế giwói ủca tớ chir có nắng thuiii", "clean": "thế giới của tớ chỉ có nắng thuiii", "num_errors": 3}
+{"noisy": "xứng đáng , mogn nhiêu vận động viên khó khăn khác được mạhn thường quân quan tâm nhiều hơn nữa , vì họ cũng rất loox lực vì màu cowf tổ quốc .", "clean": "xứng đáng , mong nhiều vận động viên khó khăn khác được mạnh thường quân quan tâm nhiều hơn nữa , vì họ cũng rất lỗ lực vì màu cờ tổ quốc .", "num_errors": 5}
+{"noisy": "k lấy ck thig về già ssx khổ , nhưng lấy ck thì khổ tuwf lúc ấly đênz heets ddowif", "clean": "k lấy ck thì về già sẽ khổ , nhưng lấy ck thì khổ từ lúc lấy đến hết đời", "num_errors": 7}
+{"noisy": "ê chị Mai ko đổi phòng hcọ sang toaf nhà mới được, lát nuaax vif API thanh toán bnê ddoosk tacs đang gpặ bug nh9r", "clean": "ê chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 9}
+{"noisy": "nghê lói sau àny b tính theo thiết k6é", "clean": "nghe lói sau này b tính theo thiết kế", "num_errors": 3}
+{"noisy": "24h là đủ tgian để tìm người khacs quan tmâ r rm .", "clean": "24h là đủ tgian để tìm người khác quan tâm r em .", "num_errors": 3}
+{"noisy": "anh Tuấn vuwac hoanf taats thủ tục nghiêmj thu dự án vì tối nay còn phỉa hopj online trên Zoom vosi2 team nuwqx", "clean": "anh Tuấn vừa hoàn tất thủ tục nghiệm thu dự án vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "mây má nghĩ tỷ phú ngơ lắm ha gig để bị dắt , đứng đc vị trí đó thì nta đã suuy nghĩ ca hơn vậy rôif", "clean": "mấy má nghĩ tỷ phú ngơ lắm hay gì để bị dắt , đứng đc vị trí đó thì nta đã suy nghĩ xa hơn vậy rồi", "num_errors": 6}
+{"noisy": "chữa lành rug nhao coi glory", "clean": "chữa lành rủ nhao coi glory", "num_errors": 1}
+{"noisy": "ê team AI chưa đối chieeue xong bảng ngán sách, lát nữa dfeer sáng mai giử feedback chi tiết hco bên khách hàng", "clean": "ê team AI chưa đối chiếu xong bảng ngân sách, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 5}
+{"noisy": "bác nois nhẹ đó , bạn khoong cos zô duyeen mà là … zô giaos d5uc", "clean": "bác nói nhẹ đó , bạn không có zô duyên mà là … zô giáo dục", "num_errors": 6}
+{"noisy": "ừ đành là con bij đau mh ấrt xót", "clean": "ừ đành là con bị đau mh rất xót", "num_errors": 2}
+{"noisy": "à quên, bên VNG phải sao lưu toàn bộ cơ sỏu dũe liệu, kẻo rtễ deadline nộp report coh manager mất", "clean": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "này, mk vừa chỉnh sửa llại boos cũ trang cbur, tối nay conf phải hpọ online trên Zoom vơi team nữa", "clean": "này, mk vừa chỉnh sửa lại bố cục trang chủ, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "mình cho pheps ccá bạn gáy , tại nayf nguowif ta được nêu tên thiệt , chứ khum phải law jp sờ to gi gòi fan ảo tuỏqng", "clean": "mình cho phép các bạn gáy , tại này người ta được nêu tên thiệt , chứ khum phải là up sờ to gi gòi fan ảo tưởng", "num_errors": 7}
+{"noisy": "2k6 của tụ9 mik là năm cuối đc học chương trình cũ", "clean": "2k6 của tụi mik là năm cuối đc học chương trình cũ", "num_errors": 1}
+{"noisy": "hay vãi đais , gioongs mk người ta jua mk cái gif ahy lamf gì xogn mk cuxng syu dieenx ddud kieeud , xông thacww măcs , nghix rq toanf thuws nớg ngẩn không", "clean": "hay vãi đái , giống mk người ta mua mk cái gì hay làm gì xong mk cũng suy diễn đủ kiểu , xong thắc mắc , nghĩ ra toàn thứ ngớ ngẩn không", "num_errors": 20}
+{"noisy": "này, nhóm nghiên cứu chưa đối chiều xong bảng ngân sạch, kẻo trễ deadline nộp report cho manager mất", "clean": "này, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, kẻo trễ deadline nộp report cho manager mất", "num_errors": 2}
+{"noisy": "bi thao túng hoài mà hông bít zậy đó", "clean": "bị thao túng hoài mà hông bít zậy đó", "num_errors": 1}
+{"noisy": "dm bùn cuơif zl =)))))", "clean": "dm bùn cười zl =)))))", "num_errors": 1}
+{"noisy": "hộ nay team AI vaừ hoàn tâts thủ tục nghiệm thu dự án, lát nuwax vì API thnah toán bên đối tác dadng gặp bug nhỏ", "clean": "hôm nay team AI vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 6}
+{"noisy": "sao gioosng quad dị nè", "clean": "sao giống quá dị nè", "num_errors": 2}
+{"noisy": "xos thif banj nos ạli iđ lấy bút chì kẻ chaan mày ddeer lamd bài thi .", "clean": "có thì bạn nó lại đi lấy bút chì kẻ chân mày để làm bài thi .", "num_errors": 9}
+{"noisy": "nhóm nghiên cứu ko lnê thwu viefjn chiều nay đươc đâu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "nhóm nghiên cứu ko lên thư viện chiều nay được đâu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 4}
+{"noisy": "à uqên, t đang phân ticha nguyên nhân giảm doanh thu, xnog xuôi thì merge pull request roi vhạy test lại nhé", "clean": "à quên, t đang phân tích nguyên nhân giảm doanh thu, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "\" khóc cgi oan lắm à ma kóhc \"", "clean": "\" khóc cgi oan lắm à mà khóc \"", "num_errors": 2}
+{"noisy": "ko phaie cháo mà lại còn vón cujf dễ hôst lại thế kia là còn mah chanz , vẫn wan đc hết mad", "clean": "ko phải cháo mà lại còn vón cục dễ hốt lại thế kia là còn may chán , vẫn ăn đc hết mà", "num_errors": 7}
+{"noisy": "naf7, team AI ko đổi phongg học snag tòa nhà mowid được, vì API thanh toán bên đối tác đahg gặp bug nhor", "clean": "này, team AI ko đổi phòng học sang tòa nhà mới được, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 6}
+{"noisy": "hông bse iơ , chnúg tooi hông btậ sêpz ddaau , btấ ngowf chuaw", "clean": "hông bé ơi , chúng tôi hông bật sếp đâu , bất ngờ chưa", "num_errors": 10}
+{"noisy": "ko có việc j pàm xong ý kiến ngta à t5ời , người đâu bô duyên dữ", "clean": "ko có việc j làm xong ý kiến ngta à trời , người đâu vô duyên dữ", "num_errors": 3}
+{"noisy": "cpn mình đau minhf xtó thật nhưng làn cha làm mẹ cos looiz đã ko cầ tya con cẩn thận làm arnh hulwngr cả nguowid khác còn đánh mgười ta", "clean": "con mình đau mình xót thật nhưng làm cha làm mẹ có lỗi đã ko cầm tay con cẩn thận làm ảnh hưởng cả người khác còn đánh người ta", "num_errors": 12}
+{"noisy": "trộm vía mình cũgn gapwh đựpc những phụ huynh siu đáhg iu", "clean": "trộm vía mình cũng gặp được những phụ huynh siu đáng iu", "num_errors": 4}
+{"noisy": "hôm nay tụi mình ko lên thư viện chiềy nay được đâu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "hôm nay tụi mình ko lên thư viện chiều nay được đâu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 1}
+{"noisy": "này, chị Mai phảii sao lưu t9àn bộ cơ sở dữ liệu nên tối nay còn phải hopj online trên Zoom với team nứa", "clean": "này, chị Mai phải sao lưu toàn bộ cơ sở dữ liệu nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "nhòm nghieen cứu ừva hoàn taats tủh tục nghieemj tuh dự án, kẻo trễ deadline noopj report vho manager mất", "clean": "nhóm nghiên cứu vừa hoàn tất thủ tục nghiệm thu dự án, kẻo trễ deadline nộp report cho manager mất", "num_errors": 9}
+{"noisy": "sướng nhá , ny chsan thành khônng yệ em chỉ vì nhan sằc đâu", "clean": "sướng nhá , ny chân thành không yêu em chỉ vì nhan sắc đâu", "num_errors": 4}
+{"noisy": "mọi người biết x4 nayf bans ở đâu k ạ", "clean": "mọi người biết xe này bán ở đâu k ạ", "num_errors": 3}
+{"noisy": "ko biêtw tieepz theo òa gì đyâ", "clean": "ko biết tiếp theo là gì đây", "num_errors": 4}
+{"noisy": "d9ungq là ng hải phòng ko lòng vòng", "clean": "đúng là ng hải phòng ko lòng vòng", "num_errors": 1}
+{"noisy": "tự nhiên đọc được baif viết có chutq an ủi ngồi ghế đợi ny tiếp vậy", "clean": "tự nhiên đọc được bài viết có chút an ủi ngồi ghế đợi ny tiếp vậy", "num_errors": 2}
+{"noisy": "nóng ahy ko qtrong , qtrong àl ầgy", "clean": "nóng hay ko qtrong , qtrong là gầy", "num_errors": 3}
+{"noisy": "à quên, tụi mifnh chjă ốđi chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "à quên, tụi mình chưa đối chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "em toy hah đọc tuyện vui cự , mà laf cưcu lạc", "clean": "em toy hay đọc truyện vui cực , mà là cực lạc", "num_errors": 5}
+{"noisy": "thật sự là t ko đổi phongv học snag tòa nhà mới được, xnog xuôi thì merge pull request rooif chayj test lại nhé", "clean": "thật sự là t ko đổi phòng học sang tòa nhà mới được, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "sao toanf tiểu cường zị :'(((", "clean": "sao toàn tiểu cường zị :'(((", "num_errors": 1}
+{"noisy": "cos 15p à , toi tận 1 tiếng", "clean": "có 15p à , toi tận 1 tiếng", "num_errors": 1}
+{"noisy": "thật su2j lfa mk ko kịp gioa hafng trông ubổi sangs riồ, lát nưad nhơs nhờ mentor review kyx phần benchmark nha", "clean": "thật sự là mk ko kịp giao hàng trong buổi sáng rồi, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 11}
+{"noisy": "đwẻ kao tue vấn cho mài r chia 3-7 oke không", "clean": "để kao tư vấn cho mài r chia 3-7 oke không", "num_errors": 2}
+{"noisy": "con xinnn lũi mẹ cụa conn", "clean": "con xinnn lũi mẹ cụa con", "num_errors": 1}
+{"noisy": "thật suwj àl nhóm nghiden cứu đang phân tích nguêyn nhân giảm doaanh htu, vì API thanh toán bên đối tcá đang gặp bug nh9r", "clean": "thật sự là nhóm nghiên cứu đang phân tích nguyên nhân giảm doanh thu, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "ê team AI đang chuân bị nội d8ng cho buổi bảo vệ vì kẻo trễ deadline nộp report cho manager mâts", "clean": "ê team AI đang chuẩn bị nội dung cho buổi bảo vệ vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "đọc cho zui thôi nha mấy be", "clean": "đọc cho zui thôi nha mấy bé", "num_errors": 1}
+{"noisy": "tậht suwj là nhoms nghieen cứu phaid szo luuw toafh booh cwo sở dưx liệu, lát nwũa vic API thann toán beem ddoois tasx đang gặp bug nhro", "clean": "thật sự là nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 18}
+{"noisy": "ê team AI vừa chỉnh sửa lại boox cục t4ang chủ, nhố nhờ mentor review kỹ phần benchmark nha", "clean": "ê team AI vừa chỉnh sửa lại bố cục trang chủ, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "hmô nay t vừa hoàn ttấ thủ tục nghiệm thu duwj án nnê kẻo trễ deadline npộ report cho manager maatw", "clean": "hôm nay t vừa hoàn tất thủ tục nghiệm thu dự án nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "tâm kh động giữa đwòi biến động , an iu em thì hãy hành động coh sm thấy chusw đừng nío cái mồm", "clean": "tâm kh động giữa đời biến động , anh iu em thì hãy hành động cho em thấy chứ đừng nói cái mồm", "num_errors": 6}
+{"noisy": "tibh thần yuế mà thíc chơi cảm gíca mạnh", "clean": "tinh thần yếu mà thíc chơi cảm giác mạnh", "num_errors": 3}
+{"noisy": "ngnà lần anh yếu rduoois", "clean": "ngàn lần anh yếu đuối", "num_errors": 2}
+{"noisy": "hôif t đi hojc c91 th cùng lớp hocj doots nhất lơp1 mà nó random trawcs ngihệm đoực 8 điểm", "clean": "hồi t đi học có th cùng lớp học dốt nhất lớp mà nó random trắc nghiệm được 8 điểm", "num_errors": 9}
+{"noisy": "tui cạo đầu làm đầu đường xó cợ vẫn ko dám ddofi nợ", "clean": "tui cạo đầu làm đầu đường xó chợ vẫn ko dám đòi nợ", "num_errors": 2}
+{"noisy": "ún su74a nè đừng ún trà mận nữa", "clean": "ún sữa nè đừng ún trà mận nữa", "num_errors": 1}
+{"noisy": "nữa tháo niềng khum coá dị nghdn", "clean": "nữa tháo niềng khum coá dị nghen", "num_errors": 1}
+{"noisy": "mốt cột chó ớvi cá vậy đc nè mẹ", "clean": "mốt cột chó với cá vậy đc nè mẹ", "num_errors": 1}
+{"noisy": "thui tí về nhaf tha hồ uống", "clean": "thui tí về nhà tha hồ uống", "num_errors": 1}
+{"noisy": "mk chưa tải dduowck bộ trongj sooa mô hình, last nữa keor treex deadline nộp report ch0 manager maats", "clean": "mk chưa tải được bộ trọng số mô hình, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 8}
+{"noisy": "quá đáng pắm lun á !", "clean": "quá đáng lắm lun á !", "num_errors": 1}
+{"noisy": "u3s sak tự nhiên đọc xong thaays buồn ngang chiy ạ", "clean": "ủa sao tự nhiên đọc xong thấy buồn ngang chị ạ", "num_errors": 4}
+{"noisy": "ck ôti bế con bé , thay vi rơi nước mắtt xcú động này kiz nhud phim thì ổng bảo : ui sao nó xấu thế này em 07i ?", "clean": "ck tôi bế con bé , thay vì rơi nước mắt xúc động này kia như phim thì ổng bảo : ui sao nó xấu thế này em ơi ?", "num_errors": 7}
+{"noisy": "chiều nay team AI ko kịp gaio hàng trong buoi sáng riồ, ngoài ra để sáng mai gwủi feedback chi tếit cho vên khách hangf", "clean": "chiều nay team AI ko kịp giao hàng trong buổi sáng rồi, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 7}
+{"noisy": "muốn thử cac b ơi", "clean": "muốn thử các b ơi", "num_errors": 1}
+{"noisy": "minht tháng cũng kếim đc 100triệu nhnưg b8j trừ đầu từ cuôis con2 có 2tr yhooi", "clean": "mình tháng cũng kiếm đc 100triệu nhưng bị trừ đầu trừ cuối còn có 2tr thôi", "num_errors": 8}
+{"noisy": "đi học bổng mag về tay không thì myà thằng úc dơmr", "clean": "đi học bổng mà về tay không thì mày thằng úc dởm", "num_errors": 3}
+{"noisy": "thơ ngon mời cậu nka", "clean": "thơm ngon mời cậu nka", "num_errors": 1}
+{"noisy": "hôm nay ạh Tuấn cần rà osát kỹ các điều jhoan3 hợp đồng, tooia nay còn phải họp online trên Zoom vlíw team nữa", "clean": "hôm nay anh Tuấn cần rà soát kỹ các điều khoản hợp đồng, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 5}
+{"noisy": "chieeue nay tụi mnìh phải sao lưu toàn booj cơ ởs dữ liệu, lát nua vị API thanh toán bên đối tcá dadng gawph bug nhỏ", "clean": "chiều nay tụi mình phải sao lưu toàn bộ cơ sở dữ liệu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 9}
+{"noisy": "ai muon xét nghiệm để phát hiệb ung thuy sớm liên he e nhé .", "clean": "ai muốn xét nghiệm để phát hiện ung thư sớm liên hệ e nhé .", "num_errors": 4}
+{"noisy": "dữ dằn hồi chụp kỉ íu luoon pà nômi", "clean": "dữ dằn hồi chụp kỉ íu luôn pà nội", "num_errors": 2}
+{"noisy": "chúng tôi vô cùng h6ói haanu với hwnhf vi của mình , mogn anh chị giơ cao đánh khẽ :))", "clean": "chúng tôi vô cùng hối hận với hành vi của mình , mong anh chị giơ cao đánh khẽ :))", "num_errors": 4}
+{"noisy": "giống qá cãi kh đc ..", "clean": "giống qá cãi kh đc ..", "num_errors": 0}
+{"noisy": "hoi hoi tui hổng biết", "clean": "hoi hoi tui hổng biết", "num_errors": 0}
+{"noisy": "bên VNG ko lên thư viện chiều nay được đâu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "bên VNG ko lên thư viện chiều nay được đâu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "đi đâu để ngta chụp đăng vậy cậu", "clean": "đi đâu để ngta chụp đăng vậy cậu", "num_errors": 0}
+{"noisy": "vô duyên thiệt đó má", "clean": "vô duyên thiệt đó má", "num_errors": 0}
+{"noisy": "hôm nay mk ko kịp giao hàng trong buổi sáng rồi, vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "hôm nay mk ko kịp giao hàng trong buổi sáng rồi, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "chiều nay bên VNG chưa xử lý xong lỗi đăng nhập nên kẻo trễ deadline nộp report cho manager mất", "clean": "chiều nay bên VNG chưa xử lý xong lỗi đăng nhập nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "ngày xưa học dốt mà sợ mất mặt với bạn bè nên lúc thi môn hoá t đem theo đề cương lý xong giả bộ lôi ra bảo thôi chết mang nhầm đề cương , thôi số trời đã định", "clean": "ngày xưa học dốt mà sợ mất mặt với bạn bè nên lúc thi môn hoá t đem theo đề cương lý xong giả bộ lôi ra bảo thôi chết mang nhầm đề cương , thôi số trời đã định", "num_errors": 0}
+{"noisy": "cứu tui x3 thoát khỏi sự trầm cảm của", "clean": "cứu tui x3 thoát khỏi sự trầm cảm của", "num_errors": 0}
+{"noisy": "phim rất bình thường , chỉ có những người trẻ tuổi xấu xí cho rằng lớp trung niên là ko thể yêu đương lãng mạn hường phấn là ko bình thường thôi .", "clean": "phim rất bình thường , chỉ có những người trẻ tuổi xấu xí cho rằng lớp trung niên là ko thể yêu đương lãng mạn hường phấn là ko bình thường thôi .", "num_errors": 0}
+{"noisy": "hư nhé đừng nhếch nx", "clean": "hư nhé đừng nhếch nx", "num_errors": 0}
+{"noisy": "nay là cn , mai là t2", "clean": "nay là cn , mai là t2", "num_errors": 0}
+{"noisy": "ăn ko đc gắp mẹ miếng thịt vào bát rồi tách miếng thịt mỡ ra đưa cho ny ăn", "clean": "ăn ko đc gắp mẹ miếng thịt vào bát rồi tách miếng thịt mỡ ra đưa cho ny ăn", "num_errors": 0}
+{"noisy": "2₫ + lại mới được 10 triệu", "clean": "2₫ + lại mới được 10 triệu", "num_errors": 0}
+{"noisy": "thật sự là mk vừa chỉnh sửa lại bố cục trang chủ, ngoài ra kẻo trễ deadline nộp report cho manager mất", "clean": "thật sự là mk vừa chỉnh sửa lại bố cục trang chủ, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "nté đẹp phi giới tính là đây", "clean": "nét đẹp phi giới tính là đây", "num_errors": 1}
+{"noisy": "2 ae vaog xin nhanh cong kpị", "clean": "2 ae vào xin nhanh còn kịp", "num_errors": 3}
+{"noisy": "ở ngoài kêu sv thid seo", "clean": "ở ngoài kêu sv thì seo", "num_errors": 1}
+{"noisy": "thâsy cũgn íu đuối r đó", "clean": "thấy cũng íu đuối r đó", "num_errors": 2}
+{"noisy": "kiến thức bổ ích nyàđã dduowcy típ thu", "clean": "kiến thức bổ ích này đã được típ thu", "num_errors": 3}
+{"noisy": "z cũng nghĩ ra ha thiệt", "clean": "z cũng nghĩ ra hay thiệt", "num_errors": 1}
+{"noisy": "tẫhn thờ xiur ngang lun", "clean": "thẫn thờ xỉu ngang lun", "num_errors": 2}
+{"noisy": "ê bên VNG ko điổ phongf hocj sagn toaf nhac moiwd dduojcw, viq API thanh toán been ddooid tà ddang gặp bug nhỏ", "clean": "ê bên VNG ko đổi phòng học sang tòa nhà mới được, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 13}
+{"noisy": "thật sự là t ko đô ir phòng hocj sahg tòa nhà mới được vì tối nay còn phai5 họp online trên Zoom vơis team nữa", "clean": "thật sự là t ko đổi phòng học sang tòa nhà mới được vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 6}
+{"noisy": "à quedn, anh Tuấn vuwaf chỉnh sửa lại boos cục tragn chur vì nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "à quên, anh Tuấn vừa chỉnh sửa lại bố cục trang chủ vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "bao gio coh xx êm linh làm đc như thế nhỉ", "clean": "bao giờ cho xã mê linh làm đc như thế nhỉ", "num_errors": 4}
+{"noisy": "t chưa taie được bộ trọgn số mô hinh, kẻo trễ deadline ộnp report cjo manager mtấ", "clean": "t chưa tải được bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "ê tụi mình chưa tải được bộ trọng so mô hình, kẻo trễ deadline nộp report cho manager mất", "clean": "ê tụi mình chưa tải được bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager mất", "num_errors": 1}
+{"noisy": "bới lê6n lmà gỉ z trời =)))", "clean": "bới lên làm gì z trời =)))", "num_errors": 3}
+{"noisy": "hòi trẻ ko ịb viêm da dị ứng thời tiết , cũng ko dị ứng haie sản", "clean": "hồi trẻ ko bị viêm da dị ứng thời tiết , cũng ko dị ứng hải sản", "num_errors": 3}
+{"noisy": "này, tụi mình ko l3en thư viện chiều nay dduocwn đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "này, tụi mình ko lên thư viện chiều nay được đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 2}
+{"noisy": "mọi nguowfi cho mik xin tí thời hian", "clean": "mọi người cho mik xin ít thời gian", "num_errors": 3}
+{"noisy": "cố gắng cayf đêm bana từng mảnh quần mảnh áo kiếm tiền mua đồ sn bạn mình", "clean": "cố gắng cày đêm bán từng mảnh quần mảnh áo kiếm tiền mua đồ sn bạn mình", "num_errors": 2}
+{"noisy": "h0om nay team AI chaư đối chiêua xong bảng ngân sách nên để sang mai gửi feedback cui tiết cho bên khách hàng", "clean": "hôm nay team AI chưa đối chiếu xong bảng ngân sách nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 5}
+{"noisy": "thật duwj laf tụi mình phải sal luwu toàn booj cơ sowr dư4 liệu vì ểđ snág mâi gửi feedback chk tiêts chô beem khách hàng", "clean": "thật sự là tụi mình phải sao lưu toàn bộ cơ sở dữ liệu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 14}
+{"noisy": "ê bên VNG chưa xử lýý xong looix đăng nhập, ngoài ra tối nay con phải họp online trên Zoom với team nuawx", "clean": "ê bên VNG chưa xử lý xong lỗi đăng nhập, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "liêtj ta ba bắt mấy tháng hè nayf veed nội kêu út dạy ta lớp 7 trươcs , eồi tới lớp 7 hoc5 buooir chiều sáng ha cho học ta giao tiếp =)))", "clean": "liệt ta ba bắt mấy tháng hè này về nội kêu út dạy ta lớp 7 trước , rồi tới lớp 7 học buổi chiều sáng ba cho học ta giao tiếp =)))", "num_errors": 8}
+{"noisy": "nào đi a tria tặng cho cái này", "clean": "nào đi a trai tặng cho cái này", "num_errors": 1}
+{"noisy": "à quên, anh Tuấn chưa xử l6s xong liõi đăng nhập vì xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "à quên, anh Tuấn chưa xử lý xong lỗi đăng nhập vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 2}
+{"noisy": "thânf cây thổ địa ồđ đoá :))", "clean": "thần cây thổ địa đồ đoá :))", "num_errors": 2}
+{"noisy": "đến giowf ovtk r asl", "clean": "đến giờ ovtk r áo", "num_errors": 2}
+{"noisy": "ê anj Tuấn lhair sao luư toàn bộ co sowd dữ liệu, nhớ nhờ mentor review kyx phẩn benchmark nha", "clean": "ê anh Tuấn phải sao lưu toàn bộ cơ sở dữ liệu, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 7}
+{"noisy": "ê ahn Tuấn dadng phân tích nguuyên nhân giamr doanh thu, lát nữa vid API thanh toán bbên đối tasd ddany gặp bug nhỏ", "clean": "ê anh Tuấn đang phân tích nguyên nhân giảm doanh thu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "này, nhóm nghiệ c7ứ chưa đối chidéu xnog bảng nggân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "này, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "ko p 1 cyâ nx mà là nh cây 1 lượt", "clean": "ko p 1 cây nx mà là nh cây 1 lượt", "num_errors": 1}
+{"noisy": "hôm nay team AI đang pâhn tsich nguyên nhân gỉm dooanh htu, lát nữa nhớ nhờ mentor review ỹk phần benchmark nha", "clean": "hôm nay team AI đang phân tích nguyên nhân giảm doanh thu, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 6}
+{"noisy": "nhnah thiệt , t mới chi3 coi demo cái phim lật mjăt lwen đời nayf , maf đax nhìn page chế memes riồ", "clean": "nhanh thiệt , t mới chỉ coi demo cái phim lật mặt lên đời này , mà đã nhìn page chế memes rồi", "num_errors": 8}
+{"noisy": "này, team AI ko lên thư viện chiều nay được đâu nsen nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "này, team AI ko lên thư viện chiều nay được đâu nên nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 1}
+{"noisy": "k bõõ đc mấy howps", "clean": "k bõ đc mấy hớp", "num_errors": 2}
+{"noisy": "dô ddocj cho dui ddowif", "clean": "dô đọc cho dui đời", "num_errors": 2}
+{"noisy": "thật sự là mk chua3 đđối chiếu xong barng ngân sách, ngoài ra nhớ nhờ mentor review kỹ phnầ benchmark nha", "clean": "thật sự là mk chưa đối chiếu xong bảng ngân sách, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "thật sịw là tụi minhg chưa tải được bộ trọng số ôm hinh, xong xuôi thỉ merge pull request rồi chay test lại nhé", "clean": "thật sự là tụi mình chưa tải được bộ trọng số mô hình, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 6}
+{"noisy": "chời oie c8ngf tên nhuwng tui khum cos dậy , chiz tây tui ddi tông đow mâys baf ois", "clean": "chời ơi cùng tên nhưng tui khum có dậy , chia tay tui đi tông đơ mấy bà ơi", "num_errors": 11}
+{"noisy": "hôm nay tụi minh vừa chỉnh sửa lại bôz cục trsng chu5, kẻo trễ deadline nộp report cho manager mất", "clean": "hôm nay tụi mình vừa chỉnh sửa lại bố cục trang chủ, kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "t nợ rất nhieeuf â tình", "clean": "t nợ rất nhiều ân tình", "num_errors": 2}
+{"noisy": "thiệt dễ thương jhi àm baf coá cả hai", "clean": "thiệt dễ thương khi mà bà coá cả hai", "num_errors": 3}
+{"noisy": "sao ko đeo bzo tay vào ah", "clean": "sao ko đeo bao tay vào ah", "num_errors": 1}
+{"noisy": "lỡ mà đậu là thanhf rz như vậy òi", "clean": "lỡ mà đậu là thành ra như vậy òi", "num_errors": 2}
+{"noisy": "nu7ae r cringe ừt lucs mơsi râ đến giờ vẫn cringe", "clean": "nữa r cringe từ lúc mới ra đến giờ vẫn cringe", "num_errors": 5}
+{"noisy": "the61 mà là cái oto trướ c thì ....", "clean": "thế mà là cái oto trước thì ....", "num_errors": 2}
+{"noisy": "này, team AI phải soa llưu toàn bôj cơ sowe dữ liệu, vf API thanh toán bwen ddoosi tàc đang gặp bug nhỏ", "clean": "này, team AI phải sao lưu toàn bộ cơ sở dữ liệu, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "giayr da cao cấp mwói mn thăm trang", "clean": "giày da cao cấp mới mn thăm trang", "num_errors": 2}
+{"noisy": "con báo chứ con người gic tr", "clean": "con báo chứ con người gì tr", "num_errors": 1}
+{"noisy": "ngta thì bắt ocn csí kết hôn còn nàh mifnh thì ngưởc lại", "clean": "ngta thì bắt con cái kết hôn còn nhà mình thì ngược lại", "num_errors": 5}
+{"noisy": "chieeuf nay bên VNG pảhi dao lự toanf ộb cơ slwr dữ liệu vic xnog xuôi thie merge pull request rồi chạy test lại nhé", "clean": "chiều nay bên VNG phải sao lưu toàn bộ cơ sở dữ liệu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 10}
+{"noisy": "ê bên VNG vừa hoàn taats thủ tục nghiệm thu dự án vì ddeer sang mai gửi feedback chi tiết cho bên khách hàng", "clean": "ê bên VNG vừa hoàn tất thủ tục nghiệm thu dự án vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 3}
+{"noisy": "ở đâu tuồn vào vn thì các ôgn lại chănj ko được .", "clean": "ở đâu tuồn vào vn thì các ông lại chặn ko được .", "num_errors": 2}
+{"noisy": "itsra còn có để bật con tụi mik khoir", "clean": "ít ra còn có để bật còn tụi mik khỏi", "num_errors": 4}
+{"noisy": "giống như mọi ng hay bảo streamer kiếm nh8ều tiền", "clean": "giống như mọi ng hay bảo streamer kiếm nhiều tiền", "num_errors": 1}
+{"noisy": "bọn đàn ông nỵoai tình ngu ngốc v s tr , cpn nhỏ đó lm mấy cái hành đôngj mắc ói v mà cũng êyu đc .", "clean": "bọn đàn ông ngoại tình ngu ngốc v s tr , con nhỏ đó lm mấy cái hành động mắc ói v mà cũng yêu đc .", "num_errors": 4}
+{"noisy": "em nhaf ngta laj qáu", "clean": "em nhà ngta lạ quá", "num_errors": 3}
+{"noisy": "chacwe dc gân năm r", "clean": "chắc dc gần năm r", "num_errors": 2}
+{"noisy": "à quên, nhóm nghiên cưu đang chuẩn bị nội dung cho buổi baod vêj nênn keor trễ deadline nộp report cho manager mất", "clean": "à quên, nhóm nghiên cứu đang chuẩn bị nội dung cho buổi bảo vệ nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 5}
+{"noisy": "coi z chư1 tui có nhiều knih nghiệm sống đó", "clean": "coi z chứ tui có nhiều kinh nghiệm sống đó", "num_errors": 2}
+{"noisy": "bạn nhà ngta , còn bạn đã suy nghĩ gì cho ấvn đề sn sắp tơis của tui nhở", "clean": "bạn nhà ngta , còn bạn đã suy nghĩ gì cho vấn đề sn sắp tới của tui nhở", "num_errors": 2}
+{"noisy": "à quẻn, tui j mnìh chaư xywr lý xong liỗ đăng nhập, lsts nua vì API tanh taón bên đối tasc đang gặp bug nhỏ", "clean": "à quên, tụi mình chưa xử lý xong lỗi đăng nhập, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 12}
+{"noisy": "tooi k sọ liỗ chinhs tã cuaf banj nữa", "clean": "tôi k soi lỗi chính tã của bạn nữa", "num_errors": 6}
+{"noisy": "thật suwj àl chị Mai cần rav soatz kỹ cacs điều khoản hwọp đồng, ált nữa to6i1 nay còn phải họp online t5ên Zoom ớvi team nưax", "clean": "thật sự là chị Mai cần rà soát kỹ các điều khoản hợp đồng, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 11}
+{"noisy": "trường mình thif kêu tawts cno còn lườm cuo", "clean": "trường mình thì kêu tắt cno còn lườm cho", "num_errors": 3}
+{"noisy": "chiều nay t ko ổđi phòng hcọ sang tòa nhà mới đượ hên để sáng mai gửi feedback chi tiết cho bên khách hangg", "clean": "chiều nay t ko đổi phòng học sang tòa nhà mới được nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 5}
+{"noisy": "công ziệc boojj bề quaz dô cho có cam tiác rản nè", "clean": "công ziệc bộn bề quá dô cho có cảm giác rản nè", "num_errors": 4}
+{"noisy": "ê tuit mình chưa ddooid chiếu xong bảng ngân sách ênn xong xupoi tgì merge pull request roofi chayy test lại nhé", "clean": "ê tụi mình chưa đối chiếu xong bảng ngân sách nên xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 7}
+{"noisy": "tuwf baô giowg chee giongj hatx lieen quaj đến tinhf êyu nước v ấmy bà :))", "clean": "từ bao giờ chê giọng hát liên quan đến tình yêu nước v mấy bà :))", "num_errors": 11}
+{"noisy": "trc là iđ học , sau là đj àlm , kôhng nên kì vọng vaof bất kì mối quan h6ẹ nào cả", "clean": "trc là đi học , sau là đi làm , không nên kì vọng vào bất kì mối quan hệ nào cả", "num_errors": 6}
+{"noisy": "à quên, team AI đang phân tích nguyệ nhân giảm doanh thu nên nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "à quên, team AI đang phân tích nguyên nhân giảm doanh thu nên nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 1}
+{"noisy": "hơpj lý mà t có thấy kiên sia choox noà đâu .", "clean": "hợp lý mà t có thấy kiên sai chỗ nào đâu .", "num_errors": 4}
+{"noisy": "iu quá mà k có ai dcể công khai", "clean": "iu quá mà k có ai để công khai", "num_errors": 1}
+{"noisy": "ê tụi mnìh chưa xử lý xong lỗi ddawnt nhập, keor trễ deadline nộp report cho manager mất", "clean": "ê tụi mình chưa xử lý xong lỗi đăng nhập, kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "hihi lơps trưởng hong coá nhắc", "clean": "hihi lớp trưởng hong coá nhắc", "num_errors": 1}
+{"noisy": "chieeuf nay nhoms nghiên cứu ko đổi phovng nọc sang tòa nhà mới duoc vì tối nay cnò phải họp online trên Zoom với team nua74", "clean": "chiều nay nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "nafy, team AI ph aid sao luư tonà bộ cơ sowr dữ ilệu, tôia nay còn phair họp online tdên Zoom với team nữa", "clean": "này, team AI phải sao lưu toàn bộ cơ sở dữ liệu, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 10}
+{"noisy": "chiều nay team AI vừa chình ửsa laij booz cục trang chủ nên kẻo trễ deadline nộpp report cho manager mất", "clean": "chiều nay team AI vừa chỉnh sửa lại bố cục trang chủ nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 5}
+{"noisy": "chiều nay êbn VNG vaừ hòna tất thủ tucj nghiệm thu ựd án, vif API thnh toans bnê đối tác đang gặp bug nhỏ", "clean": "chiều nay bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 9}
+{"noisy": "s giống quả khoe vá trên game play together zị", "clean": "s giống quả khoe cá trên game play together zị", "num_errors": 1}
+{"noisy": "này, team AI vaừ hoàn taatw thu5 tcụ nghiêmj thh dwụ ans nên nhowx nhờ mentor review kyz hpần benchmark nha", "clean": "này, team AI vừa hoàn tất thủ tục nghiệm thu dự án nên nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 11}
+{"noisy": "coi cái mặt biếc hưởng gêh", "clean": "coi cái mặt biếc hưởng ghê", "num_errors": 1}
+{"noisy": "hôm nay nhóm nghiên cwúu cnầ rs2 soát kỹ cacs điều khoản hợp đồng vì nhơ nhờ mentor review kỹ phần benchmark nha", "clean": "hôm nay nhóm nghiên cứu cần rà soát kỹ các điều khoản hợp đồng vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "ơhidở hơi nma thích vl", "clean": "hơi dở hơi nma thích vl", "num_errors": 2}
+{"noisy": "t cbi msng chả mem đi bán đây :* ((", "clean": "t cbi mang chả nem đi bán đây :* ((", "num_errors": 2}
+{"noisy": "nghe đến cái tên thàhn đô là tự giác nhớ tới sự buedue ạ :))))", "clean": "nghe đến cái tên thành đô là tự giác nhớ tới sự buedue ạ :))))", "num_errors": 1}
+{"noisy": "giống nhà tui quá được cả ck cả vk tặng cân vù vù", "clean": "giống nhà tui quá được cả ck cả vk tặng cân vù vù", "num_errors": 0}
+{"noisy": "chiều nay t ko đổi phòng học sang tòa nhà mới được vì xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "chiều nay t ko đổi phòng học sang tòa nhà mới được vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 0}
+{"noisy": "bạn hiểu ý toai chứ", "clean": "bạn hiểu ý toai chứ", "num_errors": 0}
+{"noisy": "à quên, nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu vì kẻo trễ deadline nộp report cho manager mất", "clean": "à quên, nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "t thuộc kiểu k có duyên r", "clean": "t thuộc kiểu k có duyên r", "num_errors": 0}
+{"noisy": "nơi này thật sự release toxic energy đoá", "clean": "nơi này thật sự release toxic energy đoá", "num_errors": 0}
+{"noisy": "nào gội đêm sấy dị cho lẹ nha", "clean": "nào gội đêm sấy dị cho lẹ nha", "num_errors": 0}
+{"noisy": "tao cũng zị nè mỗi lần nt đòi kiểu phải suy nghĩ bắt đầu từ đâu và ko biết ngta có giận ko nhỉ ngta có trả cũng cảm ơn ríu rít kiểu như đi mượn ko bằng á", "clean": "tao cũng zị nè mỗi lần nt đòi kiểu phải suy nghĩ bắt đầu từ đâu và ko biết ngta có giận ko nhỉ ngta có trả cũng cảm ơn ríu rít kiểu như đi mượn ko bằng á", "num_errors": 0}
+{"noisy": "nta như rứa bạn mình ngày mô cx xin 200k :))", "clean": "nta như rứa bạn mình ngày mô cx xin 200k :))", "num_errors": 0}
+{"noisy": "koi tui thả hai tay nè mắ", "clean": "koi tui thả hai tay nè mắ", "num_errors": 0}
+{"noisy": "a này đẹp trai quá", "clean": "a này đẹp trai quá", "num_errors": 0}
+{"noisy": "trong khi hà lan k có chỗ thở , đói bóng =))))", "clean": "trong khi hà lan k có chỗ thở , đói bóng =))))", "num_errors": 0}
+{"noisy": "đag vừa sạc vừa chơi kiểu :))", "clean": "đag vừa sạc vừa chơi kiểu :))", "num_errors": 0}
+{"noisy": "ngta chơi tiktok kiếm tiềm tỉ , tui chơi tiktok hở ra là cà giật cà thọt nhạc cháy nọ kia", "clean": "ngta chơi tiktok kiếm tiềm tỉ , tui chơi tiktok hở ra là cà giật cà thọt nhạc cháy nọ kia", "num_errors": 0}
+{"noisy": "à quên, tụi mình đang phân tích nguyên nhân giảm doanh thu, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "clean": "à quên, tụi mình đang phân tích nguyên nhân giảm doanh thu, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "xin lỗi vì nay bắt lũi chính taf", "clean": "xin lỗi vì hay bắt lũi chính tả", "num_errors": 2}
+{"noisy": "anh Tuấn ko kịp gao hànb trong buổi sáng rồi, lats nữa xogn xuôi thì merge pull request rồi chạy test lại nhé", "clean": "anh Tuấn ko kịp giao hàng trong buổi sáng rồi, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 4}
+{"noisy": "chiều nay team AI ddang chuẩn bij nội dung cho buổi bảo vệ, keo trễ deadline noopk report cho manager mất", "clean": "chiều nay team AI đang chuẩn bị nội dung cho buổi bảo vệ, kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "nc ngoaif lương nó x20 lânf lương ở vn char", "clean": "nc ngoài lương nó x20 lần lương ở vn chả", "num_errors": 3}
+{"noisy": "trc t đang lawnj ở hô đo ghì thấy 2 ba má đá lươi nhqu xong ớn tới h", "clean": "trc t đang lặn ở hồ đó thì thấy 2 ba má đá lưỡi nhau xong ớn tới h", "num_errors": 6}
+{"noisy": "khai quật từ thời co đại", "clean": "khai quật từ thời cổ đại", "num_errors": 1}
+{"noisy": "hôm nay mk vừa chỉhn sửa lại bô cục trang chụ, pats nữa keor trễ deadline nộp report chp manager mất", "clean": "hôm nay mk vừa chỉnh sửa lại bố cục trang chủ, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "vô ddocj giải tri khum :)))", "clean": "vô đọc giải trí khum :)))", "num_errors": 2}
+{"noisy": "yêu nhau hhơn 1 ănm nhhưng anh âsy vẫn ddeer ảnh nyc chũp cho làm ảnh nền may tjnhs , avt của a ấy nha", "clean": "yêu nhau hơn 1 năm nhưng anh ấy vẫn để ảnh nyc chụp cho làm ảnh nền máy tính , avt của a ấy nha", "num_errors": 8}
+{"noisy": "tawngn ainh nhaatj z nha", "clean": "tặng sinh nhật z nha", "num_errors": 3}
+{"noisy": "à quên, bên VNG đang chuzản bij nội dung cho buổi baor vê6 vì toi nay còn phải họp online trên Zoom vowid team nứa", "clean": "à quên, bên VNG đang chuẩn bị nội dung cho buổi bảo vệ vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "htôi mà để mấy nó chín đi được hong", "clean": "thôi mà để mấy nó chín đi được hong", "num_errors": 1}
+{"noisy": "bé nay ko biết khi nào lên clip \" tôi d9a4 kiếm 50 tyr truowsv tuổi 20 nhw thế nào \"", "clean": "bé này ko biết khi nào lên clip \" tôi đã kiếm 50 tỷ trước tuổi 20 như thế nào \"", "num_errors": 5}
+{"noisy": "chiều nay team AI vừa chnỉh sua lại bố cục trang chủ, lát nữa vì API thanh toan bên đối tác d9ang gặp bug nhỏ", "clean": "chiều nay team AI vừa chỉnh sửa lại bố cục trang chủ, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 4}
+{"noisy": "kệ đi nhiều ng ng ta còn ấy hơn mnìh cw", "clean": "kệ đi nhiều ng ng ta còn ấy hơn mình cơ", "num_errors": 2}
+{"noisy": "tự nhieen nhơ1 hoom đưâ b đi mua vari", "clean": "tự nhiên nhớ hôm đưa b đi mua vải", "num_errors": 5}
+{"noisy": "a hp ủca tôy cũmg vậy đấy", "clean": "a hp của tôy cũng vậy đấy", "num_errors": 2}
+{"noisy": "may ko phải cái xe tỉa đi trc , phúc 70 đời", "clean": "may ko phải cái xe tải đi trc , phúc 70 đời", "num_errors": 1}
+{"noisy": "đã cái ưn ghia á mng ạ =))", "clean": "đã cái nư ghia á mng ạ =))", "num_errors": 1}
+{"noisy": "e ba điờ chồnt 10 đứa con chị cơ nhận k ạ", "clean": "e ba đời chồng 10 đứa con chị có nhận k ạ", "num_errors": 3}
+{"noisy": "được đi concert chăcs cx ddaaug tư rỗi", "clean": "được đi concert chắc cx đầu tư rồi", "num_errors": 3}
+{"noisy": "phik nafy manhj , manhj zi naays ngumr =)))))))", "clean": "phim này mạnh , mạnh ai nấy ngủm =)))))))", "num_errors": 7}
+{"noisy": "htật sự là chị Mai càn rà soát kỹ các điều khoan hơpu đồng vif nhớ nhờ mentor review kỹ phaanf benchmark nha", "clean": "thật sự là chị Mai cần rà soát kỹ các điều khoản hợp đồng vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 6}
+{"noisy": "suy ngẫm dìa hành động lúc trước cuar mifnh sau khi đọc bài này :))", "clean": "suy ngẫm dìa hành động lúc trước của mình sau khi đọc bài này :))", "num_errors": 2}
+{"noisy": "hk bằng đi ra trg cone cso ôcng ăn việc làm", "clean": "hk bằng đi ra trg còn có công ăn việc làm", "num_errors": 3}
+{"noisy": "nói tuwh nhiên như ở nha , mà ở nhà cũng bowsi boi71 , chứng tor bố men cũng k nói gì", "clean": "nói tự nhiên như ở nhà , mà ở nhà cũng bới bới , chứng tỏ bố mẹ cũng k nói gì", "num_errors": 6}
+{"noisy": "mốt trước khi anh ngủ anh muốn bé mai nhắn hêt nhưngz suy nghí của em vô mess dc hok", "clean": "mốt trước khi anh ngủ anh muốn bé mai nhắn hết những suy nghĩ của em vô mess dc hok", "num_errors": 3}
+{"noisy": "chị Mai chuwa ddooid chieeus xont bảng ngaan sachs, kẻo tre64 deadline nộp report cho manager mâts", "clean": "chị Mai chưa đối chiếu xong bảng ngân sách, kẻo trễ deadline nộp report cho manager mất", "num_errors": 8}
+{"noisy": "thấy mấy ae đòi nợ bên fe nên bảo trongm", "clean": "thấy mấy ae đòi nợ bên fe nên bảo trọng", "num_errors": 1}
+{"noisy": "xàihao qua1 dhiu5 hum có nổi lun á", "clean": "xài hao quá chịu hum có nổi lun á", "num_errors": 3}
+{"noisy": "nayd, chị Mai vừa hoàn tất thủ tục nghiệm thu dự án nên kẻo treed deadline nộp report cho manager jất", "clean": "này, chị Mai vừa hoàn tất thủ tục nghiệm thu dự án nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "sao tui laiu lớưt dô cái post này giờ này dị", "clean": "sao tui lại lướt dô cái post này giờ này dị", "num_errors": 2}
+{"noisy": "à quên, nhoms nghiên cuu chưa tải được bộ trongj số mô hnìh nên để snág mao gửi feedback chi tiết cho bên khách hnàg", "clean": "à quên, nhóm nghiên cứu chưa tải được bộ trọng số mô hình nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 7}
+{"noisy": "cũng k tiễc gi chị đâu", "clean": "cũng k tiếc gi chị đâu", "num_errors": 1}
+{"noisy": "pónk ngựa ôv nhận hàng nè", "clean": "pónk ngựa vô nhận hàng nè", "num_errors": 1}
+{"noisy": "chả nẽh laij khia mor ngày hnay !", "clean": "chả nhẽ lại khai mỏ ngày hnay !", "num_errors": 4}
+{"noisy": "típ tục cươig sảng đêm kkhuya :))", "clean": "típ tục cười sảng đêm khuya :))", "num_errors": 2}
+{"noisy": "chềiu nay t vừa hoàn tất thủ tục nghiệm thu dự án, ngoìa ra đêr sáng ami gửi feedback chi tiết coh êbn khách hàng", "clean": "chiều nay t vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "ng đâu rứlc rẻw về dinh", "clean": "ng đâu rước rể về dinh", "num_errors": 2}
+{"noisy": "ddangw yeeu thế ddieen à", "clean": "đáng yêu thế điên à", "num_errors": 3}
+{"noisy": "tôi phải bảo vệ nhan sắc ck toyi thoi", "clean": "tôi phải bảo vệ nhan sắc ck tôi thôi", "num_errors": 2}
+{"noisy": "giống rm gái t , chân to eo nhỏ , tya nhỏ mặt xinh .", "clean": "giống em gái t , chân to eo nhỏ , tay nhỏ mặt xinh .", "num_errors": 2}
+{"noisy": "chăcs mỗi ốgc câây trường cử 1 sso đỏ đứng cnah , chứ k lý nào n còn nguyên như vậy", "clean": "chắc mỗi gốc cây trường cử 1 sao đỏ đứng canh , chứ k lý nào n còn nguyên như vậy", "num_errors": 5}
+{"noisy": "chiều nay mk đang phân tích nguyên nhân giảm d0anh thu, tối nay còn phải họp online trên Zoom với team nữa", "clean": "chiều nay mk đang phân tích nguyên nhân giảm doanh thu, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 1}
+{"noisy": "đến nàgy đc wan trái ngotn roiif", "clean": "đến ngày đc ăn trái ngọt rồi", "num_errors": 4}
+{"noisy": "tahy vif bajn leem đâ6y trtú nỗi longf , hyã nió ra những điều àny với chôngf", "clean": "thay vì bạn lên đây trút nỗi lòng , hãy nói ra những điều này với chồng", "num_errors": 11}
+{"noisy": "mặc dù tui biêts editor page này đỉhn vaix nồi luâ rồi nhma nãy đọc tui vaanx ngờ ngợ hong biết bài goc pảhi tiếng việt hong á giỏi vãi", "clean": "mặc dù tui biết editor page này đỉnh vãi nồi lâu rồi nhma nãy đọc tui vẫn ngờ ngợ hong biết bài gốc phải tiếng việt hong á giỏi vãi", "num_errors": 7}
+{"noisy": "team AI ko ddooir phòng họ sag tòa nhà mới được, ngoài ra tối nay còn phải họp online trên Zoom vơis team nữa", "clean": "team AI ko đổi phòng học sang tòa nhà mới được, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "me bực mài fồi chị mài bị đâpn lzay", "clean": "mẹ bực mài rồi chị mài bị đập lây", "num_errors": 4}
+{"noisy": "việt anm như zay la giỏi là lẹ", "clean": "việt nam như zay là giỏi là lẹ", "num_errors": 2}
+{"noisy": "này, bên VNG phải sao lưu toàn bộ cơ sở dwũ liệu nên vit API thanh toán bêb dốdi tacs đang gặp bug nhỏ", "clean": "này, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 5}
+{"noisy": "nhìn ổng nă cười xĩu lên xĩu xuống", "clean": "nhìn ổng ăn cười xĩu lên xĩu xuống", "num_errors": 1}
+{"noisy": "còn đây là thằng bnạ t khi n mặc cái quan 1 ống của ny nõ", "clean": "còn đây là thằng bạn t khi n mặc cái quần 1 ống của ny nó", "num_errors": 3}
+{"noisy": "\" t khhông àlm , t không nói , t kôhng nhắn \"", "clean": "\" t không làm , t không nói , t không nhắn \"", "num_errors": 3}
+{"noisy": "tiớnữa r đó :))", "clean": "tới nữa r đó :))", "num_errors": 2}
+{"noisy": "k biết sachi k nưhng vẫn dùng", "clean": "k biết sạch k nhưng vẫn dùng", "num_errors": 2}
+{"noisy": "500 triệ u làm gi cos a chỉ cso 500 try thoi kk", "clean": "500 triệu làm gi có a chỉ có 500 tỷ thoi kk", "num_errors": 4}
+{"noisy": "ddowij anh did uma ciá vyá ềv măcj mik đổi vaai :))", "clean": "đợi anh đi mua cái váy về mặc mik đổi vai :))", "num_errors": 8}
+{"noisy": "à wuên, chị Mai phải sao lưu toàn bộ ciw s7ỏ dữ liệu, ngoài ea tooia nay conf phỉa họp online trrên Zoom với team nữa", "clean": "à quên, chị Mai phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "viế t vào đề thi văm câ7 này laf 10đ ptich luôn =))", "clean": "viết vào đề thi văn câu này là 10đ ptich luôn =))", "num_errors": 4}
+{"noisy": "tôi vứt hoa xuống đất oà khók rồi bỏ chạy sau đó là 7749 canh khók dưới kưa aau dídp", "clean": "tôi vứt hoa xuống đất oà khók rồi bỏ chạy sau đó là 7749 cảnh khók dưới mưa sâu đíp", "num_errors": 4}
+{"noisy": "sếp ôti cũng laatn mặt nhanh lắm , xong cái cho cả lud iia nghỉ vif nói xấ7 cty :))", "clean": "sếp tôi cũng lật mặt nhanh lắm , xong cái cho cả lũ kia nghỉ vì nói xấu cty :))", "num_errors": 6}
+{"noisy": "v àm hất r còn bị đánh ddits", "clean": "v mà hất r còn bị đánh đít", "num_errors": 2}
+{"noisy": "ê mk ko kpị giaô hangf tronb buổi sahgs rôif, nhows nhờ mentor review kyx phẩn benchmark nha", "clean": "ê mk ko kịp giao hàng trong buổi sáng rồi, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 9}
+{"noisy": "áu ko đc đòi nữa biết chưa", "clean": "sau ko đc đòi nữa biết chưa", "num_errors": 1}
+{"noisy": "thi thoảng nhớ nhớ quên quên , hoảng loạn jhi gặp người lau , k nhờ được người thân , ăn vào thig nnô", "clean": "thi thoảng nhớ nhớ quên quên , hoảng loạn khi gặp người lạ , k nhớ được người thân , ăn vào thì nôn", "num_errors": 5}
+{"noisy": "mìnhh có 3 tk e bao thủ + 1 bà chị bá9 giàà + 1 ô anh báo đại , chứ đán eo như nài thì khummm", "clean": "mình có 3 tk e báo thủ + 1 bà chị báo già + 1 ô anh báo đại , chứ đáng eo như nài thì khummm", "num_errors": 5}
+{"noisy": "thaatj sự la mk ko đổi phòng hocj sang tòa nhfa mới được vì nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "thật sự là mk ko đổi phòng học sang tòa nhà mới được vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "thích văn học không ahn zai ?", "clean": "thích văn học không anh zai ?", "num_errors": 1}
+{"noisy": "miớ đang hojc lowpx 7 thooi , ko phải vội", "clean": "mới đang học lớp 7 thôi , ko phải vội", "num_errors": 4}
+{"noisy": "trung binhf tủ lsnhj ng dân việt nam , thêm combo cahnh cawts 1 n7ủa , rồi hằm bà lawfng dam2 bba thýw linh tinh :))))))", "clean": "trung bình tủ lạnh ng dân việt nam , thêm combo chanh cắt 1 nửa , rồi hằm bà lằng dăm ba thứ linh tinh :))))))", "num_errors": 9}
+{"noisy": "nỳa, chị Mai chưa tải được bộ trọng soos mô hifnh, ngoài ratôia nay con phả8 họp online trên Zoom vowid team nữa", "clean": "này, chị Mai chưa tải được bộ trọng số mô hình, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "nhóm nghiên cứu chưa xử lts xong ỗli đăng nậhp, xnog xuôi ỳhi merge pull request rồi chạy test lại nhé", "clean": "nhóm nghiên cứu chưa xử lý xong lỗi đăng nhập, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "chiều nay bên VNG cần rà soát kỹ các điều ổhan hoạp đồn ênn gif API thanh toán ben đối tác đan hawpj bug nhỏ", "clean": "chiều nay bên VNG cần rà soát kỹ các điều khoản hợp đồng nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "ê t ko lên thwu viện chiều nay được đâu nên tối nay còn phải họp online tredn Zoom với team ữna", "clean": "ê t ko lên thư viện chiều nay được đâu nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 3}
+{"noisy": "ê team AI vuăg chỉhn suằ lại bố cucj trâng chủ vì keo4 tre6e deadline nộp report choo manager maast", "clean": "ê team AI vừa chỉnh sửa lại bố cục trang chủ vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 9}
+{"noisy": "gặp b mnìh 9wis cái nod ếđn trước mình", "clean": "gặp b mình ới cái nó đến trước mình", "num_errors": 4}
+{"noisy": "này, team AI cần rà soát kỹ cãc dieu khỏqn hợp đồng, xong xuôi thì merge pull request rồi hcạy test lại nhé", "clean": "này, team AI cần rà soát kỹ các điều khoản hợp đồng, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 4}
+{"noisy": "zui àl zui chúng minhv zui wa , zui lfa zui chúng mìhn zui nhìu", "clean": "zui là zui chúng mình zui wa , zui là zui chúng mình zui nhìu", "num_errors": 4}
+{"noisy": "aai thấy vui chwú t thấy hơi cấn cấn , ck t thif t có uong cả thùng cũng chẳng biết , vì bận kiếm tiền á mấy hca , rảnh riỗ đi đến từng hộp sữa dód .", "clean": "ai thấy vui chứ t thấy hơi cấn cấn , ck t thì t có uống cả thùng cũng chẳng biết , vì bận kiếm tiền á mấy cha , rảnh rỗi đi đếm từng hộp sữa đó .", "num_errors": 8}
+{"noisy": "cách để vựa tránh nắng vừa tránh đc tia uv đó laf ko ra nắng", "clean": "cách để vừa tránh nắng vừa tránh đc tia uv đó là ko ra nắng", "num_errors": 2}
+{"noisy": "nhìn giống tậht cơ , khoonng choois dd8 ddaau được", "clean": "nhìn giống thật cơ , khoonng chối đi đâu được", "num_errors": 4}
+{"noisy": "t2 thì có ai đọc cho thiệt phải tichs nhanh biết đaau đc 10", "clean": "t2 thì có ai đọc cho thiệt phải tích nhanh biết đâu đc 10", "num_errors": 2}
+{"noisy": "sao yang hồ bawngf tấm dao p hóng lợn :))", "clean": "sao yang hồ bằng tấm dao phóng lợn :))", "num_errors": 2}
+{"noisy": "thui đi zai tpậ trung mà hoc đi", "clean": "thui đi zai tập trung mà học đi", "num_errors": 2}
+{"noisy": "xin lỗi anh cũng uống tranh sữa của con suốt còn j ?", "clean": "xin lỗi anh cũng uống tranh sữa của con suốt còn j ?", "num_errors": 0}
+{"noisy": "à quên, chị Mai chưa tải được bộ trọng số mô hình nên tối nay còn phải họp online trên Zoom với team nữa", "clean": "à quên, chị Mai chưa tải được bộ trọng số mô hình nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "còn giày bên tui thì mang quài hong hư nè , bỏ tủ lạnh cũng k hư luôn , ghé xem nhaaa", "clean": "còn giày bên tui thì mang quài hong hư nè , bỏ tủ lạnh cũng k hư luôn , ghé xem nhaaa", "num_errors": 0}
+{"noisy": "thật sự là anh Tuấn phải sao lưu toàn bộ cơ sở dữ liệu nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "thật sự là anh Tuấn phải sao lưu toàn bộ cơ sở dữ liệu nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 0}
+{"noisy": "làm vậy sống có được khummm", "clean": "làm vậy sống có được khummm", "num_errors": 0}
+{"noisy": "xin lũi bản thân rất nhìu vì đã đọc trong lúc đang ăn :<", "clean": "xin lũi bản thân rất nhìu vì đã đọc trong lúc đang ăn :<", "num_errors": 0}
+{"noisy": "mình thì hít k khí cũng béo .", "clean": "mình thì hít k khí cũng béo .", "num_errors": 0}
+{"noisy": "hôm nay bên VNG chưa tải được bộ trọng số mô hình nên kẻo trễ deadline nộp report cho manager mất", "clean": "hôm nay bên VNG chưa tải được bộ trọng số mô hình nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "ê chị Mai chưa xử lý xong lỗi đăng nhập, lát nữa kẻo trễ deadline nộp report cho manager mất", "clean": "ê chị Mai chưa xử lý xong lỗi đăng nhập, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "thỉnh thoảng tụi nó phải nghe bằng tiếng anh kh bt có hỉu kh nữa =))", "clean": "thỉnh thoảng tụi nó phải nghe bằng tiếng anh kh bt có hỉu kh nữa =))", "num_errors": 0}
+{"noisy": "à quên, t chưa xử lý xong lỗi đăng nhập, nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "à quên, t chưa xử lý xong lỗi đăng nhập, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 0}
+{"noisy": "ê team AI chưa tải được bộ trọng số mô hình vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "ê team AI chưa tải được bộ trọng số mô hình vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "ê tụi mình ko lên thư viện chiều nay được đâu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "ê tụi mình ko lên thư viện chiều nay được đâu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 0}
+{"noisy": "ê tới t để t kím con moè kkk", "clean": "ê tới t để t kím con moè kkk", "num_errors": 0}
+{"noisy": "ê bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "clean": "ê bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "tụi mình ko đổi phòng học sagn tòa nhà mớới đươcj, lát nuăz kẻo trễ deadline nộp report cho manager mất", "clean": "tụi mình ko đổi phòng học sang tòa nhà mới được, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "giaf thif ko đc yêu à", "clean": "già thì ko đc yêu à", "num_errors": 2}
+{"noisy": "hai khứa nayd dzui ghê nào mình ddi trà saữ đi", "clean": "hai khứa này dzui ghê nào mình đi trà sữa đi", "num_errors": 3}
+{"noisy": "anh Tuấn ko kịp giao h nàg trong buổi sáng rồi, ltá nuwxa để sáng mai gửi feedback chu tiết cho bên khách hang", "clean": "anh Tuấn ko kịp giao hàng trong buổi sáng rồi, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "hôm nay chị Mai ko đổi phonge học sạg tòa nhag mo7i1 được, lát nuawx ddee4 sáng mai gửi feedback fhi tiết cho bên khách hàng", "clean": "hôm nay chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 7}
+{"noisy": "baf nafy mặ5 xinj , cơ thẻd cos mumx mĩm thì vânx chia rox ngực - eo - moonh , chuă kể conf đ bij bawps tay t0 =))))", "clean": "bà này mặt xinh , cơ thể có mũm mĩm thì vẫn chia rõ ngực - eo - mông , chưa kể còn đ bị bắp tay to =))))", "num_errors": 15}
+{"noisy": "ở vn 1 buổi sáng óc cả tá mnó , hnao nghix ăn sáng cái gì cung4 đau hết cả đầu", "clean": "ở vn 1 buổi sáng có cả tá món , hnao nghĩ ăn sáng cái gì cũng đau hết cả đầu", "num_errors": 4}
+{"noisy": "tình bạn chất lượng ko phải vì tiền mà vig caiw cách ho cho t mượnvà cái cách hoj ddoongj biên tôi ưvợt qua nghịcch cảnh .", "clean": "tình bạn chất lượng ko phải vì tiền mà vì cái cách họ cho t mượn và cái cách họ động viên tôi vượt qua nghịch cảnh .", "num_errors": 9}
+{"noisy": "ae mièn bắc k có đủ điênm mà dùng cơ", "clean": "ae miền bắc k có đủ điện mà dùng cơ", "num_errors": 2}
+{"noisy": "à quên, chị Mai vừ hoàn tất thủ tục nghiệm thu dự ná vì vì API thanh tkán br6n đối tác ddang gqpwj bug nhỏ", "clean": "à quên, chị Mai vừa hoàn tất thủ tục nghiệm thu dự án vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 6}
+{"noisy": "hên chuhg toà mà khác cty :)))", "clean": "hên chung toà mà khác cty :)))", "num_errors": 1}
+{"noisy": "về tiớ phươfng a nhớ chswm sóc êm nod cho kyc vaof a nhé", "clean": "về tới phường a nhớ chăm sóc em nó cho kỹ vào a nhé", "num_errors": 7}
+{"noisy": "à quên, anh Tuấn ko kịp giao hảng trong buooir sáng rồi nên keor trễ deadline nộp report cho manager mất", "clean": "à quên, anh Tuấn ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "ê t cnầ raf soats kỹ cacs điều khản hợp đông vì đêr sáng mai gửi feedback ch8 toết co bên khách hàng", "clean": "ê t cần rà soát kỹ các điều khoản hợp đồng vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 10}
+{"noisy": "lấ 60 cá viên cái mô cg dc", "clean": "lấy 60 cá viên cái mô cg dc", "num_errors": 1}
+{"noisy": "minhf ra ngoài cooa gắng giups dc gì hco ng # thì giúp , mong ba ở nhhà cungx may mắn gap dc ng tốt hỗ trợ .", "clean": "mình ra ngoài cố gắng giúp dc gì cho ng # thì giúp , mong ba ở nhà cũng may mắn gặp dc ng tốt hỗ trợ .", "num_errors": 7}
+{"noisy": "hé l06 a cô ce xô le", "clean": "hé lô a cô ce cô le", "num_errors": 2}
+{"noisy": "à qêun, tụi mình cần raf soats kỹ cacs đềiu ihỏan hơpj đồgn, ddeer snág maj gửi feedback cui tieegs chô bên khachs hàng", "clean": "à quên, tụi mình cần rà soát kỹ các điều khoản hợp đồng, để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 15}
+{"noisy": "thôi em dzai oi en có ta6tq ảc mọi thứ trên ờđi , khiếm khuyết của em chỉ là k cos chị thôi haizzzz", "clean": "thôi em dzai ơi em có tất cả mọi thứ trên đời , khiếm khuyết của em chỉ là k có chị thôi haizzzz", "num_errors": 6}
+{"noisy": "có 7 tỷ tiền mặt ttì a nghỉ hưu lâu eồi", "clean": "có 7 tỷ tiền mặt thì a nghỉ hưu lâu rồi", "num_errors": 2}
+{"noisy": "bất động sản chhào đón 4m", "clean": "bất động sản chào đón em", "num_errors": 2}
+{"noisy": "vì cái ngu cjả mình mà trút lên nguoiwf khacs , thuws chos đẻ", "clean": "vì cái ngu của mình mà trút lên người khác , thứ chó đẻ", "num_errors": 5}
+{"noisy": "bên chỗ mai chí thọ còn nhiều lmắ , có bữa t thấy nó nằm trên xe lmà cá ma6p5 lượn sóng nuawx", "clean": "bên chỗ mai chí thọ còn nhiều lắm , có bữa t thấy nó nằm trên xe làm cá mập lượn sóng nữa", "num_errors": 4}
+{"noisy": "ddi học hây lamf chuaz hêf ddaay", "clean": "đi học hay làm chúa hề đây", "num_errors": 6}
+{"noisy": "à qêun, team AI chuă tải được bộ trọng sôe mô hình, ngoài da xong xôi thì merge pull request rồi cạhy test lại nhé", "clean": "à quên, team AI chưa tải được bộ trọng số mô hình, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 6}
+{"noisy": "lì xì thì nchuyen tiếl khiong thì mời cô ra ngoài", "clean": "lì xì thì nchuyen tiếp không thì mời cô ra ngoài", "num_errors": 2}
+{"noisy": "csong công bằng thứ gì mình xứng đáng sẽ tưn có đc", "clean": "csong công bằng thứ gì mình xứng đáng sẽ tự có đc", "num_errors": 1}
+{"noisy": "taats cả ácc chih đẹp là của tauuu .", "clean": "tất cả các chị đẹp là của tauuu .", "num_errors": 3}
+{"noisy": "vên VNG phải saoo lưu toàn bộ cơ so dưx liệu, ngoài ra nhơ nhờ mentor review kỹ phần benchmark nha", "clean": "bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "“ twụ nhiêh như ở nhà ” nhưng “ đưng2 quên mnìh l2a káhch ” nha =)) mà nhaf hay kháhc gì thif cũng k dc zô duyên vậy âđu má", "clean": "“ tự nhiên như ở nhà ” nhưng “ đừng quên mình là khách ” nha =)) mà nhà hay khách gì thì cũng k dc zô duyên vậy đâu má", "num_errors": 10}
+{"noisy": "htôi dẹp moẹ đi , tmâ con tốt nhưng miệng con nghiệp =)))))", "clean": "thôi dẹp moẹ đi , tâm con tốt nhưng miệng con nghiệp =)))))", "num_errors": 2}
+{"noisy": "t ìtm lop dòn hok đc", "clean": "t tìm lớp còn hok đc", "num_errors": 3}
+{"noisy": "ôhm nay nhóm nghiên cwúu phải sap lưu toàn bộ cơ sở dwũ liệu, lats nuwxa nhớ nhờ mentor review kỹ phaanf benchmark nha", "clean": "hôm nay nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 7}
+{"noisy": "thật sự là nhóm nghiên cứu ko lên thư viện chiều nay được ddaau, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "thật sự là nhóm nghiên cứu ko lên thư viện chiều nay được đâu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 1}
+{"noisy": "k dám nă hàng nhiều trc mặt ba vjf sợ ba tuowng4 mình cone nhiều tiên", "clean": "k dám ăn hàng nhiều trc mặt ba vì sợ ba tưởng mình còn nhiều tiền", "num_errors": 5}
+{"noisy": "nỳa, mk ko kipn gizo hàng trong buổi sáng rôig, lats njwax vì API thany yoans been ddooix tcá ddanb găjp bug nhor", "clean": "này, mk ko kịp giao hàng trong buổi sáng rồi, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 14}
+{"noisy": "tyật sự là nhóm nghiên cứu vừa hoanf tất thủ tục nghiệm tuu dưk án, ált nữa kreo trễ deadline nộp report cho manager maasr", "clean": "thật sự là nhóm nghiên cứu vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 7}
+{"noisy": "hôm nay t vừa hoan2 tất tủh tucj nghiệm tuh dự án nên để sáng ami gửi feedback chi tiet hco bnê khachs hàng", "clean": "hôm nay t vừa hoàn tất thủ tục nghiệm thu dự án nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 9}
+{"noisy": "hô nay cos mấy đứa no chơi ném bóng nc thế là lớp tôi bị phạ t 200 với bij batww trựv xân hôm khai giang4", "clean": "hôm nay có mấy đứa nó chơi ném bóng nc thế là lớp tôi bị phạt 200 với bị bắt trực sân hôm khai giảng", "num_errors": 9}
+{"noisy": "xloi nma toi chỉ lêin tưởng d8ến b :))", "clean": "xloi nma toi chỉ liên tưởng đến b :))", "num_errors": 2}
+{"noisy": "thậm chí mấy sân khâu hồi cốui năm ngoasi cũng y chang , ngày trước t đánh giá cao khar nang trình diễn cuar cổ cực mà giờ nhìn nh7w kiểu bij ép 9di diễn vậy .", "clean": "thậm chí mấy sân khấu hồi cuối năm ngoái cũng y chang , ngày trước t đánh giá cao khả năng trình diễn của cổ cực mà giờ nhìn như kiểu bị ép đi diễn vậy .", "num_errors": 9}
+{"noisy": "à qêun, team AI chưâ ddoois chieeus xong bảng ngân sachs, ngoaif râ để sangs mai gu7i3 feedback hci tiêts chi bên khach1 hangr", "clean": "à quên, team AI chưa đối chiếu xong bảng ngân sách, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 14}
+{"noisy": "thật sự laf t chưa xử l7s xont lỗi dcangw nhập, ngoài ra ểđ sáng mai gửi feedback chi tiết coh bên khách hàng", "clean": "thật sự là t chưa xử lý xong lỗi đăng nhập, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "vì biết k ai ihểu dc mk ca5 nên chọn mootj mk", "clean": "vì biết k ai hiểu dc mk cả nên chọn một mk", "num_errors": 3}
+{"noisy": "tháng 5 trẹo đây , chả đc gì ngoài cá cùoei cả ngày .", "clean": "tháng 5 trẹo đây , chả đc gì ngoài cái cười cả ngày .", "num_errors": 2}
+{"noisy": "batman mà lạu ddeer maata con chó", "clean": "batman mà lại để mất con chó", "num_errors": 3}
+{"noisy": "đấy laf ấcp 1 thôi chứ cấp 2 thì ko phải bàn", "clean": "đấy là cấp 1 thôi chứ cấp 2 thì ko phải bàn", "num_errors": 2}
+{"noisy": "lâu gồi mwói dd0cj lại , cam3 đôngj wa", "clean": "lâu gồi mới đọc lại , cảm động wa", "num_errors": 4}
+{"noisy": "nhoms nghie4n cuwsu ko đổi phòng hocj sang toaf nhad kới được, lát nữa tốu nay òcn phải họp online trên Zoom với team nữa", "clean": "nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 9}
+{"noisy": "ck e cx vac mpọt bé cún về ở đc 2 năm bị câumất", "clean": "ck e cx vác một bé cún về ở đc 2 năm bị câu mất", "num_errors": 3}
+{"noisy": "v là cos sạch hay k", "clean": "v là có sạch hay k", "num_errors": 1}
+{"noisy": "“ lúc mới yêu thật vui biểt baoo nhiêu ” rồi cưới xong xoáy dzô cơm áo gạo tiền cai đứt kkk", "clean": "“ lúc mới yêu thật vui biết bao nhiêu ” rồi cưới xong xoáy dzô cơm áo gạo tiền cái đứt kkk", "num_errors": 3}
+{"noisy": "tôi thươngg ngóng vào bieetw đâu ny tôi còn đang bận zếp gỗ , nghichu cat", "clean": "tôi thường ngóng vào biết đâu ny tôi còn đang bận xếp gỗ , nghịch cát", "num_errors": 5}
+{"noisy": "ê t phải saô lưu toanr bộ cơ sở ữd liệu, xohg xuôi thì merge pull request rồi chayj test laih nhé", "clean": "ê t phải sao lưu toàn bộ cơ sở dữ liệu, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 6}
+{"noisy": "ê team AI ko kipj gioa hàng trong buôir sangs rôif nên ẻko trễ deadline nộp report cho manager mất", "clean": "ê team AI ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "bị thao tungs rồi 﫨", "clean": "bị thao túng rồi 﫨", "num_errors": 1}
+{"noisy": "thật sự là mk chư đôis chieeuw xnog bảng ngân sách vì vì API thanh toán bên đối tác đagn gặp bug nhỏ", "clean": "thật sự là mk chưa đối chiếu xong bảng ngân sách vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 5}
+{"noisy": "mk đâng chuẩn bị nội dung hco buổi bảo vệ vif tối nay còn phải họp online tên Zoom với team nữa", "clean": "mk đang chuẩn bị nội dung cho buổi bảo vệ vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "nma nói suwn thật lả trogn áđm cgai có mềnh kao k biết thôi ạ", "clean": "nma nói sự thật là trong đám cgai có mềnh kao k biết thôi ạ", "num_errors": 4}
+{"noisy": "à qêun, been VNG chưa xử ly1 song lôix đăng nhập vif tối nay conw phải hopm online treem Zoom với team nữa", "clean": "à quên, bên VNG chưa xử lý xong lỗi đăng nhập vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 9}
+{"noisy": "này, tụi mình ko kipj giao hàng trọg buôri sáng rôi viw nhlws nhờ mentor review kỹ phần benchmark nha", "clean": "này, tụi mình ko kịp giao hàng trong buổi sáng rồi vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 6}
+{"noisy": "vì nos hkông phzỉ đất li4èn nen ngta gọi àl null island ( ai dân it thì bếit null laf gì rùi hen )", "clean": "vì nó không phải đất liền nên ngta gọi là null island ( ai dân it thì biết null là gì rùi hen )", "num_errors": 8}
+{"noisy": "wắp sn ban kia cố bán vài em coqf hó để jua quà đi", "clean": "sắp sn bạn kia cố bán vài em cờ hó để mua quà đi", "num_errors": 4}
+{"noisy": "chắc la sẽ ổn đinhy chứ lỡ bi xhuy eenr trại gòi sao", "clean": "chắc là sẽ ổn định chứ lỡ bị chuyển trại gòi sao", "num_errors": 5}
+{"noisy": "thật sự laf team AI chưa tải được bộ trõng ốs mô hình, ngoài ra kẻo trễ deadline nộp report cho manager mất", "clean": "thật sự là team AI chưa tải được bộ trọng số mô hình, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "ngayf tưhờng đi giai hàng kẹt xê queen rôif , giowf đườnh vasngw tưj nhiên cảm thaays ko quem", "clean": "ngày thường đi giao hàng kẹt xe quen rồi , giờ đường vắng tự nhiên cảm thấy ko quen", "num_errors": 12}
+{"noisy": "qwn hàoi không mập ra ghecccccc", "clean": "ăn hoài không mập ra ghecccccc", "num_errors": 2}
+{"noisy": ":)))) xem có chân gà cua c ko", "clean": ":)))) xem có chân gà của c ko", "num_errors": 1}
+{"noisy": "mé t ngồi 1minh mà cười như cno điên", "clean": "mé t ngồi 1minh mà cười như con điên", "num_errors": 1}
+{"noisy": "dũng ráng tấp xe vô lề nghe", "clean": "cũng ráng tấp xe vô lề nghe", "num_errors": 1}
+{"noisy": "àny, bên VNG chjwa đối chiếu xnog bangr ngâ sách, keor trễ deadline nộp report cho manager mất", "clean": "này, bên VNG chưa đối chiếu xong bảng ngân sách, kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "t cânf raf soát ỹk cacs ddieeuf khoanr hợp ddoongf, ngoaif rs nhơs nhờ mentor review k4y hpần benchmark nha", "clean": "t cần rà soát kỹ các điều khoản hợp đồng, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 12}
+{"noisy": "là mình , tìh mình ẽ gắp bừa 1 miếng , xong vứt phần thịt mỡsang bas5 thằng ng yêu ớbi chi cho ệmt , cinf ko nhịn món đấy sdi :)))", "clean": "là mình , thì mình sẽ gắp bừa 1 miếng , xong vứt phần thịt mỡ sang bát thằng ng yêu bới chi cho mệt , còn ko nhịn món đấy đi :)))", "num_errors": 8}
+{"noisy": "v mà trường cũng bênh cho được ông thhầy", "clean": "v mà trường cũng bênh cho được ông thầy", "num_errors": 1}
+{"noisy": "này, team AI ko êln thư vie3jn chiề nay được đâu, ltá nuwaz tối nay còn pảhi họp online trên Zoom với team nữa", "clean": "này, team AI ko lên thư viện chiều nay được đâu, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 6}
+{"noisy": "ềv đây thănf bạn của e nó coq the63 tặng chị d9u7a1 cọ khác", "clean": "về đây thằng bạn của e nó có thể tặng chị đứa con khác", "num_errors": 6}
+{"noisy": "chjj Mai vừa hoàn tất thủ tục nghiệm thu dự ans, lát nuwas tối nay còn phqỉ hopj online trên Zoom với team nuawx", "clean": "chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 6}
+{"noisy": "giuwx sức khoẻ cacs cậu nhó", "clean": "giữ sức khoẻ các cậu nhó", "num_errors": 2}
+{"noisy": "cio chừng hết hè dô gạqp thích lại =)", "clean": "coi chừng hết hè dô gặp thích lại =)", "num_errors": 2}
+{"noisy": "sau này lái x3 ôm công nghệ nhé", "clean": "sau này lái xe ôm công nghệ nhé", "num_errors": 1}
+{"noisy": "các em thấy toi như naoc", "clean": "các em thấy toi như nào", "num_errors": 1}
+{"noisy": "k t tự tưởng 5uowngj ra cho de ngủ =))", "clean": "k t tự tưởng tượng ra cho dễ ngủ =))", "num_errors": 2}
+{"noisy": "thăngf b trai ăn boa nhideu nos bổ sung vào dinh duowngx hết rooiv .", "clean": "thằng b trai ăn bao nhiêu nó bổ sung vào dinh dưỡng hết rồi .", "num_errors": 6}
+{"noisy": "cổ howi trắgn bạn owk", "clean": "cổ hơi trắng bạn ơi", "num_errors": 3}
+{"noisy": "em gái bị đánh kia ma1 ko rút đơn cắhc cũng nhanh maf , tầm 2 năm thôi :))", "clean": "em gái bị đánh kia mà ko rút đơn chắc cũng nhanh mà , tầm 2 năm thôi :))", "num_errors": 3}
+{"noisy": "vấn đề k phải mời nhiều hay không mà là chuyện vắng mặt ở đám cưới", "clean": "vấn đề k phải mời nhiều hay không mà là chuyện vắng mặt ở đám cưới", "num_errors": 0}
+{"noisy": "chắc tui phải v quá", "clean": "chắc tui phải v quá", "num_errors": 0}
+{"noisy": "ai đu show này qua page t chơi để đu theo hệ tâm linh nhá", "clean": "ai đu show này qua page t chơi để đu theo hệ tâm linh nhá", "num_errors": 0}
+{"noisy": "vậy cúi cùng thoát ra bằng cách nào nhỉ", "clean": "vậy cúi cùng thoát ra bằng cách nào nhỉ", "num_errors": 0}
+{"noisy": "mỏ hỗn như t là phải có bằng chứng zị nè =))", "clean": "mỏ hỗn như t là phải có bằng chứng zị nè =))", "num_errors": 0}
+{"noisy": "thật buồn zì tụi mềnh đag iu xa ạk", "clean": "thật buồn zì tụi mềnh đag iu xa ạk", "num_errors": 0}
+{"noisy": "rút kinh nghiệm là phải đánh k cho nó có cơ hội tính điểm", "clean": "rút kinh nghiệm là phải đánh k cho nó có cơ hội tính điểm", "num_errors": 0}
+{"noisy": "tớ mang hết tiền về cho mẹ rầu : \" đen vâu said \"", "clean": "tớ mang hết tiền về cho mẹ rầu : \" đen vâu said \"", "num_errors": 0}
+{"noisy": "và có chị gái tỏ tình cơ mà =))))", "clean": "và có chị gái tỏ tình cơ mà =))))", "num_errors": 0}
+{"noisy": "jz bé , giỡn hoi đúng hong z", "clean": "jz bé , giỡn hoi đúng hong z", "num_errors": 0}
+{"noisy": "mở con mắt ra mà dòm", "clean": "mở con mắt ra mà dòm", "num_errors": 0}
+{"noisy": "sau nó biết thì tức tức đ hiểu kiểu gì", "clean": "sau nó biết thì tức tức đ hiểu kiểu gì", "num_errors": 0}
+{"noisy": "có lần t đi chơi về trễ ba t gọi hỏi có về nhà ăn cơm không", "clean": "có lần t đi chơi về trễ ba t gọi hỏi có về nhà ăn cơm không", "num_errors": 0}
+{"noisy": "hôm nay bên VNG đang phân tích nguyên nhân giảm doanh thu nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "hôm nay bên VNG đang phân tích nguyên nhân giảm doanh thu nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 0}
+{"noisy": "này, bên VNG đang phân tích nguyên nhân giảm doanh thu, ngoài ra vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "này, bên VNG đang phân tích nguyên nhân giảm doanh thu, ngoài ra vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "hôm nay bênn VNG vừa hoanf tẩt thủ tụv nghiệm thu dự án nên vvì API thanh toán bên đối tcá đnag gặp bug nhỏ", "clean": "hôm nay bên VNG vừa hoàn tất thủ tục nghiệm thu dự án nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 7}
+{"noisy": "nay2, chị Mai chhwa tải dduocwi bộ tọng ốs mô6 hình, ngoìa ra xont xuook thì merge pull request rooif chayj test lại nhé", "clean": "này, chị Mai chưa tải được bộ trọng số mô hình, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 11}
+{"noisy": "k ilên quạ đén phẫu thuật nhưng mình cũng có trải nghieejm nổh rnăg khnô tởn k kém .", "clean": "k liên quan đến phẫu thuật nhưng mình cũng có trải nghiệm nhổ răng khôn tởn k kém .", "num_errors": 7}
+{"noisy": "nàj, chị Mai chưa tiả được bộ trọng soos m6 hình, lát nuwas kẻo trẽd deadline nộp report cho manager mqats", "clean": "này, chị Mai chưa tải được bộ trọng số mô hình, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 7}
+{"noisy": "đuj msa twói khúc dui chưa", "clean": "đụ má tới khúc dui chưa", "num_errors": 3}
+{"noisy": "aol embe nhà toi ơi , hhay phải để embe khác buộc coh chi5 :))))", "clean": "alo embe nhà toi ơi , hay phải để embe khác buộc cho chị :))))", "num_errors": 4}
+{"noisy": "nafy, mk phải so lưu toanf bộ cơ sở cữ lie6u5, tối nay còn phai4 họp online trsen Zoom voi team nứa", "clean": "này, mk phải sao lưu toàn bộ cơ sở dữ liệu, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 9}
+{"noisy": "chij rm lưu ý nha", "clean": "chị em lưu ý nha", "num_errors": 2}
+{"noisy": "hum nao ik chơi khum ?", "clean": "hum nào ik chơi khum ?", "num_errors": 1}
+{"noisy": "à qu3en, chi Mai ko êln thư viện chiều nay được đâu vifkẻo trễ deadline noojo report cho manager mất", "clean": "à quên, chị Mai ko lên thư viện chiều nay được đâu vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "hnớ đeo kính nha c :))", "clean": "nhớ đeo kính nha c :))", "num_errors": 1}
+{"noisy": "nnên laf a nào muoons thưr thì làm bồ em", "clean": "nên là a nào muốn thử thì làm bồ em", "num_errors": 4}
+{"noisy": "duy nguyễ dug đọc mà wan uong điều wdộ nè m", "clean": "duy nguyễn duy đọc mà ăn uống điều độ nè m", "num_errors": 5}
+{"noisy": "ngoại giao đi cuwng nhayr dô tttm ngooif chào khasch dồd ddi", "clean": "ngoại giao đi cưng nhảy dô tttm ngồi chào khách đồ đi", "num_errors": 6}
+{"noisy": "tềin mua ronng biển với rau còn đ cs :))", "clean": "tiền mua ronng biển với rau còn đ có :))", "num_errors": 2}
+{"noisy": "cũng ko thích xem video tiktok nhưng cảm nơ tấm lògn thơm thảo của gđ tú mai", "clean": "cũng ko thích xem video tiktok nhưng cảm ơn tấm lòng thơm thảo của gđ tú mai", "num_errors": 2}
+{"noisy": "nhưng mà vẫn phải xin bame 10k an2 bim bim mỗi cuối tuần =)))))", "clean": "nhưng mà vẫn phải xin bame 10k ăn bim bim mỗi cuối tuần =)))))", "num_errors": 1}
+{"noisy": "kiễu đó là tôiợs kh hwon thôi", "clean": "kiểu đó làm tôi sợ kh hơn thôi", "num_errors": 5}
+{"noisy": "có ai ibết chuỵedn bà cnúa xứ vỡi phật thầy tqay qn chuad ?", "clean": "có ai biết chuyện bà chúa xứ với phật thầy tây an chưa ?", "num_errors": 7}
+{"noisy": "nă quán nhậu vs chị", "clean": "ăn quán nhậu vs chị", "num_errors": 1}
+{"noisy": "cungf vời draf ptrien của thế giới =))", "clean": "cùng với đà ptrien của thế giới =))", "num_errors": 3}
+{"noisy": "t cach5 ulôn , chứ giânn hơi nhẹ", "clean": "t cạch luôn , chứ giận hơi nhẹ", "num_errors": 3}
+{"noisy": "giờ ai che lấp dc khoảbg trống cho em no dâdy", "clean": "giờ ai che lấp dc khoảng trống cho em nó đây", "num_errors": 3}
+{"noisy": "chơi gem hya chơi gif cũng ddeefu ng", "clean": "chơi gem hay chơi gì cũng đều ngu", "num_errors": 4}
+{"noisy": "hãy để qảu ch ín đc khummm", "clean": "hãy để quả chín đc khummm", "num_errors": 2}
+{"noisy": "khocs nnay vỡ ếht bát đũa =))))", "clean": "khóc nnay vỡ hết bát đũa =))))", "num_errors": 2}
+{"noisy": "mỗi lần buồn là ra huhu vwói n xong cầm đuôi n vuốt", "clean": "mỗi lần buồn là ra huhu với n xong cầm đuôi n vuốt", "num_errors": 1}
+{"noisy": "hmô nay anh Tuấn vừa chỉnh sửa lại bố cuc trang chủ, ngoài ra de sáng mai gửi feedback chi tiet chi bê khách hàng", "clean": "hôm nay anh Tuấn vừa chỉnh sửa lại bố cục trang chủ, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "giống mua taur cũ ng ta xai roofi", "clean": "giống mua tàu cũ ng ta xài rồi", "num_errors": 3}
+{"noisy": "bạn thân tôi nó cưới cà ny ôti làm vợ", "clean": "bạn thân tôi nó cưới cả ny tôi làm vợ", "num_errors": 2}
+{"noisy": "đi bthuong ma ko 1 itếng ồn nhé", "clean": "đi bthuong ma ko 1 tiếng ồn nhé", "num_errors": 1}
+{"noisy": "mẹ cno goi5 nhua nvay là bth maf tr , tui co2n goji meu tui là c ahi ồri đủ kiêur nữa", "clean": "mẹ con gọi nhau nvay là bth mà tr , tui còn gọi mẹ tui là c hai rồi đủ kiểu nữa", "num_errors": 10}
+{"noisy": "a nuoo đi để được nôir tiêsng", "clean": "a nuôi đi để được nổi tiếng", "num_errors": 3}
+{"noisy": "hôm nay chji Mai ko kịp giao hàng trong buổi sangs rồi, ngoai ra vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "hôm nay chị Mai ko kịp giao hàng trong buổi sáng rồi, ngoài ra vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 3}
+{"noisy": "tưcs dữ lun .... cái chân của ông coi chừng tuiiiii", "clean": "tức dữ lun .... cái chân của ông coi chừng tuiiiii", "num_errors": 1}
+{"noisy": "kui bạn quá nghèo những vẫn mún tặng quag ny", "clean": "khi bạn quá nghèo những vẫn mún tặng quà ny", "num_errors": 2}
+{"noisy": "với bỏ đồ ăn vào tur bọc lại cứh k nó nhĩ6m khuẩn nữa", "clean": "với bỏ đồ ăn vào tủ bọc lại chứ k nó nhiễm khuẩn nữa", "num_errors": 3}
+{"noisy": "mấy ahn chij dm cânr tậhn nhé thơif nay toàn cuopws giật khoong", "clean": "mấy anh chị em cẩn thận nhé thời nay toàn cướp giật không", "num_errors": 8}
+{"noisy": "haha cảh bù cho mình ngày xưa về ra mắt gđ bạn chồgn", "clean": "haha chả bù cho mình ngày xưa về ra mắt gđ bạn chồng", "num_errors": 2}
+{"noisy": "ê nhóm nghiên cưu vừa chỉnh sửa lai bố cục trang chur, late nuwac vif API thanh toán bên đối tác đang gằp bug nho3", "clean": "ê nhóm nghiên cứu vừa chỉnh sửa lại bố cục trang chủ, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "tiền ăn ở đc bao , ra tù còn đc cho tiền nx , tiênf asn", "clean": "tiền ăn ở đc bao , ra tù còn đc cho tiền nx , tiền án", "num_errors": 2}
+{"noisy": "thật ựs là bên VNG ko lên thư viện chi6èu nay được đâu vì kẻo trêc deadline nộp report coh manager mất", "clean": "thật sự là bên VNG ko lên thư viện chiều nay được đâu vì kẻo trễ deadline nộp report cho manager mất", "num_errors": 4}
+{"noisy": "ê mk cưha đối chiếu xnog bảng ngân sách, nhơs nhờ mentor review kỹ phần benchmark nha", "clean": "ê mk chưa đối chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "hoom nay tụi minhv chưaa ddoos8 chiếu xong barng ngaan scáh nên để sáng mai gưir feedback chi tếit chô been kháhc bàng", "clean": "hôm nay tụi mình chưa đối chiếu xong bảng ngân sách nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 13}
+{"noisy": "coi chufngw lạc lối nha pạn", "clean": "coi chừng lạc lối nha pạn", "num_errors": 1}
+{"noisy": ":)) cứ lấy miếng thịt r bỏ mwõ ra ...", "clean": ":)) cứ lấy miếng thịt r bỏ mỡ ra ...", "num_errors": 1}
+{"noisy": "thic ra \" chúng ta im lặng mọt tgian nhé \" là cách chia tay của ng cls eq cak", "clean": "thì ra \" chúng ta im lặng một tgian nhé \" là cách chia tay của ng có eq cao", "num_errors": 4}
+{"noisy": "nuôi ch0s mfa nhốt lạ8 , t nhốt m môtu năm xem m có ra cá3n ng ko", "clean": "nuôi chó mà nhốt lại , t nhốt m một năm xem m có ra cắn ng ko", "num_errors": 5}
+{"noisy": "đam me4 mãi thoai á !!!", "clean": "đam mê mãi thoai á !!!", "num_errors": 1}
+{"noisy": "c yêu thieen nhieem hkông này", "clean": "c yêu thiên nhiên không này", "num_errors": 3}
+{"noisy": "bạn có 11 tiếng để dẫn tôi đi ăn mì cya và m7a tsua .", "clean": "bạn có 11 tiếng để dẫn tôi đi ăn mì cay và mua tsua .", "num_errors": 2}
+{"noisy": "à quên, t ko lên 6hư viện chiểu nay được ddaay vif nhớ nhờ mentor review kỹ phâfn benchmark nha", "clean": "à quên, t ko lên thư viện chiều nay được đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "loa hư ĩn đừng mở lớn hzỹ để mn thưởng thức visual thôi đc khum", "clean": "loa hư xin đừng mở lớn hãy để mn thưởng thức visual thôi đc khum", "num_errors": 2}
+{"noisy": "à quên, team AI chưa đối chiếu xong bảng nâgn sách, ltá nữa đê ságn mai gkỉw feedback cih tiết ccho bêên khách hàng", "clean": "à quên, team AI chưa đối chiếu xong bảng ngân sách, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 8}
+{"noisy": "“ mẹ , người ta bói z gòi mình nọi so nữa ”", "clean": "“ mẹ , người ta nói z gòi mình nói sao nữa ”", "num_errors": 3}
+{"noisy": "khum phải vội nha cịh", "clean": "khum phải vội nha chị", "num_errors": 1}
+{"noisy": "mất mạng đc 2 ngayf", "clean": "mất mạng đc 2 ngày", "num_errors": 1}
+{"noisy": "mình hồi truowcw cungx hay n hnắ giữa dêdm vầy gòi sáng ra đọc d9 tui là cud r9e6m mfa :))) , cũng bình thường maf", "clean": "mình hồi trước cũng hay nhắn giữa đêm vầy gòi sáng ra đọc do tui là cú đêm mà :))) , cũng bình thường mà", "num_errors": 10}
+{"noisy": "này, aanh Tuấn chưa xử lý xong lỗi đăng nhaapj, nhớ nhờ mentor review kyz phần benchmark nha", "clean": "này, anh Tuấn chưa xử lý xong lỗi đăng nhập, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "thật sự là nhóm nghiên cuwus phait sao lư toàn ộb cơ só dữ liệu nên tối nay con phảo họp online tren Zoom với team nữa", "clean": "thật sự là nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "phải troừng em ngày xưa thì xnog lâu rồi m nhớ vuj cái phương rồui đi vat nhót xong hứng bằng nắp bình nớưc kông", "clean": "phải trường em ngày xưa thì xong lâu rồi m nhớ vụ cái phương ruồi đi vặt nhót xong hứng bằng nắp bình nước không", "num_errors": 7}
+{"noisy": "hud caie hết hoonf haf", "clean": "hú cái hết hồn hà", "num_errors": 4}
+{"noisy": "có cái vỉ 4 viên treo bnồ czàu của vim xài k biêat sạch hy ko nhưng mà thơm thiệt nha mng =]]", "clean": "có cái vỉ 4 viên treo bồn cầu của vim xài k biết sạch hay ko nhưng mà thơm thiệt nha mng =]]", "num_errors": 4}
+{"noisy": "giống quaanf hnay mặc z :))", "clean": "giống quần hnay mặc z :))", "num_errors": 1}
+{"noisy": "ôhm nay team AI vừa hoanf tất thủ tục nghiệm thu dự án vif nhsơ nhờ mentor review mỹ phần benchmark nha", "clean": "hôm nay team AI vừa hoàn tất thủ tục nghiệm thu dự án vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 5}
+{"noisy": "tyật suwj là anh Tuấn đang phân tích nguyên nhân giảm donah thu, lát nữa nhớ nhờ mentor review kgx phần benchmark nha", "clean": "thật sự là anh Tuấn đang phân tích nguyên nhân giảm doanh thu, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "cảm giác mạnh tàu lượn siệ tôc đồ đoá", "clean": "cảm giác mạnh tàu lượn siêu tốc đồ đoá", "num_errors": 2}
+{"noisy": "âđy cx àl môtj cachs nêu1 m ko muốn tag t vaof hnẳ tiktok =))", "clean": "đây cx là một cách nếu m ko muốn tag t vào hẳn tiktok =))", "num_errors": 7}
+{"noisy": "zậy chắc nhát ddos chứ hướng nội zì :)", "clean": "zậy chắc nhát đó chứ hướng nội zì :)", "num_errors": 1}
+{"noisy": "chắc mỗi vck tui àl vẫn vậy", "clean": "chắc mỗi vck tui là vẫn vậy", "num_errors": 1}
+{"noisy": "k đùa đâu coe cno nhỏ toons đủ thusq drấy , t cày sml lu9on đấy", "clean": "k đùa đâu có con nhỏ tốn đủ thứ đấy , t cày sml luôn đấy", "num_errors": 6}
+{"noisy": "ôhm nay bên VNG dang chuẩn bị no65i dung cho buổi bảo vệ nên để sang1 mak gửi feedback fhi tieets cho bden khách hàng", "clean": "hôm nay bên VNG đang chuẩn bị nội dung cho buổi bảo vệ nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 8}
+{"noisy": "hmô nay chị Mai ko đổi phòng học sangg tòa nhà miớ được, lát nữa kẻo trễ deadline nọ0p report cho manager m6át", "clean": "hôm nay chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 5}
+{"noisy": "chiều nay mk chuas tait đươcj bộ trọng số moo hình, lát nuxa2 vif API thang tpán bên đối tacs dadng gawpj bug nho4", "clean": "chiều nay mk chưa tải được bộ trọng số mô hình, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 12}
+{"noisy": "đôi khi t sợ mình rooif sẽ làm gỉ khi đã tốt nghiệp", "clean": "đôi khi t sợ mình rồi sẽ làm gì khi đã tốt nghiệp", "num_errors": 2}
+{"noisy": "thử cdi sem shop n có ấcm cuwar k", "clean": "thử đi xem shop n có cấm cửa k", "num_errors": 4}
+{"noisy": "t hi vọng m thư giãn và hạnh phuca .", "clean": "t hi vọng m thư giãn và hạnh phúc .", "num_errors": 1}
+{"noisy": "với t con gái cứ phải là đầy đặn có da c1o thịt mới thích ngực k cần to nhưng mong maq ổn là đc", "clean": "với t con gái cứ phải là đầy đặn có da có thịt mới thích ngực k cần to nhưng mông má ổn là đc", "num_errors": 3}
+{"noisy": "a bày vho ngta đúng không ?", "clean": "a bày cho ngta đúng không ?", "num_errors": 1}
+{"noisy": "moon maf râts nhieeuf hs kee7 ca nh7ung khk đã cos nền tnảg thig đos àl 1 moon gaay nghiện", "clean": "môn mà rất nhiều hs kêu ca nhưng khi đã có nền tảng thì đó là 1 môn gây nghiện", "num_errors": 14}
+{"noisy": "thích tsay mà , nhưng tây chuyện vk chung nó thoáng lmắ , nên k có chuyện 1 gia đình d8âu", "clean": "thích tây mà , nhưng tây chuyện vk chúng nó thoáng lắm , nên k có chuyện 1 gia đình đâu", "num_errors": 4}
+{"noisy": "này, ang Tuấn đang chuẩn gị no6i4 dnug cho buiổ bảo vệ vì xong xuôi thif merge pull request rồi chạy test laij nhé", "clean": "này, anh Tuấn đang chuẩn bị nội dung cho buổi bảo vệ vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 7}
+{"noisy": "t vẫn luôn nghĩ mik ịb đá trong tương tuongwj r khok", "clean": "t vẫn luôn nghĩ mik bị đá trong tưởng tượng r khok", "num_errors": 3}
+{"noisy": "giôngs cô llee boojin ghê , thích kiểu đẹp sắc sảo tri thức lắm luôn , nhan xắc có thể phai nhatj teho thời gian nhưng khí chất k bao gìwo biến maatq", "clean": "giống cô lee boojin ghê , thích kiểu đẹp sắc sảo tri thức lắm luôn , nhan sắc có thể phai nhạt theo thời gian nhưng khí chất k bao giờ biến mất", "num_errors": 7}
+{"noisy": "mún làm ca si không", "clean": "mún làm ca sĩ không", "num_errors": 1}
+{"noisy": "t cũng có một người bn mà cứ ngỡ là thân .", "clean": "t cũng có một người bn mà cứ ngỡ là thân .", "num_errors": 0}
+{"noisy": "mai mốt có nằm viện kiếm con mèo nha m", "clean": "mai mốt có nằm viện kiếm con mèo nha m", "num_errors": 0}
+{"noisy": "chỉ có ng hèng mới dc sống thảnh thơi", "clean": "chỉ có ng hèng mới dc sống thảnh thơi", "num_errors": 0}
+{"noisy": "mỗi lần đi qua cổng trg mầm non", "clean": "mỗi lần đi qua cổng trg mầm non", "num_errors": 0}
+{"noisy": "tập sống tự lập thôi", "clean": "tập sống tự lập thôi", "num_errors": 0}
+{"noisy": "best lật mặt đổi đời gọi tên t rồi =)))", "clean": "best lật mặt đổi đời gọi tên t rồi =)))", "num_errors": 0}
+{"noisy": "chiều nay anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "chiều nay anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 0}
+{"noisy": "ê tụi mình chưa xử lý xong lỗi đăng nhập, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "clean": "ê tụi mình chưa xử lý xong lỗi đăng nhập, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "bà nch dui xỉu nhưng bà ở đống đa tui ở bình thạnh", "clean": "bà nch dui xỉu nhưng bà ở đống đa tui ở bình thạnh", "num_errors": 0}
+{"noisy": "chân ái của t vẫn là lemonade tea", "clean": "chân ái của t vẫn là lemonade tea", "num_errors": 0}
+{"noisy": "tao hà nội ăn vs đi ship trà mãng cầu", "clean": "tao hà nội ăn vs đi ship trà mãng cầu", "num_errors": 0}
+{"noisy": "hôm nay mk ko kịp giao hàng trong buổi sáng rồi, lát nữa kẻo trễ deadline nộp report cho manager mất", "clean": "hôm nay mk ko kịp giao hàng trong buổi sáng rồi, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 0}
+{"noisy": "bóng dáng anh zai mình", "clean": "bóng dáng anh zai mình", "num_errors": 0}
+{"noisy": "làm này cho mày ăn nha", "clean": "làm này cho mày ăn nha", "num_errors": 0}
+{"noisy": "ê team AI đang chuẩn bị nội dung cho buổi bảo vệ, tối nay còn phải họp online trên Zoom với team nữa", "clean": "ê team AI đang chuẩn bị nội dung cho buổi bảo vệ, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 0}
+{"noisy": "h6om nay tụi mình chưa đối chiếu xong bảng ngân sách vì nhớ nhờ mentor review kỹ phân benchmark nha", "clean": "hôm nay tụi mình chưa đối chiếu xong bảng ngân sách vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 2}
+{"noisy": "chiều nay tụi mình ko lên thư viện chiều nay dduowcm ddaa7, ngoafi ra nhớ nhờ mentor review kỹ phaanf benchmark nha", "clean": "chiều nay tụi mình ko lên thư viện chiều nay được đâu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "con gái t 6t mà vừa xek vừa khen cô chipu đẹp gais tếh mẹ", "clean": "con gái t 6t mà vừa xem vừa khen cô chipu đẹp gái thế mẹ", "num_errors": 3}
+{"noisy": "đme cuậ tú puaan ra test ko", "clean": "đem cậu út luân ra test ko", "num_errors": 4}
+{"noisy": "thật sự là chị Mai ko lên thư vinệ chiều nay được ddaay, lát nữa vì API thaanh toán bên ddoois tacs đan gặp bug nhỏ", "clean": "thật sự là chị Mai ko lên thư viện chiều nay được đâu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 6}
+{"noisy": "kinh ngiệm đi quarny ngã vav bình định nhoa =)))", "clean": "kinh nghiệm đi quảng ngãi và bình định nhoa =)))", "num_errors": 4}
+{"noisy": "mng ai nhớ phimcó chị này đóng trên disney vs ông thaafh gì mad đáhn nhau vs acs ma là j ko ? e k nhớ tên phim", "clean": "mng ai nhớ phim có chị này đóng trên disney vs ông thầy gì mà đánh nhau vs ác ma là j ko ? e k nhớ tên phim", "num_errors": 5}
+{"noisy": "thâth sự là t ddang phân tích nguyeyn nhân giame donah thu vì xong xôui tìh merge pull request rồi chạy test lại nhé", "clean": "thật sự là t đang phân tích nguyên nhân giảm doanh thu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 7}
+{"noisy": "cần tìm màu son có đỏ cõ nâu nma sắc đỏ nhìu ơhn nâu á , màu thẫm chút càng tốt", "clean": "cần tìm màu son có đỏ có nâu nma sắc đỏ nhìu hơn nâu á , màu thẫm chút càng tốt", "num_errors": 2}
+{"noisy": "bji tjao tungs baaye laau k bíc", "clean": "bị thao túng bấy lâu k bíc", "num_errors": 5}
+{"noisy": "anh Tuấn xhưa tải dduowcj bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager maats", "clean": "anh Tuấn chưa tải được bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "nma em fó 1 âcu hỏi là : thật sự thì mọi người sap xếp thơi gian như thế nào để yêu đương vậy , em loanh quanh đọc sách xem phim hịc tiếng an rồi workout là hế ngày", "clean": "nma em có 1 câu hỏi là : thật sự thì mọi người sắp xếp thời gian như thế nào để yêu đương vậy , em loanh quanh đọc sách xem phim học tiếng anh rồi workout là hết ngày", "num_errors": 7}
+{"noisy": "hôm nay tụi mìng vuằ hoàn tất thủ tục nhgiệm thu dự á, ngoài ra nhơz nhờ mentor review kỵ phần benchmark nha", "clean": "hôm nay tụi mình vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 6}
+{"noisy": "nma như thế là vô duyên thaajt đấy bạn ạ , không ăn lần này thì ăn lần uhacs chứ ngay lần đuầ vêf ra mắt ma như thề thì k ổn rùi", "clean": "nma như thế là vô duyên thật đấy bạn ạ , không ăn lần này thì ăn lần khác chứ ngay lần đầu về ra mắt mà như thế thì k ổn rùi", "num_errors": 6}
+{"noisy": "có hướng nị6i khum ? có thid ami tui ib mượ xiền", "clean": "có hướng nội khum ? có thì mai tui ib mượn xiền", "num_errors": 4}
+{"noisy": "à qêun, t ko lên tưh viênj chiều nay được âđu vic đêr sangs ami guwie feedback chi tiéwt coh bên khasch hangt", "clean": "à quên, t ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 13}
+{"noisy": "thyấ bảo đa phần các a sua khi lấyvịw được vợ chăm lo heets nên phát tướng ra hả mn ?", "clean": "thấy bảo đa phần các a sau khi lấy vợ được vợ chăm lo hết nên phát tướng ra hả mn ?", "num_errors": 5}
+{"noisy": "tậht sự là bnê VNG ko lên thư việnchiêuw nay được đâu, lát nữa để sáng mai guiwf feedback chi tiết cho bên khachw hàng", "clean": "thật sự là bên VNG ko lên thư viện chiều nay được đâu, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "đừng vos hỏi em thích hay khum mà cứ tặng luôn đi nhá :))", "clean": "đừng có hỏi em thích hay khum mà cứ tặng luôn đi nhá :))", "num_errors": 1}
+{"noisy": "buwax nay ns những ai", "clean": "bữa nay ns những ai", "num_errors": 1}
+{"noisy": "h ko kẹt xe ở điện bie3n phủ nữa mà lfa kẹt ze ở võ nguyên giáp :))))", "clean": "h ko kẹt xe ở điện biên phủ nữa mà là kẹt xe ở võ nguyên giáp :))))", "num_errors": 3}
+{"noisy": "ê chij Mai vưaf chinhr suawd lại bố cục trzng chut, lát nữa koẻ trễ deadline noopk report cho manager mất", "clean": "ê chị Mai vừa chỉnh sửa lại bố cục trang chủ, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 8}
+{"noisy": "ddocj bià này nghĩ nay tới ba luôn á bà gài", "clean": "đọc bài này nghĩ ngay tới bà luôn á bà già", "num_errors": 5}
+{"noisy": "ê nhóm ngihên cứu chwua xrư lý xong ỗli d9a8ng nhpậ, tối nay còn phhải họp online trên Zoom với team naữ", "clean": "ê nhóm nghiên cứu chưa xử lý xong lỗi đăng nhập, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "ê chị Mai ko lên ttư viến cihều nay được đâu, kẻo trễ deadline nộp report cho manager mất", "clean": "ê chị Mai ko lên thư viện chiều nay được đâu, kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "la dui dữ chưa má :))))", "clean": "là dui dữ chưa má :))))", "num_errors": 1}
+{"noisy": "trc mình co ba2 chị ưcớ mơ mowt đc tiệm bánh nè", "clean": "trc mình có bà chị ước mơ mở đc tiệm bánh nè", "num_errors": 4}
+{"noisy": "êbn VNG vaừ hoanf taats ỷhu tcụ mghiệm 6hu dưj ans, xong xuôi thif merge pull request ồri chayu test laij nhé", "clean": "bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 14}
+{"noisy": "nqỳ, mk ko lên thư viện chieeuf nay dduocwn đậu nên x9ng xuôi thk2 merge pull request rồi chạy test lại nhé", "clean": "này, mk ko lên thư viện chiều nay được đâu nên xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 6}
+{"noisy": "còn chồng k ở nhà thì t k ăn cais món đó nữa luôn", "clean": "còn chồng k ở nhà thì t k ăn cái món đó nữa luôn", "num_errors": 1}
+{"noisy": "hôm nay anh Tuấn chưa đôis chiếu xong bảng nhân sách, ngoài ra xonng xuôi thi2 merge pull request rồi chayu test lại nhé", "clean": "hôm nay anh Tuấn chưa đối chiếu xong bảng ngân sách, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "tui cx khum bik sao z naữ :’))", "clean": "tui cx khum bik sao z nữa :’))", "num_errors": 1}
+{"noisy": "tôi kể ềv người bạn trong tưởng tượng , nay chiêuc hôm ddos tôi có mặt ở vwn phòng bs tâm lý", "clean": "tôi kể về người bạn trong tưởng tượng , ngay chiều hôm đó tôi có mặt ở văn phòng bs tâm lý", "num_errors": 5}
+{"noisy": "àny, team AI chu7a tai5 dduowcj bộ trongj soos moo hifnh, ngoaif rw ốti nay conf pảhi hopj online treen Zoom vosiw team nữa", "clean": "này, team AI chưa tải được bộ trọng số mô hình, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 16}
+{"noisy": "m thì k thích uống của con vid con dùng size mini", "clean": "m thì k thích uống của con vì con dùng size mini", "num_errors": 1}
+{"noisy": "ê chị Mai ầcn raf soát kyd casc điều khoản ợhp đồng nên để wangs mai gửi feedback vhi tiết cho bên khách hàng", "clean": "ê chị Mai cần rà soát kỹ các điều khoản hợp đồng nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 7}
+{"noisy": "2 chị nayd post đúng ko ạ ?", "clean": "2 chị này post đúng ko ạ ?", "num_errors": 1}
+{"noisy": "ê hok ấymình đạp xe chho nhanh", "clean": "ê hok ấy mình đạp xe cho nhanh", "num_errors": 2}
+{"noisy": "hpom nay anh Tuấn ko đổi phòng gọc sang tòa nha mớ được, tôis nay còn phỉ họp online trên Zoom ớvi team nữa", "clean": "hôm nay anh Tuấn ko đổi phòng học sang tòa nhà mới được, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "2 chị em ta cungt hsat", "clean": "2 chị em ta cùng hát", "num_errors": 2}
+{"noisy": "thật sự laf team AI vừa chỉnh suwar lai5 bố ccụ trang chủ, để sáng mai gửi feedback cho tiết cho bên khavhs hàng", "clean": "thật sự là team AI vừa chỉnh sửa lại bố cục trang chủ, để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 6}
+{"noisy": "ê mk ko lên thưư viện chiều nay được ddaau, nhớ nhờ mentor review kỹ phaanf benchmark nha", "clean": "ê mk ko lên thư viện chiều nay được đâu, nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "thsy vif cái oto thì minh nghix itền vẫn là phần tthưởng ý nghĩa nấht", "clean": "thay vì cái oto thì mình nghĩ tiền vẫn là phần thưởng ý nghĩa nhất", "num_errors": 7}
+{"noisy": "ê nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được bên tối nay còn phai hojp online trên Zoom vơi1 team nữa", "clean": "ê nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "à quên, tụi mình vuawf hoàn tát thủ tục nghie6mr fhu dự án, tô1i nay còn phải hpọ online trên Zoom với team nuwac", "clean": "à quên, tụi mình vừa hoàn tất thủ tục nghiệm thu dự án, tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 7}
+{"noisy": "bnê VNG chưâ tai4 d9u7o7c5 bộ trojng sôs mô ìhnh vif đêr sangs mai gửi feedback cui tieest chô been khachs hàng", "clean": "bên VNG chưa tải được bộ trọng số mô hình vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 15}
+{"noisy": "thật sự lav team AI ko le4n thư viện chiều nay được đâu nênn để sáng mao gửi feedback chi tiết cho bên khach1 hàng", "clean": "thật sự là team AI ko lên thư viện chiều nay được đâu nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 5}
+{"noisy": "may quá bạng mập sawnd :)))", "clean": "may quá bạng mập sẵn :)))", "num_errors": 1}
+{"noisy": "tôi với bạncặp đôi song sát , đ biết gên binhg laf gi =)))))))", "clean": "tôi với bạn cặp đôi song sát , đ biết yên bình là gì =)))))))", "num_errors": 5}
+{"noisy": "thậg ựs là cịh Mai đang phân tíhc nguyên nhân giảm donah tuu, ngoaie ra xong xuôi thì merge pull request rooif chạy test lại nhé", "clean": "thật sự là chị Mai đang phân tích nguyên nhân giảm doanh thu, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 8}
+{"noisy": "à quênn, bên VNG ko lên thư viện chiều nay được đâ7, koẻ trễ deadline noopm report cho manager jất", "clean": "à quên, bên VNG ko lên thư viện chiều nay được đâu, kẻo trễ deadline nộp report cho manager mất", "num_errors": 5}
+{"noisy": "bố mje bỏa hocj ngân hàng sau veef có ngoừi diur dawtq tưngf buowcs , cjỉ daanf did theo tho6j hong chịu , nhâts hnất ddoif hocj truyền thông báo chí :))", "clean": "bố mẹ bảo học ngân hàng sau về có người dìu dắt từng bước , chỉ cần đi theo thôi hong chịu , nhất nhất đòi học truyền thông báo chí :))", "num_errors": 17}
+{"noisy": "tự nhiên cák nhạc hcạy trong đầu luon =)))", "clean": "tự nhiên cái nhạc chạy trong đầu luon =)))", "num_errors": 2}
+{"noisy": "à quên, chị Mai ko êln thư viện chieeuf nay được đazu nên tôi nay cònn phair họp online trnê Zoom với team nua", "clean": "à quên, chị Mai ko lên thư viện chiều nay được đâu nên tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "toa lét hết nùi hôi + sạch ko ịb ố vangg", "clean": "toa lét hết mùi hôi + sạch ko bị ố vangg", "num_errors": 2}
+{"noisy": "mí bà muốn khóc dễ thi đọc truyện củz hoanglachi trên wattpad nha , troèi oi mấy csí plot của bà ý casi nào cũng buồn hết trrơn", "clean": "mí bà muốn khóc dễ thì đọc truyện của hoanglachi trên wattpad nha , trời oi mấy cái plot của bà ý cái nào cũng buồn hết trơn", "num_errors": 6}
+{"noisy": "ê sao nhìn đoạn khói lúc đầu tổng như linh hồn đag bay lêên z", "clean": "ê sao nhìn đoạn khói lúc đầu trông như linh hồn đag bay lên z", "num_errors": 2}
+{"noisy": "chieeuf nay mk ko lip5 giao hnàg trogn buo6ie sáng riồ nên keổ rtễ deadline nộp report vho manager mất", "clean": "chiều nay mk ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 9}
+{"noisy": "e cò lmà gì sai đâu chời", "clean": "e có làm gì sai đâu chời", "num_errors": 2}
+{"noisy": "anh Tuấn chaư tải được ộb trọmg ssố mô hình, ngoài ra nhớ nhờ mentor review kyx phaanf benchmark nha", "clean": "anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 6}
+{"noisy": "này, t ko đổi phòng hojc sang tòa nhà mới được, lát nữa tối nay còn phải họp online trden Zoom với team nwũa", "clean": "này, t ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 3}
+{"noisy": "mai về mà tya ri là k nwõ snw á bghe .", "clean": "mai về mà tay ri là k nỡ ăn á nghe .", "num_errors": 4}
+{"noisy": "giờ mifnu phải nhìn xuống chuwd ko nhìn lên nữa", "clean": "giờ mình phải nhìn xuống chứ ko nhìn lên nữa", "num_errors": 2}
+{"noisy": "à qêun, mk cânf rà soát kỹ cacs điêuf khoản howpj đồng, ngoaif ra ểđ sáng ami giwir feedback cih tiế5 hco been khacbs hnàg", "clean": "à quên, mk cần rà soát kỹ các điều khoản hợp đồng, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 15}
+{"noisy": "qae này ềv nhà giã hco thì its trượr", "clean": "qae này về nhà giã cho thì ít trượt", "num_errors": 4}
+{"noisy": "anh Tuấn vừa chỉnh sửa lịa bố cucj trang chủ vì xong xuôi thì merge pull request rồi chạy test liạ nhé", "clean": "anh Tuấn vừa chỉnh sửa lại bố cục trang chủ vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 3}
+{"noisy": "này, t chaư tải được bộ trọng số mô hình, ngoài ra kẻo trễ deadline nộp report coh manager mất", "clean": "này, t chưa tải được bộ trọng số mô hình, ngoài ra kẻo trễ deadline nộp report cho manager mất", "num_errors": 2}
+{"noisy": "ê chị Mai ko đổi phòng học sang tào nhà mới được, lát nữa ốti nay còn phải hoj p online trên Zoom với team nữa", "clean": "ê chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 4}
+{"noisy": "dành tất cwr mồ hôi cônf sức vì ddaats nước", "clean": "dành tất cả mồ hôi công sức vì đất nước", "num_errors": 3}
+{"noisy": "thtậ ựs lad cgij Mai vuằ hoàn taats thu3 tuck nghiệm htu dụ3 an1, kỏe trêc deadline nộp report cho manager mất", "clean": "thật sự là chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, kẻo trễ deadline nộp report cho manager mất", "num_errors": 13}
+{"noisy": "t mong 1 cặp với giang thực thuj của t ghê", "clean": "t mong 1 cặp với giang thực thụ của t ghê", "num_errors": 1}
+{"noisy": "sao e ns chỉ mìn anh", "clean": "sao e ns chỉ mình anh", "num_errors": 1}
+{"noisy": "bh ngửi cái gf hkiw nồng 1 tí thôi ( thưường là mùi thơm ) là cái muxi ôti nos nhary cha cha cah lun gòi", "clean": "bh ngửi cái gì hơi nồng 1 tí thôi ( thường là mùi thơm ) là cái mũi tôi nó nhảy cha cha cha lun gòi", "num_errors": 8}
+{"noisy": "chiều nay anhh Tuấn ừva chỉnh suwar lại bố cucj trnag chủ, để sngs mai guiwr feedback chi tiết cho bbên khách hàng", "clean": "chiều nay anh Tuấn vừa chỉnh sửa lại bố cục trang chủ, để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 8}
+{"noisy": "ôhm nay nhóm nghên cứ cần rà soát kỹ cacs dcieefu khoản hpợ đồng, ìv API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "hôm nay nhóm nghiên cứu cần rà soát kỹ các điều khoản hợp đồng, vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 7}
+{"noisy": "à quên, t câfn rae soát kxy các ddieeuf khoan4 hợp7 dồdng, lata nữa nhows nhờ mentor review kyx phần benchmark nha", "clean": "à quên, t cần rà soát kỹ các điều khoản hợp đồng, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 10}
+{"noisy": "eo của tô vs bạn như hai ae sinh đôi", "clean": "eo của tôi vs bạn như hai ae sinh đôi", "num_errors": 1}
+{"noisy": "dươgn mịch xinb quá à", "clean": "dương mịch xinh quá à", "num_errors": 2}
+{"noisy": "dạo này rảnh lắm nên chấm cá9", "clean": "dạo này rảnh lắm nên chấm cái", "num_errors": 1}
+{"noisy": "sau đó t từ bỏ dù tiền cầnn thật =)))", "clean": "sau đó t từ bỏ dù tiền cần thật =)))", "num_errors": 1}
+{"noisy": "nghix đene phải đi làm là muốb khox rồi", "clean": "nghĩ đến phải đi làm là muốn khox rồi", "num_errors": 3}
+{"noisy": "càhng tải pónk vav cô gais nsi bò", "clean": "chàng trai pónk và cô gái nai bò", "num_errors": 5}
+{"noisy": "này thì taiu toai luò2i chuwz hum phải hfnf nha :)))))", "clean": "này thì tại toai lười chứ hum phải hèn nha :)))))", "num_errors": 4}
+{"noisy": "trường bắn của chúng nó ahy sao ý :)))", "clean": "trường bắn của chúng nó hay sao ý :)))", "num_errors": 1}
+{"noisy": "chie6u2 nay anh Tuấn phải sqo lưu tòna bộ cơ sở dữ liệu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "chiều nay anh Tuấn phải sao lưu toàn bộ cơ sở dữ liệu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 3}
+{"noisy": "4 tháng là đủ là chủ công ty r nha , đi làm cx đc lun :))", "clean": "4 tháng là đủ là chủ công ty r nha , đi làm cx đc lun :))", "num_errors": 0}
+{"noisy": "sai r nhé em gái , k ăn được tốt nhất bỏ qua , mình cũng dị ứng với kiểu bới , chọn miếng ăn", "clean": "sai r nhé em gái , k ăn được tốt nhất bỏ qua , mình cũng dị ứng với kiểu bới , chọn miếng ăn", "num_errors": 0}
+{"noisy": "t cần rà soát kỹ các điều khoản hợp đồng, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "t cần rà soát kỹ các điều khoản hợp đồng, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 0}
+{"noisy": "tham vọng học bổng đồ đó", "clean": "tham vọng học bổng đồ đó", "num_errors": 0}
+{"noisy": "xứng đáng cho người có công góp phần sáng danh cho đất nc", "clean": "xứng đáng cho người có công góp phần sáng danh cho đất nc", "num_errors": 0}
+{"noisy": "từ lúc lấy vk e thấy a đẹp hơn trước ý ạ", "clean": "từ lúc lấy vk e thấy a đẹp hơn trước ý ạ", "num_errors": 0}
+{"noisy": "lỡ anh là con gái em có iu hogg", "clean": "lỡ anh là con gái em có iu hogg", "num_errors": 0}
+{"noisy": "1 đứa cận là mợt gòi nha", "clean": "1 đứa cận là mợt gòi nha", "num_errors": 0}
+{"noisy": "hong ấy cười chung ikkk", "clean": "hong ấy cười chung ikkk", "num_errors": 0}
+{"noisy": "tha hồ chém ko cần đắn đo và nhất là ko rơi vào trường hợp tự làm đau mình như này :))", "clean": "tha hồ chém ko cần đắn đo và nhất là ko rơi vào trường hợp tự làm đau mình như này :))", "num_errors": 0}
+{"noisy": "à quên, bên VNG chưa tải được bộ trọng số mô hình vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "à quên, bên VNG chưa tải được bộ trọng số mô hình vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 0}
+{"noisy": "ý là cx quen r đi ha", "clean": "ý là cx quen r đi ha", "num_errors": 0}
+{"noisy": "mất dạy với cậu ba quá chời", "clean": "mất dạy với cậu ba quá chời", "num_errors": 0}
+{"noisy": "tăng xong nhớ gắn nhìu máy lạnh nha", "clean": "tăng xong nhớ gắn nhìu máy lạnh nha", "num_errors": 0}
+{"noisy": "mình có vài người bạn , ai cx tốt nhưng trước sinh nhật bất kì đứa nào thì cx có cuộc cãi vã", "clean": "mình có vài người bạn , ai cx tốt nhưng trước sinh nhật bất kì đứa nào thì cx có cuộc cãi vã", "num_errors": 0}
+{"noisy": "chiều nay mk ko đổi phòng học sang tofa nhà mới được nên kẻo trễ deadline nôp6 report cyo manager mất", "clean": "chiều nay mk ko đổi phòng học sang tòa nhà mới được nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "nhìn poster là biết pihm nhí nhảnh đáng iu", "clean": "nhìn poster là biết phim nhí nhảnh đáng iu", "num_errors": 1}
+{"noisy": "luoocj mì căn xong bỏ tu lanh5 luc káhc nâu được không ạ ?", "clean": "luộc mì căn xong bỏ tủ lạnh lúc khác nấu được không ạ ?", "num_errors": 6}
+{"noisy": "ng tàn ác thường sốgn thảnh thơi", "clean": "ng tàn ác thường sống thảnh thơi", "num_errors": 1}
+{"noisy": "dhỉ có mp3 mới nín đc", "clean": "chỉ có mp3 mới nín đc", "num_errors": 1}
+{"noisy": "mìnt luowng 5tr k bie6t2 nois gì", "clean": "mình lương 5tr k biết nói gì", "num_errors": 4}
+{"noisy": "biết tinhs vơt thees thì mỗi lần mua phải nhớ laf có hai e éb chứ ông bạn", "clean": "biết tính vợ thế thì mỗi lần mua phải nhớ là có hai e bé chứ ông bạn", "num_errors": 5}
+{"noisy": "its nhất coe ng nắhc để đc đkểm t đéo ai nhắc :]]", "clean": "ít nhất có ng nhắc để đc điểm t đéo ai nhắc :]]", "num_errors": 4}
+{"noisy": "dùng ko c làm cjo cais gửi sang bển", "clean": "dùng ko c làm cho cái gửi sang bển", "num_errors": 2}
+{"noisy": "hôm nay anh Tuấn chưa xử lydxong lỗi đăng nhập, lát nữa kẻo trễ deadline nộp report coh manager mất", "clean": "hôm nay anh Tuấn chưa xử lý xong lỗi đăng nhập, lát nữa kẻo trễ deadline nộp report cho manager mất", "num_errors": 3}
+{"noisy": "hmô nay chị Mai ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho b6n khách hàng", "clean": "hôm nay chị Mai ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 2}
+{"noisy": "hợp vs utn ắlm nè", "clean": "hợp vs uyn lắm nè", "num_errors": 2}
+{"noisy": "chiêu nay tui mình ddang chuẩn bị ộni dung coh buoi bảo vệ, lát nữa đrẻ sáng mai gửi feedback chi tiết ccho bên khách hàng", "clean": "chiều nay tụi mình đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 8}
+{"noisy": "mày đõ , vào tù đi khỏi than chi cho mệt", "clean": "mày đó , vào tù đi khỏi than chi cho mệt", "num_errors": 1}
+{"noisy": "này, mk vừa chỉnh sửa lại bố ụcc tảng chur nêên vì API tbanh toán ben đối tá đang gặp bug nhỏỏ", "clean": "này, mk vừa chỉnh sửa lại bố cục trang chủ nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "num_errors": 8}
+{"noisy": "à quên, ben VNG ko kijp giqo hàng trong buổi sáng rồi nen kẻo trễ deadline nộp report chp manager mát", "clean": "à quên, bên VNG ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 6}
+{"noisy": "đoc5 truyện cow nvat chí hướng là ăn no chowf chết mà vừa buồn cười vừa đồng damr", "clean": "đọc truyện có nvat chí hướng là ăn no chờ chết mà vừa buồn cười vừa đồng cảm", "num_errors": 4}
+{"noisy": "kiêns thưcs nayf đaz đkợc tipế thu", "clean": "kiến thức này đã được tiếp thu", "num_errors": 6}
+{"noisy": "tội bãn nữ mong bank ko soa thấy ddaams khad ác", "clean": "tội bạn nữ mong bạn ko sao thấy đấm khá ác", "num_errors": 5}
+{"noisy": "hôm nay chji Mai vừa hoanf tất thủ tục nghiệm thu dư án viv để sãng ami gửi feedback hci tiết co bên khachs hàng", "clean": "hôm nay chị Mai vừa hoàn tất thủ tục nghiệm thu dự án vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 9}
+{"noisy": "chawcs iem cũm mợt lắm ha", "clean": "chắc iem cũm mợt lắm ha", "num_errors": 1}
+{"noisy": "ê chị Mai chuă đối chiếu xnog bảng ngân sách nên nhớ nhờ mentor review kỹ phânv benchmark nha", "clean": "ê chị Mai chưa đối chiếu xong bảng ngân sách nên nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 3}
+{"noisy": "thấy người tooif tệ tin r đók", "clean": "thấy người tồi tệ tin r đók", "num_errors": 1}
+{"noisy": "oha thânh quế did đâu cungs bit ngta xa lánh , ko dám cho3i cungf la1 hie6u3 rooif .", "clean": "hoa thanh quế đi đâu cũng bị ngta xa lánh , ko dám chơi cùng là hiểu rồi .", "num_errors": 10}
+{"noisy": "cho tui order một b1e bộ trưởng bộ ngoại giao này", "clean": "cho tui order một bé bộ trưởng bộ ngoại giao này", "num_errors": 1}
+{"noisy": "ny dì đang học lowos 6 à", "clean": "ny dì đang học lớp 6 à", "num_errors": 1}
+{"noisy": "đưa menu nafy coh ck t chắc khox thét", "clean": "đưa menu này cho ck t chắc khox thét", "num_errors": 2}
+{"noisy": "nghe đau longf dị , co khi ny chưa đc sinh raa haha", "clean": "nghe đau lòng dị , có khi ny chưa đc sinh ra haha", "num_errors": 3}
+{"noisy": "từ brs t ẽda xài đồ hiệu này rôie", "clean": "từ bé t đã xài đồ hiệu này rồi", "num_errors": 3}
+{"noisy": "ck tuownt ali caủ minhf đagn hocj lowps 3 , mohg e mâu nă chóng lớn ớsm về chjng 1 nhà nhé", "clean": "ck tương lai của mình đang học lớp 3 , mong e mau ăn chóng lớn sớm về chung 1 nhà nhé", "num_errors": 12}
+{"noisy": "khoai tây chínhrra cũng ko hơn ôhai ta maayx nhỉ", "clean": "khoai tây chính ra cũng ko hơn khoai ta mấy nhỉ", "num_errors": 4}
+{"noisy": "s giống mẹ toai và ba banj quá :))", "clean": "s giống mẹ toai và ba bạn quá :))", "num_errors": 1}
+{"noisy": "băm do bọn mình lạc nhau chỗ ni nì , a chạy phía duosiw , mấy chú chayj trên đèo ớti lúc gawpj nhau chụp được bức nayf", "clean": "năm đó bọn mình lạc nhau chỗ ni nì , a chạy phía dưới , mấy chú chạy trên đèo tới lúc gặp nhau chụp được bức này", "num_errors": 7}
+{"noisy": "cuộc sống này k uổng chut nào", "clean": "cuộc sống này k uổng chút nào", "num_errors": 1}
+{"noisy": "30t mà trugn niên gì chời ?", "clean": "30t mà trung niên gì chời ?", "num_errors": 1}
+{"noisy": "cso mình ông thoi cha nooju =))))", "clean": "có mình ông thoi cha nội =))))", "num_errors": 2}
+{"noisy": "chiều nay mk chưa xử lý xong lỗi đăng nhập nên xoong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "chiều nay mk chưa xử lý xong lỗi đăng nhập nên xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 1}
+{"noisy": "ý bên jia laf \" tao bị đối thur hạ knock lut nhưng t nhiều điểm hơn nên t thắng \" hả ???", "clean": "ý bên kia là \" tao bị đối thủ hạ knock out nhưng t nhiều điểm hơn nên t thắng \" hả ???", "num_errors": 4}
+{"noisy": "số lựng 3 mới đauchứ =))", "clean": "số lượng 3 mới đau chứ =))", "num_errors": 2}
+{"noisy": "ôhm nay chị Mai phải âo luư toàn bộ cơ sở dữ liệu ìv cong xuôi thì merge pull request rồu chạy test lại nhé", "clean": "hôm nay chị Mai phải sao lưu toàn bộ cơ sở dữ liệu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 6}
+{"noisy": "bữa mẹ đòi dua cục này đem zô sg", "clean": "bữa mẹ đòi đưa cục này đem zô sg", "num_errors": 1}
+{"noisy": "ê nhóm nghiên cuwus ko leen thuw viện chieefu nay được âđu, lat1 nu74q dểd sangs maj gửi feedback ch9 tiêtd cjo ne6n khách hàng", "clean": "ê nhóm nghiên cứu ko lên thư viện chiều nay được đâu, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 14}
+{"noisy": "này, t đang phazn tích nguyên nhân giảm daonh thu, lát bữa xomg xuôi thì merge pull request rồi chay test lại nhé", "clean": "này, t đang phân tích nguyên nhân giảm doanh thu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 5}
+{"noisy": "yôm nay tụi mình ddang 0hân tích jguyên nhân giảm doahh tgu nên kẻo treed deadline nop report coh manager mất", "clean": "hôm nay tụi mình đang phân tích nguyên nhân giảm doanh thu nên kẻo trễ deadline nộp report cho manager mất", "num_errors": 9}
+{"noisy": "tha6t5 swj là beyn VNG cbưa ddoois chiếu xong bảng ngân zách, la1t nuăd xong xuôi thì merge pull request rồi hcạy test lại nhé", "clean": "thật sự là bên VNG chưa đối chiếu xong bảng ngân sách, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 9}
+{"noisy": "này, team AI đâng phân tcíh nguyên nhân giame doanh thu vì nhơs nhờ mentor review kỹ phần benchmark nha", "clean": "này, team AI đang phân tích nguyên nhân giảm doanh thu vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 4}
+{"noisy": "này, chị Mai vuwaf hoan tất thủ tục nghiêm5 th dự án, lát nữa ddeer sáng mia gửi feedback ci tiế cho bêm khách hàng", "clean": "này, chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 9}
+{"noisy": "keeu nô gòy àm hay zị qáu", "clean": "kêu no gòy mà hay zị quá", "num_errors": 4}
+{"noisy": "chia rượu hôn sn vẫn giuwx đế tận giờ thăngv naog cưới trước thì mới bor ra dùng :)))", "clean": "chai rượu hôm sn vẫn giữ đến tận giờ thằng nào cưới trước thì mới bỏ ra dùng :)))", "num_errors": 7}
+{"noisy": "ở nha ăn mà bới còn bir nói chứ nói gì đến nhà ny rra mắt", "clean": "ở nhà ăn mà bới còn bị nói chứ nói gì đến nhà ny ra mắt", "num_errors": 3}
+{"noisy": "ua sal tử ầđu k nói zạy đi … hài ghê", "clean": "ủa sao từ đầu k nói zạy đi … hài ghê", "num_errors": 4}
+{"noisy": "chiều nay chị Mai đang chuẩn bị nội dung cho buổi bảo vệ vì tôwi nay còn pảhi họp online trên Zoom với team nữa", "clean": "chiều nay chị Mai đang chuẩn bị nội dung cho buổi bảo vệ vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 2}
+{"noisy": "ddi một mình nhưng zui zẻ >>>>> đi nhiêfu mình nhng7 k wi hứng thú với caiw đó như bajn", "clean": "đi một mình nhưng zui zẻ >>>>> đi nhiều mình nhưng k ai hứng thú với cái đó như bạn", "num_errors": 6}
+{"noisy": "hôm nay mk đang cuhẩn bij nội dnug chk buooir baot ệv ìv ddeet sanys ma8 guwir feedback chu tiết ch0 bên uhách hàng", "clean": "hôm nay mk đang chuẩn bị nội dung cho buổi bảo vệ vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 15}
+{"noisy": "sao mà hwy z qá", "clean": "sao mà hay z qá", "num_errors": 1}
+{"noisy": "nayf, team AI vừa chỉnh sửa laij bố cục trabg chur, lata nữa tối nay còn phai3 họp online trên Zoom vợi team nuẵ", "clean": "này, team AI vừa chỉnh sửa lại bố cục trang chủ, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 8}
+{"noisy": "háo ra cta trachs nhaamr bé thu", "clean": "hoá ra cta trách nhầm bé thu", "num_errors": 3}
+{"noisy": "rồi lương tháng này của 3m đc 1 chẹo", "clean": "rồi lương tháng này của em đc 1 chẹo", "num_errors": 1}
+{"noisy": "hấp thụ nhiệt vowis cản tia uv khác nhauu nha mấy má ơi , bớt cãi ddi", "clean": "hấp thụ nhiệt với cản tia uv khác nhau nha mấy má ơi , bớt cãi đi", "num_errors": 3}
+{"noisy": "nyà, t chưa đối chieeus xong bangt ngân sachs vì tối nay còn phair hpọ online trêb Zoom vơia team nuẵ", "clean": "này, t chưa đối chiếu xong bảng ngân sách vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 9}
+{"noisy": "bên VNG chưa xử lý xong oõi đăng nhập, lát nua7r xxong xuôi thì merge pull request rồi chạy test lại nhé", "clean": "bên VNG chưa xử lý xong lỗi đăng nhập, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 3}
+{"noisy": "đám cưới k có co0 dâu chus rể tàhnh đám git", "clean": "đám cưới k có cô dâu chú rể thành đám gì", "num_errors": 4}
+{"noisy": "> < ai 2uan tâm k > <", "clean": "> < ai quan tâm k > <", "num_errors": 1}
+{"noisy": "phối ạli nghe chanz ẻ , mả giọng chi nghe ha hơn 3 bà tq", "clean": "phối lại nghe chán ẻ , mà giọng chi nghe hay hơn 3 bà tq", "num_errors": 4}
+{"noisy": "ui th6em 1 cặp ctay huhu", "clean": "ui thêm 1 cặp ctay huhu", "num_errors": 1}
+{"noisy": "kêr cos cho6r mịo ngươif vậy l5ai mu7ng2 .", "clean": "kể có chỗ mọi người vậy lại mừng .", "num_errors": 7}
+{"noisy": "à qưen, tụi mình ko kịp giao hàng trrong bổi sáng rô2i vì tối nay cont phải hopj online trên Zoom với team nữa", "clean": "à quên, tụi mình ko kịp giao hàng trong buổi sáng rồi vì tối nay còn phải họp online trên Zoom với team nữa", "num_errors": 6}
+{"noisy": "k nên bới đồ án thật nhjwng cũng nên đổi người yèu , neeus lwf ng yêu mình thì a ấy sẽ tự lấy phần nạc cho m rồi , m cungx k ăn ồđ mỡ nè", "clean": "k nên bới đồ ăn thật nhưng cũng nên đổi người yêu , nếu là ng yêu mình thì a ấy sẽ tự lấy phần nạc cho m rồi , m cũng k ăn đồ mỡ nè", "num_errors": 7}
+{"noisy": "byà đặt khcó giả trân vl .", "clean": "bày đặt khóc giả trân vl .", "num_errors": 2}
+{"noisy": "xứng đáng ôhm nay e lại ddaj6 vangf 10.000 m , quă xuất sắc , e đã dduwa vihn danh về coh tổ quốc", "clean": "xứng đáng hôm nay e lại đạt vàng 10.000 m , quá xuất sắc , e đã đưa vinh danh về cho tổ quốc", "num_errors": 7}
+{"noisy": "ai khcó coh nỗi đau nà âđy", "clean": "ai khóc cho nỗi đau này đây", "num_errors": 4}
+{"noisy": "à qêun, mk đang chuaanr bik nội dung hco buổi baod vệ, để sangs mai gưie feedback cho tếit chô be6h khách hàng", "clean": "à quên, mk đang chuẩn bị nội dung cho buổi bảo vệ, để sáng mai gửi feedback chi tiết cho bên khách hàng", "num_errors": 11}
+{"noisy": "ikên đi lm vì edam êm con chủ tịch hoăct là sếp mê kiên quá chứ chẳng có lí do naof bắt nhân viên lm thêm giờ vào buổi đêm đâu", "clean": "kiên đi lm vì đam mê con chủ tịch hoặc là sếp mê kiên quá chứ chẳng có lí do nào bắt nhân viên lm thêm giờ vào buổi đêm đâu", "num_errors": 5}
+{"noisy": "lá siu bnạ thân luôn nhé", "clean": "là siu bạn thân luôn nhé", "num_errors": 2}
+{"noisy": "rôif 2 cta l uôn bạn hiền ơiii :)))))))))))", "clean": "rồi 2 cta luôn bạn hiền ơiii :)))))))))))", "num_errors": 2}
+{"noisy": "mác đ gì chê vyậ", "clean": "mắc đ gì chê vậy", "num_errors": 2}
+{"noisy": "t vaanz uống suwas ăn keoj của con hàng ngày , ghậm chsi nos cỏn k dám nhờ t bóc kẹo luôn ấy chứ", "clean": "t vẫn uống sữa ăn kẹo của con hàng ngày , thậm chí nó còn k dám nhờ t bóc kẹo luôn ấy chứ", "num_errors": 7}
+{"noisy": "thật sự law team AI ddanb phân ítch nguyeeh nhân giamr donah thu, kẻo tễ deadline nộp report choo manager mtấ", "clean": "thật sự là team AI đang phân tích nguyên nhân giảm doanh thu, kẻo trễ deadline nộp report cho manager mất", "num_errors": 9}
+{"noisy": "k trả sau co1 vái lồn", "clean": "k trả sau có cái lồn", "num_errors": 2}
+{"noisy": "phức tạp hay đơn giản đều không đáng sợ , khó không lam được thì sợ lgi , dễ đêns mức làm đđược thif chả phải sợ , chỉ sợ là mình làm xnog ma đếch biest mình lafm cái gì :)))", "clean": "phức tạp hay đơn giản đều không đáng sợ , khó không làm được thì sợ lgi , dễ đến mức làm được thì chả phải sợ , chỉ sợ là mình làm xong mà đếch biết mình làm cái gì :)))", "num_errors": 8}
+{"noisy": "vhiếc x4 ben có bji j ko ta ) )", "clean": "chiếc xe ben có bị j ko ta ) )", "num_errors": 3}
+{"noisy": "phải biết trân trọng cô ca six ấy", "clean": "phải biết trân trọng cô ca sĩ ấy", "num_errors": 1}
+{"noisy": "thật sự laf t ko lên thư viện chiều nay được đâh, lát nu7s4 cong xuiô thif merge pull request rôiq chay test lại nhé", "clean": "thật sự là t ko lên thư viện chiều nay được đâu, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "num_errors": 8}
+{"noisy": "chieeuv nay chị Mai ko lên thư vieenj chiều nay đươc5 d9a6u vì nhows nhờ mentor review kyc phaanr benchmark nha", "clean": "chiều nay chị Mai ko lên thư viện chiều nay được đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "num_errors": 7}
+{"noisy": "sút quả tính ngủ luôn", "clean": "sút quả tỉnh ngủ luôn", "num_errors": 1}

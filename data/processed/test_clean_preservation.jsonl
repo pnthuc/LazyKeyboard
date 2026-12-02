@@ -1,0 +1,300 @@
+{"noisy": "t đã từng ở trong môi trường như này và biết được các thầy các cô , những người sẽ ra trường dạy các e nhỏ như nào", "clean": "t đã từng ở trong môi trường như này và biết được các thầy các cô , những người sẽ ra trường dạy các e nhỏ như nào", "num_errors": 0, "error_types": []}
+{"noisy": "vs con cường kìa :)))", "clean": "vs con cường kìa :)))", "num_errors": 0, "error_types": []}
+{"noisy": "chả bít có hèng không nhưng nhìu drama", "clean": "chả bít có hèng không nhưng nhìu drama", "num_errors": 0, "error_types": []}
+{"noisy": "b thích gì ảnh sẽ mua , b không phải đi làm hoặc đơn giản là b chả phải bỏ ra cái gì vì có a ny , ck bao tất", "clean": "b thích gì ảnh sẽ mua , b không phải đi làm hoặc đơn giản là b chả phải bỏ ra cái gì vì có a ny , ck bao tất", "num_errors": 0, "error_types": []}
+{"noisy": "kao làm vc nhà đó", "clean": "kao làm vc nhà đó", "num_errors": 0, "error_types": []}
+{"noisy": "người nghèo nhưng hướng nội : muốn shin tiền mua dt mới nhưng ko dám nói thẳng mà chỉ dám giả vờ vô tình nhắc đến", "clean": "người nghèo nhưng hướng nội : muốn shin tiền mua dt mới nhưng ko dám nói thẳng mà chỉ dám giả vờ vô tình nhắc đến", "num_errors": 0, "error_types": []}
+{"noisy": "tôi 35t nhưng tâm hồn lúc nào cũng nghĩ mìn 18t", "clean": "tôi 35t nhưng tâm hồn lúc nào cũng nghĩ mìn 18t", "num_errors": 0, "error_types": []}
+{"noisy": "theo mình thì c nên nói thẳng vs ck c những gì c nghĩ", "clean": "theo mình thì c nên nói thẳng vs ck c những gì c nghĩ", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay chị Lan nhớ lưu lại bản nháp trên thư mục dùng chung, ngoài ra xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "clean": "hôm nay chị Lan nhớ lưu lại bản nháp trên thư mục dùng chung, ngoài ra xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "num_errors": 0, "error_types": []}
+{"noisy": "mik vừa bổ sung thêm biểu đồ so sánh hiệu năng, lát nữa để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "mik vừa bổ sung thêm biểu đồ so sánh hiệu năng, lát nữa để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "mỗi lần trực cờ đỏ bên khối 12 rất chán vì mấy a cj chăm quá ko có ra ngoài nhìu cx hog vi phạm cho mik bắt nữa", "clean": "mỗi lần trực cờ đỏ bên khối 12 rất chán vì mấy a cj chăm quá ko có ra ngoài nhìu cx hog vi phạm cho mik bắt nữa", "num_errors": 0, "error_types": []}
+{"noisy": "coi cái này xong muốn khóc zậy chời", "clean": "coi cái này xong muốn khóc zậy chời", "num_errors": 0, "error_types": []}
+{"noisy": "em bình tĩnh ngke anh nói i mà", "clean": "em bình tĩnh ngke anh nói i mà", "num_errors": 0, "error_types": []}
+{"noisy": "chưa chồng mà mẹ tui có 2 đứa cháu rùi", "clean": "chưa chồng mà mẹ tui có 2 đứa cháu rùi", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là nhóm sinh viên VNU chưa hiệu chỉnh xong tham số huấn luyện nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "thật sự là nhóm sinh viên VNU chưa hiệu chỉnh xong tham số huấn luyện nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "sếp hiện tại của mình cũng nói dị hôm phỏng vấn , sếp rất nice , không phải ai cũng như dị đâu nhe", "clean": "sếp hiện tại của mình cũng nói dị hôm phỏng vấn , sếp rất nice , không phải ai cũng như dị đâu nhe", "num_errors": 0, "error_types": []}
+{"noisy": "k hổ danh chồng e", "clean": "k hổ danh chồng e", "num_errors": 0, "error_types": []}
+{"noisy": "tự dưng hú t cười mệt =)))", "clean": "tự dưng hú t cười mệt =)))", "num_errors": 0, "error_types": []}
+{"noisy": "xin bí quyết tập đùi đc to nv với", "clean": "xin bí quyết tập đùi đc to nv với", "num_errors": 0, "error_types": []}
+{"noisy": "ê công ty TH nhớ lưu lại bản nháp trên thư mục dùng chung, lát nữa để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "ê công ty TH nhớ lưu lại bản nháp trên thư mục dùng chung, lát nữa để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "nghe nói 2 m thích", "clean": "nghe nói 2 m thích", "num_errors": 0, "error_types": []}
+{"noisy": "e ghép ảnh cho ba nhé", "clean": "e ghép ảnh cho ba nhé", "num_errors": 0, "error_types": []}
+{"noisy": "phải hỏi e à e thích ún susu hả , hay bánh vặt a mua thêm cho con và e ăn nhé , dạy quài mà cũng quên", "clean": "phải hỏi e à e thích ún susu hả , hay bánh vặt a mua thêm cho con và e ăn nhé , dạy quài mà cũng quên", "num_errors": 0, "error_types": []}
+{"noisy": "không có có giọng mỉa mai xỏ lá dị nha", "clean": "không có có giọng mỉa mai xỏ lá dị nha", "num_errors": 0, "error_types": []}
+{"noisy": "gđ mình xác nhận là cầu gì bà cho đấy luôn ạ , nhưng ko quên việc trả lễ lại cho bà .", "clean": "gđ mình xác nhận là cầu gì bà cho đấy luôn ạ , nhưng ko quên việc trả lễ lại cho bà .", "num_errors": 0, "error_types": []}
+{"noisy": "học cách cảm nhận trước i , mụt ngày nào đó pạn sẽ nhận được món quà này", "clean": "học cách cảm nhận trước i , mụt ngày nào đó pạn sẽ nhận được món quà này", "num_errors": 0, "error_types": []}
+{"noisy": "t thấy son cm08 của maybelline ổn lắm t đánh hợp vc ai cũng hỏi màu j", "clean": "t thấy son cm08 của maybelline ổn lắm t đánh hợp vc ai cũng hỏi màu j", "num_errors": 0, "error_types": []}
+{"noisy": "ko nhan sắc cj nhận ko ạ", "clean": "ko nhan sắc cj nhận ko ạ", "num_errors": 0, "error_types": []}
+{"noisy": "giải cíu bé thu ik", "clean": "giải cíu bé thu ik", "num_errors": 0, "error_types": []}
+{"noisy": "hủ tiếu nam vang võ nguyên giáp r nka", "clean": "hủ tiếu nam vang võ nguyên giáp r nka", "num_errors": 0, "error_types": []}
+{"noisy": "nhóm sinh viên VNU ko xuống cơ sở hai sáng mai được nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "nhóm sinh viên VNU ko xuống cơ sở hai sáng mai được nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "vào giai đoạn tối tăm nhất cũng gặp đc tri kỉ", "clean": "vào giai đoạn tối tăm nhất cũng gặp đc tri kỉ", "num_errors": 0, "error_types": []}
+{"noisy": "mới hay lâu đều như v :))", "clean": "mới hay lâu đều như v :))", "num_errors": 0, "error_types": []}
+{"noisy": "xong đ ' hiểu câu chuyện ntn mà bả chốt \" đấy e thấy xem nó 20t đã dc như thế rồi còn e thì vẫn ngồi đây \"", "clean": "xong đ ' hiểu câu chuyện ntn mà bả chốt \" đấy e thấy xem nó 20t đã dc như thế rồi còn e thì vẫn ngồi đây \"", "num_errors": 0, "error_types": []}
+{"noisy": "mắt k thể nhìn thấy j khi bỏ kính nhá ạ , ai giơ tay lên đồng cảnh ngộ được hum ạ :((((", "clean": "mắt k thể nhìn thấy j khi bỏ kính nhá ạ , ai giơ tay lên đồng cảnh ngộ được hum ạ :((((", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay phòng R&D cần kiểm định lại chất lượng lô sản phẩm mới nên vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "hôm nay phòng R&D cần kiểm định lại chất lượng lô sản phẩm mới nên vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "t cũng k ăn được mỡ .", "clean": "t cũng k ăn được mỡ .", "num_errors": 0, "error_types": []}
+{"noisy": "màu đỏ thuần , ko phải chiến nhất nhưng mắc nhất", "clean": "màu đỏ thuần , ko phải chiến nhất nhưng mắc nhất", "num_errors": 0, "error_types": []}
+{"noisy": "mẹ xin lỗi tại mồm mẹ đau ko ăn đc cơm nên lỡ uống vụng của con 1 hộp sữa bột pha sẵn", "clean": "mẹ xin lỗi tại mồm mẹ đau ko ăn đc cơm nên lỡ uống vụng của con 1 hộp sữa bột pha sẵn", "num_errors": 0, "error_types": []}
+{"noisy": "này, bọn mình nhớ lưu lại bản nháp trên thư mục dùng chung vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "này, bọn mình nhớ lưu lại bản nháp trên thư mục dùng chung vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "mới iu còn đội mũ gòi hôn 1 cái nay đâu còn nữa đâu", "clean": "mới iu còn đội mũ gòi hôn 1 cái nay đâu còn nữa đâu", "num_errors": 0, "error_types": []}
+{"noisy": "có một khoảng thời gian mk ngủ rất nhiều , và luôn mơ một cuộc sống kiểu khác hẳn luôn ý .", "clean": "có một khoảng thời gian mk ngủ rất nhiều , và luôn mơ một cuộc sống kiểu khác hẳn luôn ý .", "num_errors": 0, "error_types": []}
+{"noisy": "bà ở trước nắm cái zì zị", "clean": "bà ở trước nắm cái zì zị", "num_errors": 0, "error_types": []}
+{"noisy": "mặc z nóng lắm k dạ", "clean": "mặc z nóng lắm k dạ", "num_errors": 0, "error_types": []}
+{"noisy": "à quên, chị Lan đang theo dõi độ trễ phản hồi trên thiết bị thật, lát nữa trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "à quên, chị Lan đang theo dõi độ trễ phản hồi trên thiết bị thật, lát nữa trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "tui đợi này đấy bạn thấy thương tui chưa", "clean": "tui đợi này đấy bạn thấy thương tui chưa", "num_errors": 0, "error_types": []}
+{"noisy": "chương trình ngta bt bao mùa r nữa", "clean": "chương trình ngta bt bao mùa r nữa", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay nhóm sinh viên VNU chưa nộp bản thảo luận văn kịp giờ nên vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "hôm nay nhóm sinh viên VNU chưa nộp bản thảo luận văn kịp giờ nên vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "tương lai y z lun", "clean": "tương lai y z lun", "num_errors": 0, "error_types": []}
+{"noisy": "zô xin vía cãi nhau với ny trúng vé số đi bạng :))))))", "clean": "zô xin vía cãi nhau với ny trúng vé số đi bạng :))))))", "num_errors": 0, "error_types": []}
+{"noisy": "nhờ nhà nước bảo lưu một tgian thôi chứ có gì đâu mà nghiêm trọng", "clean": "nhờ nhà nước bảo lưu một tgian thôi chứ có gì đâu mà nghiêm trọng", "num_errors": 0, "error_types": []}
+{"noisy": "cách đổi đời mau chóng mặt zậy lun nè", "clean": "cách đổi đời mau chóng mặt zậy lun nè", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là công ty TH chưa tổng kết xong biên bản cuộc họp vì để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "thật sự là công ty TH chưa tổng kết xong biên bản cuộc họp vì để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "mày mà dị thì t đã khum down tóp tóp gòi :))))", "clean": "mày mà dị thì t đã khum down tóp tóp gòi :))))", "num_errors": 0, "error_types": []}
+{"noisy": "em xin vía đc chồng hài hước như v", "clean": "em xin vía đc chồng hài hước như v", "num_errors": 0, "error_types": []}
+{"noisy": "để mọi người thấy tôi k bị béo , chứ nắng quá thì tôi ở nhà , chứ ra ngoài đường làm gì .", "clean": "để mọi người thấy tôi k bị béo , chứ nắng quá thì tôi ở nhà , chứ ra ngoài đường làm gì .", "num_errors": 0, "error_types": []}
+{"noisy": "nhưng bh cũng k quan trọng nữa .", "clean": "nhưng bh cũng k quan trọng nữa .", "num_errors": 0, "error_types": []}
+{"noisy": "ăn trông nồi ngồi trông hướng chút đc không huống gì đến nhà ng khác làm khách", "clean": "ăn trông nồi ngồi trông hướng chút đc không huống gì đến nhà ng khác làm khách", "num_errors": 0, "error_types": []}
+{"noisy": "có mời cưới nhớ dắt t vô chỗ ngồi đàng hoàng nha", "clean": "có mời cưới nhớ dắt t vô chỗ ngồi đàng hoàng nha", "num_errors": 0, "error_types": []}
+{"noisy": "lương 3tr4 chắc thành vô tri ...", "clean": "lương 3tr4 chắc thành vô tri ...", "num_errors": 0, "error_types": []}
+{"noisy": "tui sẽ ko bh làm vậy vs đám sách của mình", "clean": "tui sẽ ko bh làm vậy vs đám sách của mình", "num_errors": 0, "error_types": []}
+{"noisy": "chưa kể làm đám cưói kiểu gì cty chả cho nghỉ mấy ngày ..", "clean": "chưa kể làm đám cưói kiểu gì cty chả cho nghỉ mấy ngày ..", "num_errors": 0, "error_types": []}
+{"noisy": "chắc cũng ko đến nỗi như này đâu nhỉ ?", "clean": "chắc cũng ko đến nỗi như này đâu nhỉ ?", "num_errors": 0, "error_types": []}
+{"noisy": "nhìn cái đầu giống t ghê :))", "clean": "nhìn cái đầu giống t ghê :))", "num_errors": 0, "error_types": []}
+{"noisy": "cảm giác dị thôi chứ cũng k biết sạch thiệt khum", "clean": "cảm giác dị thôi chứ cũng k biết sạch thiệt khum", "num_errors": 0, "error_types": []}
+{"noisy": "bạn p cảm thấy may mắn nhé", "clean": "bạn p cảm thấy may mắn nhé", "num_errors": 0, "error_types": []}
+{"noisy": "ella ngày càng đẹp quyến rũ mê mẩn quá , trương gia nghê trẻ trai quá như 18 í ạ", "clean": "ella ngày càng đẹp quyến rũ mê mẩn quá , trương gia nghê trẻ trai quá như 18 í ạ", "num_errors": 0, "error_types": []}
+{"noisy": "humm thấy cx dc á cj bịch z cho đỡ thèm", "clean": "humm thấy cx dc á cj bịch z cho đỡ thèm", "num_errors": 0, "error_types": []}
+{"noisy": ":))) tag th kia vào .", "clean": ":))) tag th kia vào .", "num_errors": 0, "error_types": []}
+{"noisy": "đc mấy cái biết còn đâu ko hiểu cái j luôn", "clean": "đc mấy cái biết còn đâu ko hiểu cái j luôn", "num_errors": 0, "error_types": []}
+{"noisy": "mình còn chưa đc 10tr thì sao dám lấy vợ", "clean": "mình còn chưa đc 10tr thì sao dám lấy vợ", "num_errors": 0, "error_types": []}
+{"noisy": "ê công ty TH cần kiểm định lại chất lượng lô sản phẩm mới, xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "clean": "ê công ty TH cần kiểm định lại chất lượng lô sản phẩm mới, xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "num_errors": 0, "error_types": []}
+{"noisy": "hồi nhỏ a thích siêu nhân này lắm nè", "clean": "hồi nhỏ a thích siêu nhân này lắm nè", "num_errors": 0, "error_types": []}
+{"noisy": "triển a e thấy bác có cây sai lắm", "clean": "triển a e thấy bác có cây sai lắm", "num_errors": 0, "error_types": []}
+{"noisy": "nếu là mình mình sẽ k ăn thịt lun cho chắc kkk .", "clean": "nếu là mình mình sẽ k ăn thịt lun cho chắc kkk .", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay phòng R&D phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "clean": "hôm nay phòng R&D phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "num_errors": 0, "error_types": []}
+{"noisy": "nu9 bản real đây royyy", "clean": "nu9 bản real đây royyy", "num_errors": 0, "error_types": []}
+{"noisy": "đừng qtam và ns xấu thêm chục ng nx :>>", "clean": "đừng qtam và ns xấu thêm chục ng nx :>>", "num_errors": 0, "error_types": []}
+{"noisy": "t có thấy thằng kiên nói sai đoạn nào đâu nhỉ", "clean": "t có thấy thằng kiên nói sai đoạn nào đâu nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "m muốn thử cảm giác mạnh phải kh =)))", "clean": "m muốn thử cảm giác mạnh phải kh =)))", "num_errors": 0, "error_types": []}
+{"noisy": "dễ thương zữ rùi đó", "clean": "dễ thương zữ rùi đó", "num_errors": 0, "error_types": []}
+{"noisy": "ê bạn Minh chưa nộp bản thảo luận văn kịp giờ, rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "ê bạn Minh chưa nộp bản thảo luận văn kịp giờ, rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "hồi trước thì hay thật bh cảm giác ông ấy cạn ý tưởng rồi nên nhạt", "clean": "hồi trước thì hay thật bh cảm giác ông ấy cạn ý tưởng rồi nên nhạt", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là chị Lan đang theo dõi độ trễ phản hồi trên thiết bị thật, ngoài ra rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "thật sự là chị Lan đang theo dõi độ trễ phản hồi trên thiết bị thật, ngoài ra rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "10 lần thì cũng 8 lần như z", "clean": "10 lần thì cũng 8 lần như z", "num_errors": 0, "error_types": []}
+{"noisy": "nhma visual đỉnh thật :))", "clean": "nhma visual đỉnh thật :))", "num_errors": 0, "error_types": []}
+{"noisy": "đag ko bt làm sao để bản thân bớt lạnh lùng lại , cảm thấy càng ngày tính cách mình càng lạnh thật là dramma", "clean": "đag ko bt làm sao để bản thân bớt lạnh lùng lại , cảm thấy càng ngày tính cách mình càng lạnh thật là dramma", "num_errors": 0, "error_types": []}
+{"noisy": "tự sát nhưng khong chết và phai sống với hậu quả suốt đời cho đến khi chết già =))", "clean": "tự sát nhưng khong chết và phai sống với hậu quả suốt đời cho đến khi chết già =))", "num_errors": 0, "error_types": []}
+{"noisy": "k biết là do yêu cầu về mảng thanh nhạc ở vn khắt khe hay là vì gu bên trung nó lạ chứ nghe cp hát hổn hển , chênh phô , highnote này kia nghe cứ kiểu gì ấy =)))", "clean": "k biết là do yêu cầu về mảng thanh nhạc ở vn khắt khe hay là vì gu bên trung nó lạ chứ nghe cp hát hổn hển , chênh phô , highnote này kia nghe cứ kiểu gì ấy =)))", "num_errors": 0, "error_types": []}
+{"noisy": "ý là be bé thì dth", "clean": "ý là be bé thì dth", "num_errors": 0, "error_types": []}
+{"noisy": "nhg mà trông nó vẫn healthy", "clean": "nhg mà trông nó vẫn healthy", "num_errors": 0, "error_types": []}
+{"noisy": "nó bám dưới thành bồn không có tan ra , xong t phải dở ra quậy lên :)))", "clean": "nó bám dưới thành bồn không có tan ra , xong t phải dở ra quậy lên :)))", "num_errors": 0, "error_types": []}
+{"noisy": "chiều nay t chưa nộp bản thảo luận văn kịp giờ, ngoài ra xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "clean": "chiều nay t chưa nộp bản thảo luận văn kịp giờ, ngoài ra xong nhớ gửi mail confirm lịch phỏng vấn cho ứng viên nha", "num_errors": 0, "error_types": []}
+{"noisy": "bhl vn kiểu : xin lỗi trước h đây chưa ngán thằng nào =]]]]", "clean": "bhl vn kiểu : xin lỗi trước h đây chưa ngán thằng nào =]]]]", "num_errors": 0, "error_types": []}
+{"noisy": "cờ đỏ như t thì luôn luôn tìm cờ đỏ mới thấy thú dị :)))", "clean": "cờ đỏ như t thì luôn luôn tìm cờ đỏ mới thấy thú dị :)))", "num_errors": 0, "error_types": []}
+{"noisy": "đây nhà t ngay tân sơn nhất , năm đấy đg lon ton chạy xe đi ôn thi các kiểu với hay đi khuya trên xa lộ đại hàn lẫn quốc lộ 1a .", "clean": "đây nhà t ngay tân sơn nhất , năm đấy đg lon ton chạy xe đi ôn thi các kiểu với hay đi khuya trên xa lộ đại hàn lẫn quốc lộ 1a .", "num_errors": 0, "error_types": []}
+{"noisy": "tại thực tập không lương nên chê không đi làm chứ không là h má biết má buồn rồi", "clean": "tại thực tập không lương nên chê không đi làm chứ không là h má biết má buồn rồi", "num_errors": 0, "error_types": []}
+{"noisy": "học hỏi ngừ ta i , tiết kiệm điện", "clean": "học hỏi ngừ ta i , tiết kiệm điện", "num_errors": 0, "error_types": []}
+{"noisy": "và thường xuyên ra nắng ta dk vitamin đen á", "clean": "và thường xuyên ra nắng ta dk vitamin đen á", "num_errors": 0, "error_types": []}
+{"noisy": "nghe chưa , dô tri hưởng thái bình", "clean": "nghe chưa , dô tri hưởng thái bình", "num_errors": 0, "error_types": []}
+{"noisy": "chiều nay chị Lan chưa khắc phục xong sự cố đường truyền nên mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "chiều nay chị Lan chưa khắc phục xong sự cố đường truyền nên mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "bậy rồi nha , hoài nhơn ko nói giọng đấy , từ phù cát trở vô mới giọng đấy nha", "clean": "bậy rồi nha , hoài nhơn ko nói giọng đấy , từ phù cát trở vô mới giọng đấy nha", "num_errors": 0, "error_types": []}
+{"noisy": "đã v còn hay khoe “ a ăn hoài mà ko lên cân ”", "clean": "đã v còn hay khoe “ a ăn hoài mà ko lên cân ”", "num_errors": 0, "error_types": []}
+{"noisy": "\" anh đây bé ơi \" trời ôi dễ thương", "clean": "\" anh đây bé ơi \" trời ôi dễ thương", "num_errors": 0, "error_types": []}
+{"noisy": "nóng z mà cha nội bên cạnh mặc nổi đc cái áo khoác", "clean": "nóng z mà cha nội bên cạnh mặc nổi đc cái áo khoác", "num_errors": 0, "error_types": []}
+{"noisy": "t cần kiểm định lại chất lượng lô sản phẩm mới, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "clean": "t cần kiểm định lại chất lượng lô sản phẩm mới, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "num_errors": 0, "error_types": []}
+{"noisy": "32 tuổi vẫn xin tiền ck mua trà sữa", "clean": "32 tuổi vẫn xin tiền ck mua trà sữa", "num_errors": 0, "error_types": []}
+{"noisy": "cha nào nghe theo tặng cho ny thế này là tới câu chiện", "clean": "cha nào nghe theo tặng cho ny thế này là tới câu chiện", "num_errors": 0, "error_types": []}
+{"noisy": "cho con sang đuờng để ý vào vk ạ", "clean": "cho con sang đuờng để ý vào vk ạ", "num_errors": 0, "error_types": []}
+{"noisy": "lại nhớ mqh ăn đêm :)))", "clean": "lại nhớ mqh ăn đêm :)))", "num_errors": 0, "error_types": []}
+{"noisy": "bớt bớt mua đồ lại , đồ hiệu quanh ta nì", "clean": "bớt bớt mua đồ lại , đồ hiệu quanh ta nì", "num_errors": 0, "error_types": []}
+{"noisy": "à quên, chị Lan chưa hiệu chỉnh xong tham số huấn luyện vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "à quên, chị Lan chưa hiệu chỉnh xong tham số huấn luyện vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là nhóm sinh viên VNU chưa tổng kết xong biên bản cuộc họp nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "thật sự là nhóm sinh viên VNU chưa tổng kết xong biên bản cuộc họp nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "page này có những câu chuyện nhỏ , mong mọi người ủng hộ mình nhaaa", "clean": "page này có những câu chuyện nhỏ , mong mọi người ủng hộ mình nhaaa", "num_errors": 0, "error_types": []}
+{"noisy": "lạc quan lên e ơi =))))", "clean": "lạc quan lên e ơi =))))", "num_errors": 0, "error_types": []}
+{"noisy": "ê mik chưa khắc phục xong sự cố đường truyền, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "clean": "ê mik chưa khắc phục xong sự cố đường truyền, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "num_errors": 0, "error_types": []}
+{"noisy": "lên c2 c3 xem còn cái cuống nào ko :))", "clean": "lên c2 c3 xem còn cái cuống nào ko :))", "num_errors": 0, "error_types": []}
+{"noisy": "cp thì cũng dễ thương nhưng mà bớt để cp lên 2note đc ko z đang coi thấy cx ổn ổn mà tới đoạn 2note t chịu khum nổi mà phải phì cười", "clean": "cp thì cũng dễ thương nhưng mà bớt để cp lên 2note đc ko z đang coi thấy cx ổn ổn mà tới đoạn 2note t chịu khum nổi mà phải phì cười", "num_errors": 0, "error_types": []}
+{"noisy": "bích hường xứng đáng chơi mình c nhỉ", "clean": "bích hường xứng đáng chơi mình c nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "may ko cưới đứa kêu tháng 10tr chưa đủ ko thì lại mang tiếng thằng bị vợ bỏ", "clean": "may ko cưới đứa kêu tháng 10tr chưa đủ ko thì lại mang tiếng thằng bị vợ bỏ", "num_errors": 0, "error_types": []}
+{"noisy": "ê phòng R&D chưa hiệu chỉnh xong tham số huấn luyện vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "ê phòng R&D chưa hiệu chỉnh xong tham số huấn luyện vì rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "lúc mẹ mình bị té xe cũng may đt văng ra .", "clean": "lúc mẹ mình bị té xe cũng may đt văng ra .", "num_errors": 0, "error_types": []}
+{"noisy": "trắng quá hơi phiền thật á mn , da tui k trắng như mấy lầu trên nhưng cũng thuộc dạng nổi bật trog đám đông .", "clean": "trắng quá hơi phiền thật á mn , da tui k trắng như mấy lầu trên nhưng cũng thuộc dạng nổi bật trog đám đông .", "num_errors": 0, "error_types": []}
+{"noisy": "nhìn tui z chứ dại lắm", "clean": "nhìn tui z chứ dại lắm", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay phòng R&D đang theo dõi độ trễ phản hồi trên thiết bị thật, lát nữa rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "hôm nay phòng R&D đang theo dõi độ trễ phản hồi trên thiết bị thật, lát nữa rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "nó lên đỉnh r thì cũng sắp bão hoà thôi .", "clean": "nó lên đỉnh r thì cũng sắp bão hoà thôi .", "num_errors": 0, "error_types": []}
+{"noisy": "có 3 tỷ hơm , tiện thể ở pháp đi kìa", "clean": "có 3 tỷ hơm , tiện thể ở pháp đi kìa", "num_errors": 0, "error_types": []}
+{"noisy": "may cho m là mày k cận ấy", "clean": "may cho m là mày k cận ấy", "num_errors": 0, "error_types": []}
+{"noisy": "lon này cỡ bình giữ nhiệt hum :)))))", "clean": "lon này cỡ bình giữ nhiệt hum :)))))", "num_errors": 0, "error_types": []}
+{"noisy": "đi lm thêm cũn đừng có điên dị nhe =))))))))))", "clean": "đi lm thêm cũn đừng có điên dị nhe =))))))))))", "num_errors": 0, "error_types": []}
+{"noisy": "hì mình sinh ra dành cho nhao", "clean": "hì mình sinh ra dành cho nhao", "num_errors": 0, "error_types": []}
+{"noisy": "thế mà đéo phải cái ô tô nhỉ", "clean": "thế mà đéo phải cái ô tô nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "ad mà làm phim thu 400-500 tỷ thì người ta ko đuổi xuống đâu", "clean": "ad mà làm phim thu 400-500 tỷ thì người ta ko đuổi xuống đâu", "num_errors": 0, "error_types": []}
+{"noisy": "k ăn thì đem sang cho 2 con người này ăn hộ", "clean": "k ăn thì đem sang cho 2 con người này ăn hộ", "num_errors": 0, "error_types": []}
+{"noisy": "trưa nắng t mặc đồ nổi cho đỡ nóng mà tụi nó dị nghị dữ lun á", "clean": "trưa nắng t mặc đồ nổi cho đỡ nóng mà tụi nó dị nghị dữ lun á", "num_errors": 0, "error_types": []}
+{"noisy": "bình hoàng tử tuyết cuteeee :", "clean": "bình hoàng tử tuyết cuteeee :", "num_errors": 0, "error_types": []}
+{"noisy": "hqua thi cũng thế , ko biết kiểu gì t đem cái lượt vô phòng thi , ko đem bút , lúc mn hì hục làm bài t ngồi chải tóc :)))", "clean": "hqua thi cũng thế , ko biết kiểu gì t đem cái lượt vô phòng thi , ko đem bút , lúc mn hì hục làm bài t ngồi chải tóc :)))", "num_errors": 0, "error_types": []}
+{"noisy": "mình mình ticketing đc thì đi 1 mình chứ còn gì", "clean": "mình mình ticketing đc thì đi 1 mình chứ còn gì", "num_errors": 0, "error_types": []}
+{"noisy": "anh em sinh đôi của gấu pà ơiii", "clean": "anh em sinh đôi của gấu pà ơiii", "num_errors": 0, "error_types": []}
+{"noisy": "tớ thích thật rồi nhìn còn k dám nhìn =)))))))", "clean": "tớ thích thật rồi nhìn còn k dám nhìn =)))))))", "num_errors": 0, "error_types": []}
+{"noisy": "kb sở thú có k ta", "clean": "kb sở thú có k ta", "num_errors": 0, "error_types": []}
+{"noisy": "à quên, công ty TH chưa hiệu chỉnh xong tham số huấn luyện, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "clean": "à quên, công ty TH chưa hiệu chỉnh xong tham số huấn luyện, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "num_errors": 0, "error_types": []}
+{"noisy": "đây là cơm tró hông phải cháo hành ạ", "clean": "đây là cơm tró hông phải cháo hành ạ", "num_errors": 0, "error_types": []}
+{"noisy": "sợ nhất mấy loại trông con ko cẩn thận , trẻ con nó ko biết gì sang đường nguy hiểm cho cả nó cả người khác", "clean": "sợ nhất mấy loại trông con ko cẩn thận , trẻ con nó ko biết gì sang đường nguy hiểm cho cả nó cả người khác", "num_errors": 0, "error_types": []}
+{"noisy": "bạn mình bị rồi , nhờ ca thì phải chung nhìu tiền .", "clean": "bạn mình bị rồi , nhờ ca thì phải chung nhìu tiền .", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay bọn mình ko tham dự hội thảo chuyên ngành tuần này được vì mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "hôm nay bọn mình ko tham dự hội thảo chuyên ngành tuần này được vì mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "e lại k có mãng cầu để ăn rồi", "clean": "e lại k có mãng cầu để ăn rồi", "num_errors": 0, "error_types": []}
+{"noisy": "gái trai quan trọng dell gì , sướng là đc", "clean": "gái trai quan trọng dell gì , sướng là đc", "num_errors": 0, "error_types": []}
+{"noisy": "hơi ngột ngạt chút nma được cái kh tốn tiền =))", "clean": "hơi ngột ngạt chút nma được cái kh tốn tiền =))", "num_errors": 0, "error_types": []}
+{"noisy": "chiều nay chị Lan ko xuống cơ sở hai sáng mai được, lát nữa vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "chiều nay chị Lan ko xuống cơ sở hai sáng mai được, lát nữa vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "phải toi , toi cũng k biết làm", "clean": "phải toi , toi cũng k biết làm", "num_errors": 0, "error_types": []}
+{"noisy": "này, công ty TH nhớ lưu lại bản nháp trên thư mục dùng chung, ngoài ra vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "này, công ty TH nhớ lưu lại bản nháp trên thư mục dùng chung, ngoài ra vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "k có chứ kp tiếc", "clean": "k có chứ kp tiếc", "num_errors": 0, "error_types": []}
+{"noisy": "thấy chưa , r bảo a mặc màu trắng đi", "clean": "thấy chưa , r bảo a mặc màu trắng đi", "num_errors": 0, "error_types": []}
+{"noisy": "chòi má dthg quá nè cưng", "clean": "chòi má dthg quá nè cưng", "num_errors": 0, "error_types": []}
+{"noisy": "ngủ nhiều dô nha anh", "clean": "ngủ nhiều dô nha anh", "num_errors": 0, "error_types": []}
+{"noisy": "à quên, bọn mình ko tham dự hội thảo chuyên ngành tuần này được, lát nữa mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "à quên, bọn mình ko tham dự hội thảo chuyên ngành tuần này được, lát nữa mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay chị Lan chưa tổng kết xong biên bản cuộc họp, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "clean": "hôm nay chị Lan chưa tổng kết xong biên bản cuộc họp, ngoài ra chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "num_errors": 0, "error_types": []}
+{"noisy": "t vừa bổ sung thêm biểu đồ so sánh hiệu năng, trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "t vừa bổ sung thêm biểu đồ so sánh hiệu năng, trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "muốn nuôi toà chia mỗi ng nuôi 1 được mà", "clean": "muốn nuôi toà chia mỗi ng nuôi 1 được mà", "num_errors": 0, "error_types": []}
+{"noisy": "t cũng có 1 đứa hàn quốc", "clean": "t cũng có 1 đứa hàn quốc", "num_errors": 0, "error_types": []}
+{"noisy": "h nhìn lại ko bt một thế lực nào mà lm đc lun", "clean": "h nhìn lại ko bt một thế lực nào mà lm đc lun", "num_errors": 0, "error_types": []}
+{"noisy": "cháu t mới làm banh i chang v = ))", "clean": "cháu t mới làm banh i chang v = ))", "num_errors": 0, "error_types": []}
+{"noisy": "ng yêu đang học cấp 2 rồi :))", "clean": "ng yêu đang học cấp 2 rồi :))", "num_errors": 0, "error_types": []}
+{"noisy": "hồi đó học cấp 3 còn tư tưởng chiến tranh mà xảy ra là sẵn sàng xông pha trận mạc .", "clean": "hồi đó học cấp 3 còn tư tưởng chiến tranh mà xảy ra là sẵn sàng xông pha trận mạc .", "num_errors": 0, "error_types": []}
+{"noisy": "tôi còn đ có 20k mua bắp xào", "clean": "tôi còn đ có 20k mua bắp xào", "num_errors": 0, "error_types": []}
+{"noisy": "khuyên bạn chia tay bồ bằng ma trận swot xong thấy chí lí quá về chia tay ny mình trước", "clean": "khuyên bạn chia tay bồ bằng ma trận swot xong thấy chí lí quá về chia tay ny mình trước", "num_errors": 0, "error_types": []}
+{"noisy": "ê nhưng mà lên xe bus ở nhật mà ko biết tí kiến thức gì về việc bắt xe bus là 1 điều ko nên làm đâu nhé mọi ngừi ơi", "clean": "ê nhưng mà lên xe bus ở nhật mà ko biết tí kiến thức gì về việc bắt xe bus là 1 điều ko nên làm đâu nhé mọi ngừi ơi", "num_errors": 0, "error_types": []}
+{"noisy": "nhóm sinh viên VNU ko xuống cơ sở hai sáng mai được, ngoài ra để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "nhóm sinh viên VNU ko xuống cơ sở hai sáng mai được, ngoài ra để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "để ck b mặc định đưa tiền hay k đưa thì cs vẫn ổn", "clean": "để ck b mặc định đưa tiền hay k đưa thì cs vẫn ổn", "num_errors": 0, "error_types": []}
+{"noisy": "chắc bao giờ có bồ t cũng zị quá", "clean": "chắc bao giờ có bồ t cũng zị quá", "num_errors": 0, "error_types": []}
+{"noisy": "ê bạn Minh chưa khắc phục xong sự cố đường truyền nên mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "ê bạn Minh chưa khắc phục xong sự cố đường truyền nên mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "cần gì tưởng tưởng bởi vì toi đi tới đâu drama theo tới đó :))))", "clean": "cần gì tưởng tưởng bởi vì toi đi tới đâu drama theo tới đó :))))", "num_errors": 0, "error_types": []}
+{"noisy": "snsd vs rvv mà tổ chức concert ở vn thì đi một mình mấy lần cũng đi", "clean": "snsd vs rvv mà tổ chức concert ở vn thì đi một mình mấy lần cũng đi", "num_errors": 0, "error_types": []}
+{"noisy": "bọn mình chưa nộp bản thảo luận văn kịp giờ vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "bọn mình chưa nộp bản thảo luận văn kịp giờ vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "đứa k có gì trong tay còn đi ngoaij tình được", "clean": "đứa k có gì trong tay còn đi ngoaij tình được", "num_errors": 0, "error_types": []}
+{"noisy": "tui ko cần biết bio", "clean": "tui ko cần biết bio", "num_errors": 0, "error_types": []}
+{"noisy": "dễ thương quá dị tarrrr", "clean": "dễ thương quá dị tarrrr", "num_errors": 0, "error_types": []}
+{"noisy": "ủa đi hiến máu cũng dc con này nè", "clean": "ủa đi hiến máu cũng dc con này nè", "num_errors": 0, "error_types": []}
+{"noisy": "vl đáng yêu z hả", "clean": "vl đáng yêu z hả", "num_errors": 0, "error_types": []}
+{"noisy": "coai mà nchien lại với tui", "clean": "coai mà nchien lại với tui", "num_errors": 0, "error_types": []}
+{"noisy": "ê tự dưng t nhớ hôm ở nhà đa năng =)))))))", "clean": "ê tự dưng t nhớ hôm ở nhà đa năng =)))))))", "num_errors": 0, "error_types": []}
+{"noisy": "làm ngay quả án chung thân b nhỉ", "clean": "làm ngay quả án chung thân b nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "ráng lên sắp dc chụp hình cùng đồng đội roài nà", "clean": "ráng lên sắp dc chụp hình cùng đồng đội roài nà", "num_errors": 0, "error_types": []}
+{"noisy": "tui thì dễ ăn dễ nuôi lắm nhưng hổng có ny , 26 năm cuộc đời theo ai cũng bị đuổi ó", "clean": "tui thì dễ ăn dễ nuôi lắm nhưng hổng có ny , 26 năm cuộc đời theo ai cũng bị đuổi ó", "num_errors": 0, "error_types": []}
+{"noisy": "sao mn mỉa mai ác thế .", "clean": "sao mn mỉa mai ác thế .", "num_errors": 0, "error_types": []}
+{"noisy": "hqua cầm 2$ mua bịch tráng trộn cùng ly hồng trà", "clean": "hqua cầm 2$ mua bịch tráng trộn cùng ly hồng trà", "num_errors": 0, "error_types": []}
+{"noisy": "sơ hở là bị giật , xh riết ra đường đồ của mình bị mất mà nhiều bạn hả hê vậy", "clean": "sơ hở là bị giật , xh riết ra đường đồ của mình bị mất mà nhiều bạn hả hê vậy", "num_errors": 0, "error_types": []}
+{"noisy": "đã thế còn 1 đám đầu tôm nhiệt tình lao vào đánh ngta trong khi dell biết ai đúng ai sai =))", "clean": "đã thế còn 1 đám đầu tôm nhiệt tình lao vào đánh ngta trong khi dell biết ai đúng ai sai =))", "num_errors": 0, "error_types": []}
+{"noisy": "bọn mình ko nhận thêm đơn đặt hàng mới được nữa, ngoài ra vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "bọn mình ko nhận thêm đơn đặt hàng mới được nữa, ngoài ra vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "trc khi lấy vk 65 kg sau khi lấy vk gần 85 kg", "clean": "trc khi lấy vk 65 kg sau khi lấy vk gần 85 kg", "num_errors": 0, "error_types": []}
+{"noisy": "đấy , ló phải như thế", "clean": "đấy , ló phải như thế", "num_errors": 0, "error_types": []}
+{"noisy": "giả vờ nói chiện vs nhau nma tai hướng về bàn bên đấy :)", "clean": "giả vờ nói chiện vs nhau nma tai hướng về bàn bên đấy :)", "num_errors": 0, "error_types": []}
+{"noisy": "mí bồ sẽ ngạc nhiên khi em đổi đời cho xem hehe", "clean": "mí bồ sẽ ngạc nhiên khi em đổi đời cho xem hehe", "num_errors": 0, "error_types": []}
+{"noisy": "gặp nhi đồng lưu manh này nhà tôi thì cái cuống cũng k còn , hết muối chấm :))", "clean": "gặp nhi đồng lưu manh này nhà tôi thì cái cuống cũng k còn , hết muối chấm :))", "num_errors": 0, "error_types": []}
+{"noisy": "anh hết thương em rồi , anh hứa mà anh kh qua với em", "clean": "anh hết thương em rồi , anh hứa mà anh kh qua với em", "num_errors": 0, "error_types": []}
+{"noisy": "coi điên hong hả chài", "clean": "coi điên hong hả chài", "num_errors": 0, "error_types": []}
+{"noisy": "sao nói như e vs c nói v", "clean": "sao nói như e vs c nói v", "num_errors": 0, "error_types": []}
+{"noisy": "túi sắp rách , giày cũng mòn rùi", "clean": "túi sắp rách , giày cũng mòn rùi", "num_errors": 0, "error_types": []}
+{"noisy": "mé mẹ ngồi bên cạnh tao tắt liền luôn mà :))", "clean": "mé mẹ ngồi bên cạnh tao tắt liền luôn mà :))", "num_errors": 0, "error_types": []}
+{"noisy": "cho chúng nó quỳ xuống xl cũng ko tha luôn con người mà cư xử ko bằng con vật", "clean": "cho chúng nó quỳ xuống xl cũng ko tha luôn con người mà cư xử ko bằng con vật", "num_errors": 0, "error_types": []}
+{"noisy": "cừi chung cho zui nè", "clean": "cừi chung cho zui nè", "num_errors": 0, "error_types": []}
+{"noisy": "cái trường hợp ni quen quá nhỉ", "clean": "cái trường hợp ni quen quá nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "này, nhóm sinh viên VNU cần kiểm định lại chất lượng lô sản phẩm mới, lát nữa chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "clean": "này, nhóm sinh viên VNU cần kiểm định lại chất lượng lô sản phẩm mới, lát nữa chứ hiện tại GPU đang full dung lượng bộ nhớ rồi", "num_errors": 0, "error_types": []}
+{"noisy": "gđ này hình như nó có lịch sử cắn đàn kg biết đúng sai hay sao vậy ?", "clean": "gđ này hình như nó có lịch sử cắn đàn kg biết đúng sai hay sao vậy ?", "num_errors": 0, "error_types": []}
+{"noisy": "ê phòng R&D đang theo dõi độ trễ phản hồi trên thiết bị thật, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "clean": "ê phòng R&D đang theo dõi độ trễ phản hồi trên thiết bị thật, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "num_errors": 0, "error_types": []}
+{"noisy": "zị nên iu từ đầu năm tới giờ vẫn iu ny tui dữ luôn nè :>", "clean": "zị nên iu từ đầu năm tới giờ vẫn iu ny tui dữ luôn nè :>", "num_errors": 0, "error_types": []}
+{"noisy": "nuôi đc mà dạy k đc thì thôi đừng nuôi , nuôi con chó mà bản thân chủ còn k lôi nổi nó thì đừng nuôi .", "clean": "nuôi đc mà dạy k đc thì thôi đừng nuôi , nuôi con chó mà bản thân chủ còn k lôi nổi nó thì đừng nuôi .", "num_errors": 0, "error_types": []}
+{"noisy": "tui là người chụp ảnh này nà , ảnh ở sg nha quý dị", "clean": "tui là người chụp ảnh này nà , ảnh ở sg nha quý dị", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là nhóm sinh viên VNU đang biên tập lại tài liệu hướng dẫn sử dụng vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "thật sự là nhóm sinh viên VNU đang biên tập lại tài liệu hướng dẫn sử dụng vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "đến đc đẳng cấp ni chưa", "clean": "đến đc đẳng cấp ni chưa", "num_errors": 0, "error_types": []}
+{"noisy": "nên thay vì show tất cả mọi thứ bạn có hãy cho ngta thấy những điểm đặc sắc và thú vị nhất của bạn ấy", "clean": "nên thay vì show tất cả mọi thứ bạn có hãy cho ngta thấy những điểm đặc sắc và thú vị nhất của bạn ấy", "num_errors": 0, "error_types": []}
+{"noisy": "ê mik chưa hiệu chỉnh xong tham số huấn luyện, ngoài ra mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "ê mik chưa hiệu chỉnh xong tham số huấn luyện, ngoài ra mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "e , phần thưởng quá xứng đáng cho sự nỗ lực ko ngừng", "clean": "e , phần thưởng quá xứng đáng cho sự nỗ lực ko ngừng", "num_errors": 0, "error_types": []}
+{"noisy": "kiến thức kì quái này đã đc tiếp thu =)))))))", "clean": "kiến thức kì quái này đã đc tiếp thu =)))))))", "num_errors": 0, "error_types": []}
+{"noisy": "moá tôi tưởng ảnh thật =)))", "clean": "moá tôi tưởng ảnh thật =)))", "num_errors": 0, "error_types": []}
+{"noisy": "tức quá xoá hết r ...", "clean": "tức quá xoá hết r ...", "num_errors": 0, "error_types": []}
+{"noisy": "t đi vì t thích nhạc của nghệ sĩ đó ấy , đợt đi coi bp bị choáng ngợp vì đông hơn mình nghĩ", "clean": "t đi vì t thích nhạc của nghệ sĩ đó ấy , đợt đi coi bp bị choáng ngợp vì đông hơn mình nghĩ", "num_errors": 0, "error_types": []}
+{"noisy": "xinloi vì những lúc buông tay có lỗi vs gđ quá :))", "clean": "xinloi vì những lúc buông tay có lỗi vs gđ quá :))", "num_errors": 0, "error_types": []}
+{"noisy": "nạp sao mà nhìn mặt mún khờ luôn z", "clean": "nạp sao mà nhìn mặt mún khờ luôn z", "num_errors": 0, "error_types": []}
+{"noisy": "e thấy chồng e giống ri nêy", "clean": "e thấy chồng e giống ri nêy", "num_errors": 0, "error_types": []}
+{"noisy": "thằng điên , gặp t , t chạy liền ngay và lập tức", "clean": "thằng điên , gặp t , t chạy liền ngay và lập tức", "num_errors": 0, "error_types": []}
+{"noisy": "chứ hồi bé mn cứ chê là xấu xí , ko bằng anh trai , trán dồ , mũi to ..", "clean": "chứ hồi bé mn cứ chê là xấu xí , ko bằng anh trai , trán dồ , mũi to ..", "num_errors": 0, "error_types": []}
+{"noisy": "các cj hạnh phúc gke", "clean": "các cj hạnh phúc gke", "num_errors": 0, "error_types": []}
+{"noisy": "nếu cô ta có quay lại thì cũng là tạm bợ đôi chút thương hại a thôi", "clean": "nếu cô ta có quay lại thì cũng là tạm bợ đôi chút thương hại a thôi", "num_errors": 0, "error_types": []}
+{"noisy": "tao thấy áp lực quá má nếu mà tao mà kẹt tiền cho nên qua fe không đây quánh lỗ đầu chảy máu ớn ốc nhỉ", "clean": "tao thấy áp lực quá má nếu mà tao mà kẹt tiền cho nên qua fe không đây quánh lỗ đầu chảy máu ớn ốc nhỉ", "num_errors": 0, "error_types": []}
+{"noisy": "nếu ko thay đổi thì lấy nữa cũng vậy .", "clean": "nếu ko thay đổi thì lấy nữa cũng vậy .", "num_errors": 0, "error_types": []}
+{"noisy": "trước khi có con anh cũng gọi tôi là em bé mà , anh quên hết rồi :<", "clean": "trước khi có con anh cũng gọi tôi là em bé mà , anh quên hết rồi :<", "num_errors": 0, "error_types": []}
+{"noisy": "cứ thik bỏ 2 tay ra cơ =))))", "clean": "cứ thik bỏ 2 tay ra cơ =))))", "num_errors": 0, "error_types": []}
+{"noisy": "nói , ng này hay ăn ghẹ của con nè", "clean": "nói , ng này hay ăn ghẹ của con nè", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là công ty TH vừa bổ sung thêm biểu đồ so sánh hiệu năng vì để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "thật sự là công ty TH vừa bổ sung thêm biểu đồ so sánh hiệu năng vì để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "này, nhóm sinh viên VNU phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "này, nhóm sinh viên VNU phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm nên trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "quê lương 7-8 triệu nó đẻ 7-8 lứa r kìa , t thì còn chưa biết yêu đương là gì", "clean": "quê lương 7-8 triệu nó đẻ 7-8 lứa r kìa , t thì còn chưa biết yêu đương là gì", "num_errors": 0, "error_types": []}
+{"noisy": "đặng nhựt tảo nhìn zui hong nè :))", "clean": "đặng nhựt tảo nhìn zui hong nè :))", "num_errors": 0, "error_types": []}
+{"noisy": "t thấy nhà m dùng nên t tag vào", "clean": "t thấy nhà m dùng nên t tag vào", "num_errors": 0, "error_types": []}
+{"noisy": "hì , cặp này mới đầu thấy cute , nhưng sau diễn hơi quá nên k thích xem nữa , chứ cũng k ghét :))", "clean": "hì , cặp này mới đầu thấy cute , nhưng sau diễn hơi quá nên k thích xem nữa , chứ cũng k ghét :))", "num_errors": 0, "error_types": []}
+{"noisy": "tết rồi dc trải nghiệm chưa a", "clean": "tết rồi dc trải nghiệm chưa a", "num_errors": 0, "error_types": []}
+{"noisy": "chiều nay công ty TH phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm, lát nữa trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "chiều nay công ty TH phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm, lát nữa trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay nhóm sinh viên VNU nhớ lưu lại bản nháp trên thư mục dùng chung vì nhớ kiểm tra log trên server trước khi release bản chính thức", "clean": "hôm nay nhóm sinh viên VNU nhớ lưu lại bản nháp trên thư mục dùng chung vì nhớ kiểm tra log trên server trước khi release bản chính thức", "num_errors": 0, "error_types": []}
+{"noisy": "thuê nhà 4 trịu moẹ ròi", "clean": "thuê nhà 4 trịu moẹ ròi", "num_errors": 0, "error_types": []}
+{"noisy": "ko chia sẻ , ko tìm hướng giải quyết cùng nhau , ko san sẻ được thì dù có ly hôn và đi cùng ai đi nữa kết quả cũng như vậy", "clean": "ko chia sẻ , ko tìm hướng giải quyết cùng nhau , ko san sẻ được thì dù có ly hôn và đi cùng ai đi nữa kết quả cũng như vậy", "num_errors": 0, "error_types": []}
+{"noisy": "rất tuyệt vời chúc cháu vuikhoe hp và thành công", "clean": "rất tuyệt vời chúc cháu vuikhoe hp và thành công", "num_errors": 0, "error_types": []}
+{"noisy": "hic , vẫn chưa hỉu logic này", "clean": "hic , vẫn chưa hỉu logic này", "num_errors": 0, "error_types": []}
+{"noisy": "là sao v mik ko hỉu", "clean": "là sao v mik ko hỉu", "num_errors": 0, "error_types": []}
+{"noisy": "dể thương z chúc 2 b luôn hp nè", "clean": "dể thương z chúc 2 b luôn hp nè", "num_errors": 0, "error_types": []}
+{"noisy": "tui thì đòi mẹ cho học thêm để ko phải lm vc nhà", "clean": "tui thì đòi mẹ cho học thêm để ko phải lm vc nhà", "num_errors": 0, "error_types": []}
+{"noisy": "may có cam chứ ko thì có nhảy xuống sông hoàng hà cũng k rửa hết tội", "clean": "may có cam chứ ko thì có nhảy xuống sông hoàng hà cũng k rửa hết tội", "num_errors": 0, "error_types": []}
+{"noisy": "chết e ko được thịt mỡ", "clean": "chết e ko được thịt mỡ", "num_errors": 0, "error_types": []}
+{"noisy": "k ăn đc no khác k thích ăn nhé", "clean": "k ăn đc no khác k thích ăn nhé", "num_errors": 0, "error_types": []}
+{"noisy": "k nhận xin lỗi , giảng hoà bạn nhé", "clean": "k nhận xin lỗi , giảng hoà bạn nhé", "num_errors": 0, "error_types": []}
+{"noisy": "trc h cứ nghĩ bsi nhẹ nhàng lắm :\"))", "clean": "trc h cứ nghĩ bsi nhẹ nhàng lắm :\"))", "num_errors": 0, "error_types": []}
+{"noisy": "em đau lưng quá anh ơi , anh để ví ở đâu r ý nhể", "clean": "em đau lưng quá anh ơi , anh để ví ở đâu r ý nhể", "num_errors": 0, "error_types": []}
+{"noisy": "hic từ tết tới giờ tự dưng mình cũng lăn ra ốm liên miên đủ mọi hệ , khám không ra bệnh nhưng vẫn đau chỗ này chỗ kia ko biết phải làm sao", "clean": "hic từ tết tới giờ tự dưng mình cũng lăn ra ốm liên miên đủ mọi hệ , khám không ra bệnh nhưng vẫn đau chỗ này chỗ kia ko biết phải làm sao", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là t cần kiểm định lại chất lượng lô sản phẩm mới vì vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "clean": "thật sự là t cần kiểm định lại chất lượng lô sản phẩm mới vì vì bên đối tác ở Đà Nẵng vừa gửi feedback mới lúc nãy", "num_errors": 0, "error_types": []}
+{"noisy": "vch nhìn đau lòng quá k nỡ làm gì tổn hại đến sách truyện nên nhìn ảnh thấy xót", "clean": "vch nhìn đau lòng quá k nỡ làm gì tổn hại đến sách truyện nên nhìn ảnh thấy xót", "num_errors": 0, "error_types": []}
+{"noisy": "chiều nay chị Lan ko xuống cơ sở hai sáng mai được, ngoài ra để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "chiều nay chị Lan ko xuống cơ sở hai sáng mai được, ngoài ra để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "thi đh t cũng ngủ quên 15p đầu môn toán", "clean": "thi đh t cũng ngủ quên 15p đầu môn toán", "num_errors": 0, "error_types": []}
+{"noisy": "bị cướp dây k biếc con nào lấy luôn", "clean": "bị cướp dây k biếc con nào lấy luôn", "num_errors": 0, "error_types": []}
+{"noisy": "đã kẹt gặp mấy cha xe lớn lane xe máy đi hàng 3 bố ai mà ko kẹt cho được .", "clean": "đã kẹt gặp mấy cha xe lớn lane xe máy đi hàng 3 bố ai mà ko kẹt cho được .", "num_errors": 0, "error_types": []}
+{"noisy": "hì hì chưa có vợ , mới chỉ có ny thôi đã gần thế r", "clean": "hì hì chưa có vợ , mới chỉ có ny thôi đã gần thế r", "num_errors": 0, "error_types": []}
+{"noisy": "hs cấp 1 cô bảo j làm thế , đố cháu nào dám hái .", "clean": "hs cấp 1 cô bảo j làm thế , đố cháu nào dám hái .", "num_errors": 0, "error_types": []}
+{"noisy": "2 chị e đưa nhau đi chụp đi", "clean": "2 chị e đưa nhau đi chụp đi", "num_errors": 0, "error_types": []}
+{"noisy": "hồi đó t coi ảnh đám cưới thấy mặt ông này đúng kiểu ko tin tưởng được", "clean": "hồi đó t coi ảnh đám cưới thấy mặt ông này đúng kiểu ko tin tưởng được", "num_errors": 0, "error_types": []}
+{"noisy": "t khuyên con t k nên ăn ba cái linh tinh vì nó đau dạ dày", "clean": "t khuyên con t k nên ăn ba cái linh tinh vì nó đau dạ dày", "num_errors": 0, "error_types": []}
+{"noisy": "mẹ kêu ngta đừng bỏ hành nha", "clean": "mẹ kêu ngta đừng bỏ hành nha", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay mik phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm vì để anh lead review lại slide thuyết trình lần cuối nhé", "clean": "hôm nay mik phải chuẩn bị kỹ kịch bản giới thiệu sản phẩm vì để anh lead review lại slide thuyết trình lần cuối nhé", "num_errors": 0, "error_types": []}
+{"noisy": "gần nhà kao mà kao ch ik lần nào chỉ có ik ngang :))", "clean": "gần nhà kao mà kao ch ik lần nào chỉ có ik ngang :))", "num_errors": 0, "error_types": []}
+{"noisy": "nết con kì nên con chưa chửi ngta là hên lắm r", "clean": "nết con kì nên con chưa chửi ngta là hên lắm r", "num_errors": 0, "error_types": []}
+{"noisy": "ko phải ko có chân tình nhưng nếu ko có duyên thì ko gì có thể níu kéo chân tình bên nhau mãi .", "clean": "ko phải ko có chân tình nhưng nếu ko có duyên thì ko gì có thể níu kéo chân tình bên nhau mãi .", "num_errors": 0, "error_types": []}
+{"noisy": "ra ngồi chung vs bạn luôn :)))", "clean": "ra ngồi chung vs bạn luôn :)))", "num_errors": 0, "error_types": []}
+{"noisy": "na trát với cô này nhìn giống nhau nhỉ , khác cái là mắt nt to hơn nên ko có vẻ anh khí như cô này", "clean": "na trát với cô này nhìn giống nhau nhỉ , khác cái là mắt nt to hơn nên ko có vẻ anh khí như cô này", "num_errors": 0, "error_types": []}
+{"noisy": "đôi khi bạn hèn nhưng drama đuổi theo đuýt bạn :)))))", "clean": "đôi khi bạn hèn nhưng drama đuổi theo đuýt bạn :)))))", "num_errors": 0, "error_types": []}
+{"noisy": "ê mik ko đi ăn tối cùng mọi người được đâu, trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "ê mik ko đi ăn tối cùng mọi người được đâu, trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là mik cần kiểm định lại chất lượng lô sản phẩm mới nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "thật sự là mik cần kiểm định lại chất lượng lô sản phẩm mới nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "thật sự là bạn Minh ko tham dự hội thảo chuyên ngành tuần này được, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "clean": "thật sự là bạn Minh ko tham dự hội thảo chuyên ngành tuần này được, ngoài ra nhớ kiểm tra log trên server trước khi release bản chính thức", "num_errors": 0, "error_types": []}
+{"noisy": "đúng là nếu bạn ko ngại thì ng ngại sẽ là ngkhac =)))", "clean": "đúng là nếu bạn ko ngại thì ng ngại sẽ là ngkhac =)))", "num_errors": 0, "error_types": []}
+{"noisy": "nhớ quài cái cảnh khóc trong khách sạn á trời :))", "clean": "nhớ quài cái cảnh khóc trong khách sạn á trời :))", "num_errors": 0, "error_types": []}
+{"noisy": "lương 4-5 tr vẫn sống bt , nhưng chỉ là bt lúc khoẻ khoắn , còn lúc bme hay vck hay con cái ốm đau phải di viện , lúc ấy mới thấy đồng tiền mức lương nó qtrong tnao", "clean": "lương 4-5 tr vẫn sống bt , nhưng chỉ là bt lúc khoẻ khoắn , còn lúc bme hay vck hay con cái ốm đau phải di viện , lúc ấy mới thấy đồng tiền mức lương nó qtrong tnao", "num_errors": 0, "error_types": []}
+{"noisy": "ê phòng R&D ko nhận thêm đơn đặt hàng mới được nữa nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "ê phòng R&D ko nhận thêm đơn đặt hàng mới được nữa nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "bà lắp dùm cái điều hoà vào ng nữa là vi vu thoả thích", "clean": "bà lắp dùm cái điều hoà vào ng nữa là vi vu thoả thích", "num_errors": 0, "error_types": []}
+{"noisy": "rồi xong tới công chiện liền , biết tặng quà gì cho ny ngày sinh nhật rầu", "clean": "rồi xong tới công chiện liền , biết tặng quà gì cho ny ngày sinh nhật rầu", "num_errors": 0, "error_types": []}
+{"noisy": "chứ ký ức cứ trôi dần thì t có còn là t k ?", "clean": "chứ ký ức cứ trôi dần thì t có còn là t k ?", "num_errors": 0, "error_types": []}
+{"noisy": "e nghĩ đến c …", "clean": "e nghĩ đến c …", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay mik chưa nộp bản thảo luận văn kịp giờ vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "clean": "hôm nay mik chưa nộp bản thảo luận văn kịp giờ vì trước khi tới hạn deadline nộp hồ sơ chiều thứ sáu nha", "num_errors": 0, "error_types": []}
+{"noisy": "con vk thứ n của a", "clean": "con vk thứ n của a", "num_errors": 0, "error_types": []}
+{"noisy": "t cũng , mấy ng nói t kiểu gì cũng làm đc chuyện lớn , ng nhà đc nhờ ,… mà 26 tuổi nghe bm chửi k", "clean": "t cũng , mấy ng nói t kiểu gì cũng làm đc chuyện lớn , ng nhà đc nhờ ,… mà 26 tuổi nghe bm chửi k", "num_errors": 0, "error_types": []}
+{"noisy": "đi bói cũng được nói tlai bm sẽ được nhờ vả nma giờ học gì tạch nấy", "clean": "đi bói cũng được nói tlai bm sẽ được nhờ vả nma giờ học gì tạch nấy", "num_errors": 0, "error_types": []}
+{"noisy": "mấy con chó chạy đc chắc đang tim đập loạn chân run run r …", "clean": "mấy con chó chạy đc chắc đang tim đập loạn chân run run r …", "num_errors": 0, "error_types": []}
+{"noisy": "ra ngoài ăn 1 minh bình thường ma @@ khùng het roi à", "clean": "ra ngoài ăn 1 minh bình thường ma @@ khùng het roi à", "num_errors": 0, "error_types": []}
+{"noisy": "lên 10tr t đẻ thêm 2 đứa nữa", "clean": "lên 10tr t đẻ thêm 2 đứa nữa", "num_errors": 0, "error_types": []}
+{"noisy": "à quên, bọn mình nhớ lưu lại bản nháp trên thư mục dùng chung nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "clean": "à quên, bọn mình nhớ lưu lại bản nháp trên thư mục dùng chung nên rồi cập nhật lại roadmap quý tới cho toàn bộ team nắm nhé", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay t chưa tổng kết xong biên bản cuộc họp nên nhớ kiểm tra log trên server trước khi release bản chính thức", "clean": "hôm nay t chưa tổng kết xong biên bản cuộc họp nên nhớ kiểm tra log trên server trước khi release bản chính thức", "num_errors": 0, "error_types": []}
+{"noisy": "hôm nay mik ko đi ăn tối cùng mọi người được đâu vì mai còn phải meeting sớm với giám đốc dự án nữa", "clean": "hôm nay mik ko đi ăn tối cùng mọi người được đâu vì mai còn phải meeting sớm với giám đốc dự án nữa", "num_errors": 0, "error_types": []}
+{"noisy": "vậy mà bữa em ghé mấy quán giống chị mua cà phê mà ng ta chửi , ngta không bán", "clean": "vậy mà bữa em ghé mấy quán giống chị mua cà phê mà ng ta chửi , ngta không bán", "num_errors": 0, "error_types": []}
+{"noisy": "nhiều khi bất mãn k muốn nói lun á tr", "clean": "nhiều khi bất mãn k muốn nói lun á tr", "num_errors": 0, "error_types": []}
+{"noisy": "ko có z nghe chưa", "clean": "ko có z nghe chưa", "num_errors": 0, "error_types": []}
+{"noisy": "hong bít nx hỏng coá nhớ =)))", "clean": "hong bít nx hỏng coá nhớ =)))", "num_errors": 0, "error_types": []}
+{"noisy": "zô duyên ghê á , tự nhiên vô không nói 1 tiếng à", "clean": "zô duyên ghê á , tự nhiên vô không nói 1 tiếng à", "num_errors": 0, "error_types": []}
+{"noisy": "bài văn 10 điểm của t :)))", "clean": "bài văn 10 điểm của t :)))", "num_errors": 0, "error_types": []}
+{"noisy": "mai kia nó phổ biến như bên tq thì chỉ có kiến thức ms kiếm đc thôi :)))", "clean": "mai kia nó phổ biến như bên tq thì chỉ có kiến thức ms kiếm đc thôi :)))", "num_errors": 0, "error_types": []}

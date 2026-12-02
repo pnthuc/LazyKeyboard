@@ -1,0 +1,523 @@
+{"noisy": "này mik đang hoàn thiện báo cáo trong folder chung trên server", "clean": "này mik đang hoàn thiện báo cáo trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này t cần đối chiếu lại số liệu trong folder chung trên server", "clean": "này t cần đối chiếu lại số liệu trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều nay mk đang phân tích nguyên nhân giảm doanh thu, tối nay còn phải họp online trên Zoom với team nữa", "clean": "chiều nay mk đang phân tích nguyên nhân giảm doanh thu, tối nay còn phải họp online trên Zoom với team nữa", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ôg cubgx tranh vs con ôg còn gì :))))", "clean": "ôg cubgx tranh vs con ôg còn gì :))))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": ":))))))) nhớ hồi lớp 6 , t viết m , m viết con phương", "clean": ":))))))) nhớ hồi lớp 6 , t viết m , m viết con phương", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ê nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được nên tối nay còn phải họp online trên Zoom với team nữa", "clean": "ê nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được nên tối nay còn phải họp online trên Zoom với team nữa", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bố m có nói thế không", "clean": "bố m có nói thế không", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này mik cần đối chiếu lại số liệu trước buổi meeting tuần tới", "clean": "này mik cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "thật sự là chị Mai cần rà soát kỹ các điều khoản hợp đồng, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "clean": "thật sự là chị Mai cần rà soát kỹ các điều khoản hợp đồng, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bực mà không nói thôi", "clean": "bực mà không nói thôi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bạn ơi ksao đâu nhiều người ở ngoài kia người ta còn ấy hơn cơ =))))))", "clean": "bạn ơi ksao đâu nhiều người ở ngoài kia người ta còn ấy hơn cơ =))))))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại mik cần đối chiếu lại số liệu để gửi feedback cho manager", "clean": "hiện tại mik cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "có lần t đi chơi về trễ ba t gọi hỏi có về nhà ăn cơm không", "clean": "có lần t đi chơi về trễ ba t gọi hỏi có về nhà ăn cơm không", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "cắt dây phơi trc cửa nhà b đi", "clean": "cắt dây phơi trc cửa nhà b đi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này mik chưa nhận được lịch hẹn để gửi feedback cho manager", "clean": "này mik chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này team m8nhf đang hoàn thiện ábo cáo ddeer gửi feedback cho manager", "clean": "này team mình đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "t định cuối tuaanr nay đuă bạn của m did lượn mấy shop kiếm ít ảnh cho nso đỡ cô ddown đây :))))", "clean": "t định cuối tuần này đưa bạn của m đi lượn mấy shop kiếm ít ảnh cho nó đỡ cô đơn đây :))))", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "hiện taih mik chưa nhận đựlc lịch hnẹ trong folder chung tre6b server", "clean": "hiện tại mik chưa nhận được lịch hẹn trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "hoom nay mk ko kpị giao hàngg trong buổi sáng rồi, lát nuaxxx kẻo trễ dêadlin nộp report hco mẩnge maast", "clean": "hôm nay mk ko kịp giao hàng trong buổi sáng rồi, lát nữa kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "k hay nhe thua cac ty ty bên tq", "clean": "k hay nhe thua các tỷ tỷ bên tq", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "à quên, t chưa xủ3 lys xong lỗi đđăng nhaapj, nhớ nhờ mentor rêviư kỹ phần benchmark nha", "clean": "à quên, t chưa xử lý xong lỗi đăng nhập, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "thật s7wj là nhóm nghiên cứu phải sao luwu tòa bojj cơ sở dữ lieeju, lát nuawx vì API thanh toán bên đ9ói tác ddagn ga5p8 bug nhỏ", "clean": "thật sự là nhóm nghiên cứu phải sao lưu toàn bộ cơ sở dữ liệu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "khi tôi dc zai sn t3 toếp cận", "clean": "khi tôi dc zai sn t3 tiếp cận", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "cổ cx bth 4ồi cx rep , 2 đứa rep đtứ quãgn nhsu cx khá vui", "clean": "cổ cx bth rồi cx rep , 2 đứa rep đứt quãng nhau cx khá vui", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "cơm ma cac chi hlv chi t ăn nè", "clean": "cơm mà các chị hlv chỉ t ăn nè", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "còn trao cứ phai ép vào khuôn lạnh lùng đẹp trai , con gái theo đuổi thìì vjung về , có lucd sẽ yếu đuối", "clean": "con trai cứ phải ép vào khuôn lạnh lùng đẹp trai , con gái theo đuổi thì vụng về , có lúc sẽ yếu đuối", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "cofn thấy 2 zkck tây quẩy cái giỏ ded ga , mình nhìn sang họ , ho còn cười vỗ vỗ ccái giot ý hois àhng ốtt nữa kìa", "clean": "còn thấy 2 zkck tây quẩy cái giỏ để gà , mình nhìn sang họ , họ còn cười vỗ vỗ cái giỏ ý nói hàng tốt nữa kìa", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "chieeuf mai team mình caanf đối chiếu lại soss liệu để guwir fêdback cho mẩnge", "clean": "chiều mai team mình cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "em hướng nội lămd chị , chị nhớ dắt ek dô nha :((", "clean": "em hướng nội lắm chị , chị nhớ dắt em dô nha :((", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "bos nhà mk nhìn thấy bạn này chắc té đái …", "clean": "boss nhà mk nhìn thấy bạn này chắc té đái …", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "khách như anh trg anh? thì đc :3", "clean": "khách như anh trg ảnh thì đc :3", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "lwmf sao để có there dnừg nch vs ny nhỉ , kiểu bọn minfh cwú nch say jê xong mình k muốn tắt ddi ạ mặc dù nch dếdn mãi muộn vvà kai phải di làm ạ", "clean": "làm sao để có thể dừng nch vs ny nhỉ , kiểu bọn mình cứ nch say mê xong mình k muốn tắt đi ạ mặc dù nch đến mãi muộn và mai phải đi làm ạ", "regime": "mixed_bidirectional", "num_errors": 11}
+{"noisy": "chiều mai team mình ầcn đối chiếu lại sô liệu trong folder chung trên server", "clean": "chiều mai team mình cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "nhắm k ăn đc ti k gắp , boi bi noi la đúng ùi", "clean": "nhắm k ăn đc thì k gắp , bới bị nói là đúng ùi", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "ma iơ , t đang tiêu cucjj , guwj diesnx drâm công th , bị đồng nghiệp chê , sếp đuổi vieejc này nok xong jawmf xụi lơ luôn", "clean": "má ơi , t đang tiêu cực , tự diễn drama công ty , bị đồng nghiệp chê , sếp đuổi việc này nọ xong nằm xụi lơ luôn", "regime": "mixed_bidirectional", "num_errors": 10}
+{"noisy": "có ai bị ddanhs bằng dây đ9ện k ? :)))))", "clean": "có ai bị đánh bằng dây điện k ? :)))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chúc ng ta bao dung sa0 mìng mhông bào dung vì he6t2 vậy :))))", "clean": "chúc ng ta bao dung sao mình không bao dung gì hết vậy :))))", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "anh Tuấn ko kip giao hang trong buoi sang rồi, lat nua để sáng mai gui feedback chi tiet cho bên khah hang", "clean": "anh Tuấn ko kịp giao hàng trong buổi sáng rồi, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "tính ra lfa t drâm tuwf ồhi bé tí luôn á", "clean": "tính ra là t drama từ hồi bé tí luôn á", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "tau dien vay troi mưa co chay không nhỉ", "clean": "tàu điện vậy trời mưa có chạy không nhỉ", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "chắc hông té rre ddaua ha …", "clean": "chắc hông té re đâu ha …", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "à quên, bên VNG ko lên thư vie chieu nay duoc dau, keo tre deadline nop report cho manager mất", "clean": "à quên, bên VNG ko lên thư viện chiều nay được đâu, kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "bạn n bạạn thân bà giờ sqo rồi :)))))", "clean": "bạn n bạn thân bà giờ sao rồi :)))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "ko ăn thì cnắ moqx fa là được", "clean": "ko ăn thì cắn mỡ ra là được", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "au cx nói 6rầm tánh nhg đâu bíc rnằg tui trâm cảm đâu :>>>", "clean": "ai cx nói trầm tánh nhg đâu bíc rằng tui trầm cảm đâu :>>>", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "này mik chư nhan đươcn lịch hẹn trong fỏlde chung trên sêvr", "clean": "này mik chưa nhận được lịch hẹn trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "à dị để tập làm mấy thằng khốn najn", "clean": "à dị để tập làm mấy thằng khốn nạn", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "song cho that dzô nghe chưa", "clean": "sống cho thật dzô nghe chưa", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "ê đ8 ngành luật giông kao để cười", "clean": "ê đi ngành luật giống kao để cười", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "dtắ con đ hẳn hoi xòn đánh ngta", "clean": "dắt con đ hẳn hoi còn đánh ngta", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "khổ lắm ságn thức dậy còn phải nghĩ đến ăn cái gì", "clean": "khổ lắm sáng thức dậy còn phải nghĩ đến ăn cái gì", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chiều mai t chưa nhận được lịch hẹn trước buổi mêting tuaanf tiớ", "clean": "chiều mai t chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "e có chục cái trpng tủ", "clean": "e có chục cái trong tủ", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "mua áo khoác màu trắng pieenf", "clean": "mua áo khoác màu trắng liền", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "roi lam sao de di concert cua ba z ?", "clean": "rồi làm sao để đi concert của bà z ?", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "thì tiền cũng về túi mnguoi chứ ềv đâu đâu mà tham", "clean": "thì tiền cũng về túi mnguoi chứ về đâu đâu mà than", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hôm nay team AI dang phân tich nguyên nhân giảm doanh thu, lát nua nho nhờ mentor review ky pha benchmảk nha", "clean": "hôm nay team AI đang phân tích nguyên nhân giảm doanh thu, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "ae tới trình này chưa kể hôi ngbe", "clean": "ae tới trình này chưa kể tôi nghe", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "mé khong nhịn được cười", "clean": "mé không nhịn được cười", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "uae zậy là tra nam gẫn khoong bị gì , vẫn được ba ẹm cung , có vợ và fon ư", "clean": "ủa zậy là tra nam vẫn không bị gì , vẫn được ba mẹ cưng , có vợ và con ư", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "biết vậy sangsss lamt y ri vaafy", "clean": "biết vậy sáng làm y ri vầy", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "ny, mk ko kịp giao hajg trong buoi sang roi, lat nus vi API thanh roan bên doi tac dang gap bug nho", "clean": "này, mk ko kịp giao hàng trong buổi sáng rồi, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "lazy_unaccented", "num_errors": 14}
+{"noisy": "hôm nsy chji Mai ko kịp giao hàng trong ubổi ságn rồi, ngoài ra bì API thanh tóna bên đối tác đang ặgp bug nhỏ", "clean": "hôm nay chị Mai ko kịp giao hàng trong buổi sáng rồi, ngoài ra vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "thơm ngon moifw pà ăn nka", "clean": "thơm ngon mời pà ăn nka", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "cả cuộc đời này rất muốn biết caie vị tịht gio ddos ntn luôn á .", "clean": "cả cuộc đời này rất muốn biết cái vị thịt giò đó ntn luôn á .", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "giờ ma muoh lam lai thi ae nào mà bu dap nỗi cho cô ay", "clean": "giờ mà muốn làm lại thì ae nào mà bù đắp nỗi cho cô ấy", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "ê team AI đang chẩun ịb ộni dung chk buổi bảo vejjj, tối nay còn phải họp online treej Zoom vowus team nwũa", "clean": "ê team AI đang chuẩn bị nội dung cho buổi bảo vệ, tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "sao tinh yêu nha ngta lúc nao cũng dp the nhỉ ?", "clean": "sao tình yêu nhà ngta lúc nào cũng đẹp thế nhỉ ?", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "măng ụct chín của t naem hay gap hạn rồi", "clean": "măng cụt chín của t năm hay gặp hạn rồi", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chắc tại amber sown mn k nhận ra cp đang lên nốt cao nnê moisw nhahh trí hus phụ đó =))", "clean": "chắc tại amber sợ mn k nhận ra cp đang lên nốt cao nên mới nhanh trí hú phụ đó =))", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "ngay` xua xoài , ổi , táo , me , sấu xanh lè còn ko thoát đc khỏi tay bọn tui chứ đừng nói ngon lành thế này", "clean": "ngày xưa xoài , ổi , táo , me , sấu xanh lè còn ko thoát đc khỏi tay bọn tui chứ đừng nói ngon lành thế này", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "rồi còn món gì làm được gỏi gà nuawx hông", "clean": "rồi còn món gì làm được gỏi gà nữa hông", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "cặp d7 khách nayff tucsw tới noi chỉ ở đó vaie tiếng r đi luoin", "clean": "cặp du khách này tức tới nổi chỉ ở đó vài tiếng r đi luôn", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "hoá ra chấm maya là nnay", "clean": "hoá ra chấm máy là nnay", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "kết đắng cho ngừi phujjj nữ bảo chồng minhf bóng", "clean": "kết đắng cho ngừi phụ nữ bảo chồng mình bóng", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "anh Tuấn vua hoan tat tu tuc nghiem thu du an vì toi nay con phi họp online trên Zoom với team nua", "clean": "anh Tuấn vừa hoàn tất thủ tục nghiệm thu dự án vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "kai laji quỳ xuống xl .", "clean": "mai lại quỳ xuống xl .", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "ngoi trên mí anh ca si lun cơ chu", "clean": "ngồi trên mí anh ca sĩ lun cơ chứ", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "mình biết nưhng chính mình k làm d9u7o75c", "clean": "mình biết nhưng chính mình k làm được", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "fhieu mai mik dang hoàn thien bao cáo truoc buoi meeting 5uan toi", "clean": "chiều mai mik đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "tự dyngw bbiết sao uay nhức mỏi rồồi", "clean": "tự dưng biết sao hay nhức mỏi rồi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "nghe lói sau nqy b tnh theo thiet ke", "clean": "nghe lói sau này b tính theo thiết kế", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "nước ngoài bậy ko đó kk", "clean": "nước ngoài vậy ko đó kk", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "thằng này haorr , chuẩn bj thủ tục tuwf con lfa vừa r ) )", "clean": "thằng này hảo , chuẩn bị thủ tục từ con là vừa r ) )", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "qýa tr cái nết gòi nha", "clean": "quá tr cái nết gòi nha", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ăn thu mới biet nghen ba", "clean": "ăn thử mới biết nghen bà", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "hiện tại t đang hòna thiênh baos áco trong fỏlde chung trefn server", "clean": "hiện tại t đang hoàn thiện báo cáo trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "s0wj bạn buồn bqnj hongggg chơi vs mìhn nữa", "clean": "sợ bạn buồn bạn hongggg chơi vs mình nữa", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "nqy t dang hoan thien bao cao trước buoi mêting tuan toi", "clean": "này t đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "ễd bạn gai a quyeets lắm", "clean": "dễ bạn gái a quyết lắm", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "ê team AI vừa chỉnh sửa lại bố cục trag chủ vì kẻo trexxx dêadlin nopjj report cho mẩnge mất", "clean": "ê team AI vừa chỉnh sửa lại bố cục trang chủ vì kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "hội đồng thìì kinh dồi", "clean": "hội đồng thì kinh dồi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "mình con` đ có app tiktok nên m nghèo vcl", "clean": "mình còn đ có app tiktok nên m nghèo vcl", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "k he bang hơi cay", "clean": "k hề bằng hơi cay", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "nay, t chưa tai duoc bo trong so mô hinh, ngoai ra keo tre deadline nop report cho manager mat", "clean": "này, t chưa tải được bộ trọng số mô hình, ngoài ra kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": ":))) phsu bàà đây r", "clean": ":))) phú bà đây r", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hiện tại t cần điố chiếu lái số liêuh trogn fỏlde chung treen server", "clean": "hiện tại t cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "không muom deo binh thì de binh weo cung duoc nhoa", "clean": "không muốn đèo bình thì để bình đèo cũng được nhoa", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "m nên biet ơn t", "clean": "m nên biết ơn t", "regime": "lazy_unaccented", "num_errors": 1}
+{"noisy": "này t chưa nhận được licjh hnẹ ded gửi fêdback cho mẩnge", "clean": "này t chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "xin màu nào cực chiến nma dành cho cool tone ạ", "clean": "xin màu nào cực chiến nma dành cho cool tone ạ", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "đau lòng vcl , lỡ mình k cưới được eland orr thì sao ...", "clean": "đau lòng vcl , lỡ mình k cưới được eland orr thì sao ...", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "liệu có văng mất não luôn khum", "clean": "liệu có văng mất não luôn khum", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "có rớt thì t tài trợ trà chanh cho bán", "clean": "có rớt thì t tài trợ trà chanh cho bán", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "à quên, tụi mình ko kịp giao hàng trong buổi sáng rồi vì tối nay còn phải họp online trên Zoom với team nữa", "clean": "à quên, tụi mình ko kịp giao hàng trong buổi sáng rồi vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bn niềng răng bao lâu rồi mà khuôn răng đẹp dị", "clean": "bn niềng răng bao lâu rồi mà khuôn răng đẹp dị", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "thay vì lưu , cô ấy chọn tag luôn tôi vào cho nhanh chứ việc gì phải lưu đúng khôm", "clean": "thay vì lưu , cô ấy chọn tag luôn tôi vào cho nhanh chứ việc gì phải lưu đúng khôm", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại t chưa nhận được lịch hẹn trước buổi meeting tuần tới", "clean": "hiện tại t chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "độc thân lâu qá đừng làm v nhé", "clean": "độc thân lâu qá đừng làm v nhé", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "vào khách sạn mn cứ giành ghế trống , lấy 1 cái ngồi là ăn chửi", "clean": "vào khách sạn mn cứ giành ghế trống , lấy 1 cái ngồi là ăn chửi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "nhưng mà khoan , team để chi highnote lun hả =)))", "clean": "nhưng mà khoan , team để chi highnote lun hả =)))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều mai team mình chưa nhận được lịch hẹn trước buổi meeting tuần tới", "clean": "chiều mai team mình chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hôm nay anh Tuấn vừa chỉnh sửa lại bố cục trang chủ, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "hôm nay anh Tuấn vừa chỉnh sửa lại bố cục trang chủ, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại team mình đang hoàn thiện báo cáo để gửi feedback cho manager", "clean": "hiện tại team mình đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "kẻ mắt trc kẻ bài sau", "clean": "kẻ mắt trc kẻ bài sau", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chuanrr bị ăn thêm cổ tucsw nua bao giờ bám bảo a nhez", "clean": "chuẩn bị ăn thêm cổ tức nữa bao giờ bán bảo a nhez", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "hôm nay team AI chưa đối chieu xong gang ngân sach nên để sang mai gui feedback chi tiet cho bên khach han", "clean": "hôm nay team AI chưa đối chiếu xong bảng ngân sách nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "coi đùi nguowig ta kìa x iu", "clean": "coi đùi người ta kìa x iu", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ê chị Mai ko đổi phòng học sang toa` nhà mới được, lá nuawd tối nay còn phaig họp online trrên Zôm với team nữa", "clean": "ê chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "ko có cả 2 thfi vứt :))))", "clean": "ko có cả 2 thì vứt :))))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "tuhơng con kiể mù quáng vậy anh zai", "clean": "thương con kiểu mù quáng vậy anh zai", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chieefu nay t vưa hoanff tất thu5 tục nghiệm thu du án, ngoài ra để sáng mai gửi fêdback chi tiết ch ben khảch hàng", "clean": "chiều nay t vừa hoàn tất thủ tục nghiệm thu dự án, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "trường mifnj thi keeu tắắt cno cnò luowmf cho", "clean": "trường mình thì kêu tắt cno còn lườm cho", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "đki sever này ộvi :))", "clean": "đki sever này vội :))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "nayf, team AI cần rà soát kỹ các điều khỏn hợp d0ồng, xong xôui thì merge pull rếqut roofu chạy tét lại nhé", "clean": "này, team AI cần rà soát kỹ các điều khoản hợp đồng, xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "con áci khoẻ mạnh , ko lo tính gì thật , hcứ omsss đau , bệnh tat tbì nhức óc thật , nhiều lúc ước minht độc thhân", "clean": "con cái khoẻ mạnh , ko lo tính gì thật , chứ ốm đau , bệnh tật thì nhức óc thật , nhiều lúc ước mình độc thân", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "ảc grai lẫn gái , t không bao giờ tln có nguời yêu xa nhiều năm mà khônb tòm tem bên ngoài .", "clean": "cả trai lẫn gái , t không bao giờ tin có người yêu xa nhiều năm mà không tòm tem bên ngoài .", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "huhu sansg matws lềin c oi sợ lm", "clean": "huhu sáng mắt liền c ơi sợ lm", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "e mat vội vafng thêm 1 tí thì làm gì gặp a", "clean": "e mà vội vàng thêm 1 tí thì làm gì gặp a", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "sa8 vuj nàg khả nặg nha sẽ dc hỗ trợ to hown", "clean": "sau vụ này khả năng nhà sẽ dc hỗ trợ to hơn", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "r là chữa dữ chưa ám :)))", "clean": "r là chữa dữ chưa má :)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "t ccòn dùng app tải lsạu để tai video ko cho tải :)", "clean": "t còn dùng app tải lậu để tải video ko cho tải :)", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "hôm may chị Mai ko lren thư viện choe6u2 nay được fdâu vid để ssáng mal gửi fêdback chi tiết cho bên khách hàng", "clean": "hôm nay chị Mai ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "ở voisw mẹ mãi đc hong", "clean": "ở với mẹ mãi đc hong", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "bêb VNG phải sao lưu toàn booj dơ sở dữ lieeuj, ngoài rs nhớ nhờ mẻnto review ký phần benchmark nha", "clean": "bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "tui sợ cáái nay cực , tui bị ovẻthinking lắm ấy , neen có bai tập tả bsjn thân của em là tui laijjj ko dám tả ai coh du` tui lúc đó cơhi thnâ ớvi một banu nỳ", "clean": "tui sợ cái này cực , tui bị overthinking lắm ấy , nên có bài tập tả bạn thân của em là tui lại ko dám tả ai cho dù tui lúc đó chơi thân với một bạn này", "regime": "mixed_bidirectional", "num_errors": 14}
+{"noisy": "chêdt meu bể pónk r =)))))))", "clean": "chết mẹ bể pónk r =)))))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "sếp về đúm khum bà , tui đồng nghieepj bà nên hỉu kaka", "clean": "sếp về đúm khum bà , tui đồng nghiệp bà nên hỉu kaka", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ữba ba kiu sso ko kimế tềin fdi , kimế 1 triệu thloi cũm đc nhưng ba âđu biết t kiếm đc 1 mớ r daud hâhhahahah", "clean": "bữa ba kiu sao ko kiếm tiền đi , kiếm 1 triệu thôi cũm đc nhưng ba đâu biết t kiếm đc 1 mớ r đâu hâhhahahah", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "liệu bà conff nhowd hom đó người aahs vui ve4 qua qua nch viớ 2 ta", "clean": "liệu bà còn nhớ hôm đó người ấy vui vẻ quay qua nch với 2 ta", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "hiện tại mik cần đối chiếu laji số liệu troức vuổi mêting tuần tới", "clean": "hiện tại mik cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "coj gà kiuể : tiếp khacsh cũng ttới tay tqo , con ốm tới tay tao , giờ chúng myà cii tosp tóp r tính tận diệt", "clean": "con gà kiểu : tiếp khách cũng tới tay tao , con ốm tới tay tao , giờ chúng mày coi tóp tóp r tính tận diệt", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "t laf t k bẻnh ai", "clean": "t là t k bênh ai", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chiều mai t cần c9ối chiuế lại soos liệu trong folder chumg treeb server", "clean": "chiều mai t cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "hiện tại mik đan ohàn thieejn báo cáo trong fỏlde chung trên server", "clean": "hiện tại mik đang hoàn thiện báo cáo trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "ngừi ta bạn thân àm zị đoá .", "clean": "ngừi ta bạn thân mà zị đoá .", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hiện taji team mình cưha nhận được lịch hẹ gruocws buổi mêting tuần tiớ", "clean": "hiện tại team mình chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "hồi 2006 từng đi shơ gfam 1 mình , voo đứgn ở 1 góc nhuq kieery bị kì thị nhớ lại buòkn cười vl", "clean": "hồi 2006 từng đi show gfam 1 mình , vô đứng ở 1 góc như kiểu bị kì thị nhớ lại buồn cười vl", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "đừng óc ak noi t0wí tai", "clean": "đừng có ai nói tới tao", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "nhom nghiên cuu ko lên thư vien chieu nay duoc daj vi xong xuôi tbi mểg pull request rồi chay test lai nhé", "clean": "nhóm nghiên cứu ko lên thư viện chiều nay được đâu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "tai k biet cch ăn thôi", "clean": "tại k biết cách ăn thôi", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "chao mung b den voi binh nguyên câm lang", "clean": "chào mừng b đến với bình nguyên câm lặng", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "a quên, bên VNG dang chuan bị nội dung cho buoi bảo ve vi toi nay con phai hop online trên Zoom voi team nua", "clean": "à quên, bên VNG đang chuẩn bị nội dung cho buổi bảo vệ vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "hôm nay bên VNG dang chuan bi noi dung cho buo bao ve nên de sang mai tui fêdback chi tiet cho bên khach hqng", "clean": "hôm nay bên VNG đang chuẩn bị nội dung cho buổi bảo vệ nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 14}
+{"noisy": "bh ngửi cái gì hơi noonff 1 tí thôi ( thg là mùi thơm ) la2 cái mũi rôi nó nhảy hca cha cha lun gòi", "clean": "bh ngửi cái gì hơi nồng 1 tí thôi ( thg là mùi thơm ) là cái mũi tôi nó nhảy cha cha cha lun gòi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "giày bóng đá đẹp giá rẻ uy tisn", "clean": "giày bóng đá đẹp giá rẻ uy tín", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "này mik ddagn hoafn thieenj báo caos để gửi fêdback cho mẩnge", "clean": "này mik đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "nà team minh` cần đ9ói chieeus lsị số oiệu ddeer gửi fêdback cho mẩnge", "clean": "này team mình cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "chắc cí mình tui hông thích ông này lắm :<", "clean": "chắc có mình tui hông thích ông này lắm :<", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "a quên, tui minh can ra sat ky cac dieu khoan hop dong, de sang mai gu9 fêdback chi t9et cho bên khach hag", "clean": "à quên, tụi mình cần rà soát kỹ các điều khoản hợp đồng, để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 19}
+{"noisy": "nàyy, t ko đổi phòng học sang gòa nhfa moiss được, lát nuwax tối any còn phải hop online trên Zôm với team nữa", "clean": "này, t ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "hiom nay dhị Mai ko đổi phòng học szng tòa nhà mới được, ltá nữa keor trễ deadline nộp report cho mẩnge mat", "clean": "hôm nay chị Mai ko đổi phòng học sang tòa nhà mới được, lát nữa kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "t nghĩ doo phim cũ quá vat theen cách dkeenx k được duyên lamsw", "clean": "t nghĩ do phim cũ quá và thêm cách diễn k được duyên lắm", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "chổ 5ao cúp từ 7h sáng tới 6h chiều tzo khùng luôn", "clean": "chổ tao cúp từ 7h sáng tới 6h chiều tao khùng luôn", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "thatjj sự là t ko đổi phògn học sanh tòa nhà mới được vfi toisss nay còn phải hopy online txên Zoom goiws team naữ", "clean": "thật sự là t ko đổi phòng học sang tòa nhà mới được vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "mình cũng đã rất stress tgian qua vì đấu trahn đợt 1 .", "clean": "mình cũng đã rất stress tgian qua vì đấu tranh đợt 1 .", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hie ta mik chưa nhan được lich hẹn de gửi feedback cho manager", "clean": "hiện tại mik chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "so qua huhu , t hay mơ thay my canh na lam .", "clean": "sợ quá huhu , t hay mơ thấy mấy cảnh này lắm .", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "có ca muc bento t moi ăn hôm qua", "clean": "có cả mực bento t mới ăn hôm qua", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "thương , anh trai ági gì quen hết", "clean": "thương , anh trai gái gì quen hết", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ko cos tải tiktok gấm vaog xen ko coss thoải nais", "clean": "ko có tải tiktok bấm vào xem ko có thoải mái", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "biéwt đou ngiu còn đang đi học :))))", "clean": "biết đou ngiu còn đang đi học :))))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ng iu a chưa tot nghiệp cap 3 :))))))))))", "clean": "ng iu a chưa tốt nghiệp cấp 3 :))))))))))", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "này team mnìh chuă nhận dduowcn lịch hẹn để gửi fêdback cho manager", "clean": "này team mình chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "thi thoang nho nho quên quên , hoang lkan khi tap nguoi la , k nho duoc nguoi thân , ăn vao thi nôn", "clean": "thi thoảng nhớ nhớ quên quên , hoảng loạn khi gặp người lạ , k nhớ được người thân , ăn vào thì nôn", "regime": "lazy_unaccented", "num_errors": 13}
+{"noisy": "này, nhóm nghiên cứu chưa đối chiếu xong bảng ngậ sachss, nhớ nhờ mẻnto review kỹ phần benchmảk nha", "clean": "này, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "tôi thay bai này va tưởng tượng ko ra cam giac duoc tha thính", "clean": "tôi thấy bài này và tưởng tượng ko ra cảm giác được thả thính", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "chi ơi no bang me trường tư r nè chi", "clean": "chị ơi nó bằng mẹ trường tư r nè chị", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "toy hông cần noi mà ẹm iu của toy ựt order to phorw nhuw ý thích cua? toy hhưng sau đó mẹ sẽ coh m n trong quán đó biết toy ăn tô phowg ko rau ko hành ko giác ko bánh", "clean": "toy hông cần nói mà mẹ iu của toy tự order tô phở như ý thích của toy nhưng sau đó mẹ sẽ cho m n trong quán đó biết toy ăn tô phở ko rau ko hành ko giác ko bánh", "regime": "mixed_bidirectional", "num_errors": 10}
+{"noisy": "gòy sin lôic , dc chưa", "clean": "gòy sin lỗi , dc chưa", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "à quên, t ko lên thuw viện chieeud nay được đazu vì ddeer sáng mai gui feedback cih tiết cho bêh khhách hàng", "clean": "à quên, t ko lên thư viện chiều nay được đâu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "chi thu xemmm , em phu hoa lai chim cho hhhhh", "clean": "chị thử xemmm , em phụ hoạ lai chim cho hhhhh", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "mua ủlta 23 hoặc note 20 + đi mng ưi", "clean": "mua ultra 23 hoặc note 20 + đi mng ưi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ba gai noi vay cũng k oan dau a", "clean": "bác gái nói vậy cũng k oan đâu ạ", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "gồi nhro uoonsg suẵ quá tr k sao , ớln lên tu dưng k dung nạp đc lactose , thành ra nhhir uống tra` sữa", "clean": "hồi nhỏ uống sữa quá tr k sao , lớn lên tự dưng k dung nạp đc lactose , thành ra nghỉ uống trà sữa", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "thif ra tufw trc đến h t drã xwm show sai cacha hả", "clean": "thì ra từ trc đến h t đã xem show sai cách hả", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "tau thấy mìjh trong đây :)))", "clean": "tau thấy mình trong đây :)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chuc mung gđ em oanh dung long nguoi không phu", "clean": "chúc mừng gđ em oanh đúng lòng người không phụ", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "caiss viên này chắc chắn sach lunnn", "clean": "cái viên này chắc chắn sạch lunnn", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "that su la tui minh phai sao lưu toan bo cơ so du lieu vi de sang mai gui feedback chi tiet cho bên khach hang", "clean": "thật sự là tụi mình phải sao lưu toàn bộ cơ sở dữ liệu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 18}
+{"noisy": "the la ko biet zì nha", "clean": "thề là ko biết zì nha", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "hnao đi xen phim này", "clean": "hnao đi xem phim này", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hiẹn tại t chua3 nhận được lich hẹn để giử fêdback cho manager", "clean": "hiện tại t chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "t dag fhuan bị noi dung cho buoi bao ve, lat nua nho nhờ mentor rêviư ky phần benchmark nha", "clean": "t đang chuẩn bị nội dung cho buổi bảo vệ, lát nữa nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "gà vừa qua 3 tai lại gặp hgay phạm hhái tuế", "clean": "gà vừa qua 3 tai lại gặp ngay phạm thái tuế", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "góc nhìn kì quái này en từ chối tiếp thu", "clean": "góc nhìn kì quái này em từ chối tiếp thu", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chiều mai mik đang hòa thiện báo cáo trong fỏlde chung trên sêvr", "clean": "chiều mai mik đang hoàn thiện báo cáo trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "hôm này t vừaa hoàn tất thủ tục nghiệm thk dự áán nên ẻko treex deadline noopm repỏt cho mẩnge maast", "clean": "hôm nay t vừa hoàn tất thủ tục nghiệm thu dự án nên kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 10}
+{"noisy": "say bố thi luật cứ ntn cho t", "clean": "sau bố thi luật cứ ntn cho t", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "uoc , bờ mông quếyn rũ", "clean": "ulc , bờ mông quyến rũ", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chiều mai mik cần đối chiếu lại số liệu để gửi feedback cho manager", "clean": "chiều mai mik cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ủa lát nữa nè đúng vị trí của mày luôn", "clean": "ủa lát nữa nè đúng vị trí của mày luôn", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "xong đến lúc lên phường r lại xin lỗi rối rít", "clean": "xong đến lúc lên phường r lại xin lỗi rối rít", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chả bù t cái gì cũg ăn được hết mà đéo có ny", "clean": "chả bù t cái gì cũg ăn được hết mà đéo có ny", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều mai team mình đang hoàn thiện báo cáo để gửi feedback cho manager", "clean": "chiều mai team mình đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "loại này cứ phải đem ra công an , đi giám định thương tích rồi cho ra toà thì mới khôn ra đc", "clean": "loại này cứ phải đem ra công an , đi giám định thương tích rồi cho ra toà thì mới khôn ra đc", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chứ 4 hộp e súc miệng", "clean": "chứ 4 hộp e súc miệng", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ê team AI vừa chỉnh sửa lại bố cục trang chủ, nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "ê team AI vừa chỉnh sửa lại bố cục trang chủ, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bieets mặc cái nào rùi nhớ", "clean": "bieets mặc cái nào rùi nhớ", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bảo địa điểm ở trong tp nhưng lúc nhận lại là ở ngoại ô , hành động trả thù sai nhưng chủ nhà sống lỗi trc nha", "clean": "bảo địa điểm ở trong tp nhưng lúc nhận lại là ở ngoại ô , hành động trả thù sai nhưng chủ nhà sống lỗi trc nha", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "lm học sinh trung bình thì có j là sai vậy ạ ??", "clean": "lm học sinh trung bình thì có j là sai vậy ạ ??", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại t đang hoàn thiện báo cáo trước buổi meeting tuần tới", "clean": "hiện tại t đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, kẻo trễ deadline nộp report cho manager mất", "clean": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, kẻo trễ deadline nộp report cho manager mất", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ai tóm tắt lại vụ này hộ mih đc không ạ", "clean": "ai tóm tắt lại vụ này hộ mih đc không ạ", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "t cần rà soát kỹ các điều khoản hợp đồng, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "t cần rà soát kỹ các điều khoản hợp đồng, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "thaajt sự lfa team AI chưa tải dduowch booj trọng số mo hình, ngoài ra kẻo trễ deadline nộp repỏt cho manager mất", "clean": "thật sự là team AI chưa tải được bộ trọng số mô hình, ngoài ra kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "coi chungfw nha cucjj vàny", "clean": "coi chừng nha cục vàng", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "ssao nhìn mặt nso cứ khớp khớp vs aam thanh =)))", "clean": "sao nhìn mặt nó cứ khớp khớp vs âm thanh =)))", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "cta nên thay doi cach nchuyen", "clean": "cta nên thay đổi cách nchuyen", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "chiều mai t chưa nhanjjj được lịch ẹhn trong fỏlde chung trên sêvr", "clean": "chiều mai t chưa nhận được lịch hẹn trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "coi ccái mtặ biếc hưởng fhê", "clean": "coi cái mặt biếc hưởng ghê", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chưa start dãd upd r :)))))", "clean": "chưa start đã úp r :)))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "ngta con xinh thi tui con mê :))))", "clean": "ngta còn xinh thì tui còn mê :))))", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "cgij là bóng lonv xiên", "clean": "chị là bóng long xiên", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "này, ang Tuấn chưa tải được bọk trong5 số mô hình, tối nay còn phảu họp online treen Zôm với team nua", "clean": "này, anh Tuấn chưa tải được bộ trọng số mô hình, tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "tậht sự là t chưa xử lys xong ỗli đăng nhapjjj, ngoài ra để sáng mai guirw feedback chi tếit chk bên khách yàng", "clean": "thật sự là t chưa xử lý xong lỗi đăng nhập, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "chi Mai chưa doi cheu xong bảng ngân sach, keo tre deadline nop repỏt cho mẩnge mat", "clean": "chị Mai chưa đối chiếu xong bảng ngân sách, kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "thễ thì phai ll đẻ thêm cho ông đuắ con gái đi", "clean": "thế thì phải lo đẻ thêm cho ông đứa con gái đi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "thật sự là t đang phân tích nguyên nhân giảm donah th8 vì xong xuôi thì merge pull rếqut rồi chạy tét lại nhé", "clean": "thật sự là t đang phân tích nguyên nhân giảm doanh thu vì xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "phòng mifnh chưa tuổi dì luôn =))))", "clean": "phòng mình chưa tuổi dì luôn =))))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chieu mai mik can doi chiếu lai số lieu trước buổi meeting tuần toi", "clean": "chiều mai mik cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "z mà nhiều đứa loojn quài", "clean": "z mà nhiều đứa lộn quài", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "3 hôm nuq lai co bai thư ki truong hiep hoi xxx di lên bằng quan he boi vac quan chuc khac thi t cuoi ẻ", "clean": "3 hôm nữa lại có bài thư kí trưởng hiệp hội xxx đi lên bằng quan hệ với các quan chức khác thì t cười ẻ", "regime": "lazy_unaccented", "num_errors": 16}
+{"noisy": "chieu mai mik chưa nan duof licu hen truoc buổi meeting tuan toi", "clean": "chiều mai mik chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "pha lay vk thôi chu gay qua roi", "clean": "phải lấy vk thôi chứ gầy quá rồi", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "cnò vuq cảu tkoi nữa", "clean": "còn vú của tôi nữa", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "đề nghi bhl vieejf nam cho var vafo cuộc , ý em là vả luôn ạ", "clean": "đề nghị bhl việt nam cho var vào cuộc , ý em là vả luôn ạ", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "phim kiểu nayr bâyy h bị chê là dungd", "clean": "phim kiểu này bây h bị chê là đúng", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chipu hats ok r nè mê", "clean": "chipu hát ok r nè mê", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "iem hạnh puck qua nà ck iu ơi", "clean": "iem hạnh puck quá nà ck iu ơi", "regime": "lazy_unaccented", "num_errors": 1}
+{"noisy": "hạt giống cua vn thaatj tuyệt vời e xungsw đáng nhaajn nhungwz phân quuà cuag manjh thường quân .", "clean": "hạt giống của vn thật tuyệt vời e xứng đáng nhận những phần quà của mạnh thường quân .", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "t phải share 10 kần cái lật mtặ mêm nỳ :))", "clean": "t phải share 10 lần cái lật mặt meme này :))", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "này t đang hoàn thieejn baoe cáo dểd gửi fêdback cho mẩnge", "clean": "này t đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "không dfấm vì nể mặt thôi , vdv thua , bhl đấm cnũg thuq nốt thì nhục hcết mất .", "clean": "không đấm vì nể mặt thôi , vdv thua , bhl đấm cũng thua nốt thì nhục chết mất .", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "bn thân của chúng mìh", "clean": "bn thân của chúng mình", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "dắt con sang đường mà k cầm tay coh chịu chết", "clean": "dắt con sang đường mà k cầm tay con chịu chết", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hiện tại mik can doi chiếu laj so lie7 trong folder chung trên server", "clean": "hiện tại mik cần đối chiếu lại số liệu trong folder chung trên server", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "này team mình đqng hoanff thiện báo cáo trước buồi mêting tuần tới", "clean": "này team mình đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "à quên, anh Tuấn ko lên thu7 viện chiêuc nay đưcợ đâu, ngoìa rs kẻo tre deadline nộp report cho manager mất", "clean": "à quên, anh Tuấn ko lên thư viện chiều nay được đâu, ngoài ra kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "hảo hán , lại deược come bưng nuocws rót tận ồmm r", "clean": "hảo hán , lại được cơm bưng nước rót tận mồm r", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "sao ko bao gio thấy con mii cơm me voi bo z", "clean": "sao ko bao giờ thấy con mời cơm mẹ với bố z", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "xim nos còn không hco đây lày", "clean": "xin nó còn không cho đây lày", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "đẹp trong vel á chài", "clean": "đẹp trong veo á chài", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "nhớ dedo kính nha c :))", "clean": "nhớ đeo kính nha c :))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hình như buasx tinhs c0i hả", "clean": "hình như bữa tính coi hả", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "bàn tzy của nhữgn người làm nghề xh", "clean": "bàn tay của những người làm nghề xh", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chieu mai team minh dang hoàn thiện bao cao truoc buoi meeting tuan toi", "clean": "chiều mai team mình đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 9}
+{"noisy": "hieejn taii team mình cần điố chiếu lại số liệu đwẻ gửi fêdback cho mẩnge", "clean": "hiện tại team mình cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "dậy grong mơ ròi á :))", "clean": "dậy trong mơ ròi á :))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "eem iu chị nhứt", "clean": "em iu chị nhứt", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chi ddeer khổ z nè", "clean": "chi để khổ z nè", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chòi ơi cứu tui chòi woi", "clean": "chòi ơi cứu tui chòi ơi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "kgông có cem tóp tpó naữ hihi", "clean": "không có xem tóp tóp nữa hihi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "thật sự là nhóm nghieen cứu đang phân tích nguyeen nhân giảm doanh thu, vì API thanh toanw bnê dối tác đang gặp bug nhỏ", "clean": "thật sự là nhóm nghiên cứu đang phân tích nguyên nhân giảm doanh thu, vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "nay, team AI vua hoan yat thu tuc nghiem thu du an vi de sang mai gui fêdback chi tiet cho bên khach hang", "clean": "này, team AI vừa hoàn tất thủ tục nghiệm thu dự án vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 17}
+{"noisy": "âlu lâu tui hơi đơ ae thôngg cam", "clean": "lâu lâu tui hơi đơ ae thông cảm", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "ê mk ko kịp gial hàng teong buổi sang rồi, nhớ nhờ mentor review kỹ phan` benchmark nha", "clean": "ê mk ko kịp giao hàng trong buổi sáng rồi, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "hieejn tại team minhf chuwa bhận đđược lịch hẹn trong folder chung treej server", "clean": "hiện tại team mình chưa nhận được lịch hẹn trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "thấy cũng sắp gòi dod :')", "clean": "thấy cũng sắp gòi đó :')", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "anh ơi đọc đi , khổ tâhn ông kể chuyện v ấy", "clean": "anh ơi đọc đi , khổ thân ông kể chuyện v ấy", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "quan tâm về giá vé mà ko thay nói zị", "clean": "quan tâm về giá vé mà ko thấy nói zị", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "vô gảii truý cuối tầun nè", "clean": "vô giải truý cuối tuần nè", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hát trg phonfg 6hi bị nguyên phòng nhnì mà kh bt", "clean": "hát trg phòng thi bị nguyên phòng nhìn mà kh bt", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "nhổ răng khoin cũng coi là phẫu thuật nhor nhỉ", "clean": "nhổ răng khôn cũng coi là phẫu thuật nhỏ nhỉ", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "mqh đê qug kie6n1 thức mới ãđ đc tiếp thu", "clean": "mqh đệ quy kiến thức mới đã đc tiếp thu", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "ddock cái này tự nhiên nhớ tới vụ mắt kính ủca c hán", "clean": "đọc cái này tự nhiên nhớ tới vụ mắt kính của c hân", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "m t với hnân viên thì công t7 cũng văn háo quá", "clean": "m t với nhân viên thì công ty cũng văn hoá quá", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "này, chị Mai vừa hoàn tất thut tũ nghiệm thu dự án nên kẻo trễ dêadlin nộp repỏt cho manager mất", "clean": "này, chị Mai vừa hoàn tất thủ tục nghiệm thu dự án nên kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "chieu mai team minh dang hoan thien bao cao trong folder chung trên server", "clean": "chiều mai team mình đang hoàn thiện báo cáo trong folder chung trên server", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "các wm thấy tô như nao", "clean": "các em thấy tôi như nào", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chieu mai mik dang hoan thiện bao cao de gui feedback cho manager", "clean": "chiều mai mik đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "bnọ minuf cũng hưởng tide pink", "clean": "bọn mình cũng hưởng tide pink", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chie mai mik cn đối chieu lai số lieu trong fỏlde chung trên server", "clean": "chiều mai mik cần đối chiếu lại số liệu trong folder chung trên server", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "iu lsau nma t chưa lm v vs m bwo h :3", "clean": "iu lâu nma t chưa lm v vs m bao h :3", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "việt nam như zay laq giỏi là lẹ", "clean": "việt nam như zay là giỏi là lẹ", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hôm nay mk ừva hoàn tất thủ tục nghiệm thu ựd án, lats nữa vì API thanh toasn bnê đối tác đang gapjw bug nhỏ", "clean": "hôm nay mk vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "đấy ms là người chồng quỗc dnâ chứ ai như …..", "clean": "đấy ms là người chồng quốc dân chứ ai như …..", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chị bieest em nghxi vậy nên c thương em lamsw em à", "clean": "chị biết em nghĩ vậy nên c thương em lắm em à", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chacss là ko đc roài", "clean": "chắc là ko đc roài", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "xn lỗi con , lanfff sua mẹ vẫn thế", "clean": "xin lỗi con , lần sau mẹ vẫn thế", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "na team mình cwn doi chieu lai so lieu truoc buoi meeting tuan toi", "clean": "này team mình cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "hôm nay tụi minh dang phân ticj nguyên nhân giảm doanh thu nên keo tre deadline nop repỏt cho manager mat", "clean": "hôm nay tụi mình đang phân tích nguyên nhân giảm doanh thu nên kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "nyà mik chưa nhận được lịch hẹh trươcz buổi meeting tuần tới", "clean": "này mik chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "nỳa mik ddwng hoanr thiện báo cáo trưỡc buổi mêting tua62j tới", "clean": "này mik đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "tui thichss bse này lắm á tr", "clean": "tui thích bé này lắm á tr", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "a quên, tui minh chưa xu ly xong loi dang nhap, lay bua vi API thanh toan bên doi tac dang gap bug nho", "clean": "à quên, tụi mình chưa xử lý xong lỗi đăng nhập, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "lazy_unaccented", "num_errors": 17}
+{"noisy": "tóc 2 chị dài nè thử sucsw đi", "clean": "tóc 2 chị dài nè thử sức đi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "qa la doi tra khum th chap nhan", "clean": "quá là dối trá khum thể chấp nhận", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "co nhung thanh phn nay thì vuoi cà phơ moi dam da duc bo ha", "clean": "có những thành phần này thì buổi cà phơ mới đậm đà được bồ ha", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "cho đđi trại b ah", "clean": "cho đi trại b ah", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "con dùng ít em sợ hết hạn vứt đi lại phí nên uống hộ hoy mà", "clean": "con dùng ít em sợ hết hạn vứt đi lại phí nên uống hộ hoy mà", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ngàn lần anh íu đuối", "clean": "ngàn lần anh íu đuối", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này thì cướp vợ a này", "clean": "này thì cướp vợ a này", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này t đang hoàn thiện báo cáo trong folder chung trên server", "clean": "này t đang hoàn thiện báo cáo trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "xưa mẹ mình bảo , đừng cmt chửi thề vs bạn bè trên mạng ngta quánh giá", "clean": "xưa mẹ mình bảo , đừng cmt chửi thề vs bạn bè trên mạng ngta quánh giá", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hên là 2 anh chị nhà t không lên phim thôi", "clean": "hên là 2 anh chị nhà t không lên phim thôi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại t cần đối chiếu lại số liệu trước buổi meeting tuần tới", "clean": "hiện tại t cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hầu như ai cx tin là vậy", "clean": "hầu như ai cx tin là vậy", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "à quên, team AI chưa đối chiếu xong bảng ngân sách, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "à quên, team AI chưa đối chiếu xong bảng ngân sách, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "làm ziệc năng suất đi keo", "clean": "làm ziệc năng suất đi keo", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này t chưa nhận được lịch hẹn trước buổi meeting tuần tới", "clean": "này t chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "clean": "này, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này, tụi mình ko lên thư viện chiều nay được đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "clean": "này, tụi mình ko lên thư viện chiều nay được đâu vì nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "nói thôi chứ cũng lười để tâm típ lắm tại nói hết ròi nên quên theo luôn :))", "clean": "nói thôi chứ cũng lười để tâm típ lắm tại nói hết ròi nên quên theo luôn :))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ngày xưa hồi nhỏ đi học ko có cặp xách phải đựng bằng túi cám con cò .", "clean": "ngày xưa hồi nhỏ đi học ko có cặp xách phải đựng bằng túi cám con cò .", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "giả bộ cuowfi tronh đth =)))", "clean": "giả bộ cười trong đth =)))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "tui cũgn tính dị ă myấ bà ơi", "clean": "tui cũng tính dị ă mấy bà ơi", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "“ m ko có nàh hả ”", "clean": "“ m ko có nhà hả ”", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "nếu k mời lại bị nosi là tạo wao ko mời , mời rồi thì bị nói lar lam2 tieefj =))", "clean": "nếu k mời lại bị nói là tại sao ko mời , mời rồi thì bị nói là làm tiền =))", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "chieeuf nnay t ko đổi phongfff học sang òta nhà moiwz được nen đẻw ságn mai gửi feedback ci tiết hco bệ khasch hàgn", "clean": "chiều nay t ko đổi phòng học sang tòa nhà mới được nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 13}
+{"noisy": "bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, xnog xuooi thì mểg pull rếqut rồi chạy test laijj nhé", "clean": "bên VNG vừa hoàn tất thủ tục nghiệm thu dự án, xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "th thif chảnh tí v :)))", "clean": "th thì chảnh tí v :)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "cũng k được hzats házt bới bơi đồ ăn", "clean": "cũng k được hất hất bới bới đồ ăn", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "nafy, anh Tuấn chưa xử lý xong kooix đăng nậhp, nhớ nhờ mentor rêviư kỹ phần benchmảk nha", "clean": "này, anh Tuấn chưa xử lý xong lỗi đăng nhập, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "xni lũi t kà capgỉl", "clean": "xin lũi t là capgirl", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "đi học quaqn sự nma nhớ 10 en kiểu :v", "clean": "đi học quân sự nma nhớ 10 em kiểu :v", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "ny giờ mới học lopsss 4 cứ từ ừt", "clean": "ny giờ mới học lớp 4 cứ từ từ", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "nguoifw c tâm linh hãy giúp chúng e giaid thicgs trường hợp nayr", "clean": "người c tâm linh hãy giúp chúng e giải thích trường hợp này", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "h các em ddoiwj tan học ra truowcs cổng trường mua xdồ ăn vặt hết rồi", "clean": "h các em đợi tan học ra trước cổng trường mua đồ ăn vặt hết rồi", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "con pé hang xom nha tui cung the =))))", "clean": "con pé hàng xóm nhà tui cũng thế =))))", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "nayf mik cần đối chiếu lai số lieeuj đrẻ gửi feedback cho manager", "clean": "này mik cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "chieuff jai mik chưa nhan đực lịch hẹn trong folder dhung trên sêvr", "clean": "chiều mai mik chưa nhận được lịch hẹn trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "chiều nay been VNG phải sao lưu townf bôm cơ sở dữ lệiu vì ốti nay còn phải họp online trên Zôm với team nữa", "clean": "chiều nay bên VNG phải sao lưu toàn bộ cơ sở dữ liệu vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "nói cho zui mieng thui", "clean": "nói cho zui miệng thui", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hiện tại mik đang hoàn thiện bao1 cáo ểđ gửi fêdback xho mẩnge", "clean": "hiện tại mik đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "anh Tuấn vừa chỉnh sửa lại bố cục trang chủ vì xong xuôi thì merge pull request roi chany test lại nhé", "clean": "anh Tuấn vừa chỉnh sửa lại bố cục trang chủ vì xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "ai chụp hìhn nhà mình ddasng lên đây z :)))", "clean": "ai chụp hình nhà mình đăng lên đây z :)))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "cơ mà ciá tíhn ngựa ngựa thích nổi bật xho nên đống soh của t toafn màu deor :))) nhiều khi trông già là do nănb lucjw , tự t tajo nêb đó , kkk", "clean": "cơ mà cái tính ngựa ngựa thích nổi bật cho nên đống son của t toàn màu đỏ :))) nhiều khi trông già là do năng lực , tự t tạo nên đó , kkk", "regime": "mixed_bidirectional", "num_errors": 10}
+{"noisy": "ê tụi mình chưa xử lý xonf lỗi đăng nhập, kero trễ dêadlin nộp report cho mẩnge mất", "clean": "ê tụi mình chưa xử lý xong lỗi đăng nhập, kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "ê team AI chưa ốđi chiếu xong bảng gnân sách, lát nuaxw để sangsss mai gửi feedback chi tiết hco veen khachd hàng", "clean": "ê team AI chưa đối chiếu xong bảng ngân sách, lát nữa để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "à quên, anh Tuấn ko kịp giao hàng trong buổi sáng rồii nnê kẻo trễ deadline nộp report cho manager ấmt", "clean": "à quên, anh Tuấn ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "cho macjw thử xem chẹc cih k", "clean": "cho mặc thử xem chẹc chi k", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hiện tại mik chưa nhanjjj dduowcn lichj hẹn trược buổi meeting tuần towis", "clean": "hiện tại mik chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "cha1c8 nhieeuf lần ọgi ddueejn qua ns giọng cha nên nó mới cay cú v", "clean": "chắc nhiều lần gọi điện qua ns giọng cha nên nó mới cay cú v", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "chieu nay tui minh chưa xu ly xong loi dan nhap vi de sang mai gui feedback chi tiet cho bên khách hang", "clean": "chiều nay tụi mình chưa xử lý xong lỗi đăng nhập vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 14}
+{"noisy": "camss ơn ad , có lẽ ddocj bài này xont e phải coi lai bản thân :/", "clean": "cám ơn ad , có lẽ đọc bài này xong e phải coi lại bản thân :/", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "khônv 1 tn hay cucộ gọi ddeed din hõna ahy nío khó với mình kni k đsung hnẹ hơn nxuă cs tiền đi ăn , đi ch9wi maf không chịu trả xho minfh ....", "clean": "không 1 tn hay cuộc gọi để xin hoãn hay nói khó với mình khi k đúng hẹn hơn nữa có tiền đi ăn , đi chơi mà không chịu trả cho mình ....", "regime": "mixed_bidirectional", "num_errors": 16}
+{"noisy": "suy nghĩ nên rep nnao nhiều quá nênn tôi quyết ddinhh ghót luôn", "clean": "suy nghĩ nên rep nnao nhiều quá nên tôi quyết định ghost luôn", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "nhõm nghien cứu ko đổi phnòg học sang tòa nhà mới dược, lát nữa tối nay còn phải họp online trên Zôm với team nu7a4", "clean": "nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "tsng ciong an àvo cho chug nó lê phường đi", "clean": "tang công an vào cho chug nó lên phường đi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "cừ mún bah cái nết lun", "clean": "cừ mún bay cái nết lun", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "cỡ nào duws dị =)))", "clean": "cỡ nào dữ dị =)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "phải làm z thoy , chư pá lực học hnàh quá rồi", "clean": "phải làm z thoy , chứ áp lực học hành quá rồi", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "à quên, tụi mìhn ddsng phhân tích nguyen nhân giảm doanh thj, ngoaiv ra tkói nay cnò phairr họ online trên Zôm voisw team nũw", "clean": "à quên, tụi mình đang phân tích nguyên nhân giảm doanh thu, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 13}
+{"noisy": "t chưa tai duoc bo trong so mô hinh, keo tre deadline nop report cho manager mat", "clean": "t chưa tải được bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "thậật sự là mk ko đôie phògn hkcj sang tòa nhà mới duocd vì nhows nhờ mẻnto rêviư kỹ phần benchmảk nha", "clean": "thật sự là mk ko đổi phòng học sang tòa nhà mới được vì nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "ôông e tui cũng tay buộc cho tui , dù phzri nhờ và nó cũng lèm èbm nưhng vẫn thấy thằng nhỏ dễ huông .", "clean": "ông e tui cũng hay buộc cho tui , dù phải nhờ và nó cũng lèm bèm nhưng vẫn thấy thằng nhỏ dễ huông .", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "có there đừng hú k , giâtu mình thật sự", "clean": "có thể đừng hú k , giật mình thật sự", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hang đẳng thuwcs đáng nhớ , thuộc từ hồi hk 1 tới cuối kir 2 giỉ bt thì quên mtấ 4 casi cuoosi", "clean": "hằng đẳng thức đáng nhớ , thuộc từ hồi hk 1 tới cuối kì 2 giải bt thì quên mất 4 cái cuối", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "này, team AI ko lên thư viện chieeut nzy được đâu, ngoafi ra nhớ nhờ mẻnto rêviư kyxx phần benchmảk nha", "clean": "này, team AI ko lên thư viện chiều nay được đâu, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "à qêun, bên VNG dhuă tải được bô tọrng số mop hình vì vì API thanh toams bên đối tác đang gặp bug nhỏ", "clean": "à quên, bên VNG chưa tải được bộ trọng số mô hình vì vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "đọc cmt cừi loi mu", "clean": "đọc cmt cừi lòi mu", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hôm náy mk đagn chuẩn bị nội dunv xho buổi bảảo vêi vì để sangs mai gửi feedback xhi tiết cho bên khách hang", "clean": "hôm nay mk đang chuẩn bị nội dung cho buổi bảo vệ vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "ủa tui bình định mfa tui nói bth maf trời :))))", "clean": "ủa tui bình định mà tui nói bth mà trời :))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "sống chết qtrong dell j , mèo kiav :))", "clean": "sống chết qtrong dell j , mèo kìa :))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "2 quả hồgn xieem xanh trong tur chacwa cũng ntn r =)))", "clean": "2 quả hồng xiêm xanh trong tủ chắc cũng ntn r =)))", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "đây conf đi đòi nợ hộ lão ck", "clean": "đây còn đi đòi nợ hộ lão ck", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "nè x3m boof ngta nè chứ sao cwú chúc ngta thưc dui khoong z", "clean": "nè xem bồ ngta nè chứ sao cứ chúc ngta thức dui không z", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "a có hhư d hong", "clean": "a có như d hong", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "có c moè liếm ass in ma hoúe =)))", "clean": "có c moè liếm ass in ma house =)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "à quên, team AI chưa ảti được bộ trọng doos mô hnhf, ngosif rs xong xuôi thì mểg pull request rồi chạy tét lji nhé", "clean": "à quên, team AI chưa tải được bộ trọng số mô hình, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "cho mình xun têm nhcạ vs mn ơi", "clean": "cho mình xin tên nhạc vs mn ơi", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "hu ơi co thay gan giong tui c k ?", "clean": "hậu ơi có thấy gần giống túi c k ?", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "à quen, team AI đang phấn tích nguyên nhâm giảm doanh thu nên nhowe nhờ mẻnto rêviư kỹ phần benchmảk nha", "clean": "à quên, team AI đang phân tích nguyên nhân giảm doanh thu nên nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "nhóm nghiên cứu vua hoan tất tu tuc nghiem thu du an, kẻo trễ deadline nop report cho manager mat", "clean": "nhóm nghiên cứu vừa hoàn tất thủ tục nghiệm thu dự án, kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 9}
+{"noisy": "đừng hoid tại sai mừn mất tích nhó bạn êyu", "clean": "đừng hỏi tại sao mừn mất tích nhó bạn yêu", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "cho e di lam voi :)", "clean": "cho e đi làm với :)", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "b nghĩ đẹp la đc gòi", "clean": "b nghĩ đẹp là đc gòi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "20 + rùi bố mẹ gọi coh top em bé + ko hành =))", "clean": "20 + rùi bố mẹ gọi cho tô em bé + ko hành =))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "theo ly thuyết thi năm sau mnh se co ny ro cuoi", "clean": "theo lý thuyết thì năm sau mình sẽ có ny rồi cưới", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "ddocj ca5 comment trqf ơo", "clean": "đọc cả comment trà ơi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "doi mau cho mat nha ck", "clean": "đổi màu cho mát nha ck", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "chiều nay aanh Tuấn phair sao luư toàn bộ co7 sở duwx lệiu vì ddeer sáng mai gửi feedback chi tietsss cho bên khách h2ang", "clean": "chiều nay anh Tuấn phải sao lưu toàn bộ cơ sở dữ liệu vì để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "chòi ơ9 thế cái gấic đợi e toisw uhi trút howi thowe mà ở vũ trụ khác chacsw t cs lỗi , đêm tự nhiên sầu ngang", "clean": "chòi ơi thế cái giấc đợi e tới khi trút hơi thở mà ở vũ trụ khác chắc t có lỗi , đêm tự nhiên sầu ngang", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "hiền tại team mình cần đối chiếu lại số lieeju trog folder cjung 6rên sêvr", "clean": "hiện tại team mình cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "nay, chi Mai chưa tải duoc bo trong so mô hinh, ngoa ra xong xuôi thì merge pull request ro chay test kai nhé", "clean": "này, chị Mai chưa tải được bộ trọng số mô hình, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "vif kiêu4 nếu ko chiu nói ra thì sẽ khó có theer hiểu nhau được ạ", "clean": "vì kiểu nếu ko chịu nói ra thì sẽ khó có thể hiểu nhau được ạ", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "ghat su la dhi Mai dang phân tich nguyên nhân giam doanh thu, ngoai ra xong xuôi thi merge pull request roi cha7 tét lại nhé", "clean": "thật sự là chị Mai đang phân tích nguyên nhân giảm doanh thu, ngoài ra xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "chi chenh dung không a", "clean": "chị chenh đúng không ạ", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "anh Tuấn chưa tai duoc bo trong so mô honh, ngoai ra nho nhờ mentor review ky phan benchmark nha", "clean": "anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "ê bên VNG ko do phong hoc sang toa nha moi duoc, vi API thanh toan bên đối tac dang gap bug no", "clean": "ê bên VNG ko đổi phòng học sang tòa nhà mới được, vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "lazy_unaccented", "num_errors": 13}
+{"noisy": "tôi bị lz6ý ắcp 2 đệin tnoại , bà ấy còn samg q7 bị phát hiện mà ng dân", "clean": "tôi bị lấy cắp 2 điện thoại , bà ấy còn sang q7 bị phát hiện mà ng dân", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "này team mìhn dang hoàn thiiện baso cáo trong folder chnug trên server", "clean": "này team mình đang hoàn thiện báo cáo trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "ê anh Tuấn dang phân tich nguyên nhân giam doanh thu, lat nua vì API thanh ton bên doi tac dang gap bug nho", "clean": "ê anh Tuấn đang phân tích nguyên nhân giảm doanh thu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "lazy_unaccented", "num_errors": 11}
+{"noisy": "me ck t mua thit nac cho t", "clean": "mẹ ck t mua thịt nạc cho t", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "bên VNG ko lên thwu viện chieefu may được đâu, lát nua74 tối nay conf phải họp online trên Zôm bới team nữa", "clean": "bên VNG ko lên thư viện chiều nay được đâu, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "qáu nà tâm huyết lun", "clean": "quá nà tâm huyết lun", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "muốh work-life bâlnce nhunge tư bản bari z laff vo0 tráhc nhiệm", "clean": "muốn work-life balance nhưng tư bản bảo z là vô trách nhiệm", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "trường tui cx bat luc 9h a ma mát lanh luôn", "clean": "trường tui cx bật lúc 9h á má mát lạnh luôn", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "chiều mai t cần đối chiếu laji số liẹwu ded gửi fêdback cho manager", "clean": "chiều mai t cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "xong xem như ko xem", "clean": "xong xem như ko xem", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "trái ngược với những người này thì tại sao có những người kêu bận đến nỗi 2-3 tn cũng k nt đc", "clean": "trái ngược với những người này thì tại sao có những người kêu bận đến nỗi 2-3 tn cũng k nt đc", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "đừng có hát là bả qlai r", "clean": "đừng có hát là bả qlai r", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "kiểu nó vậy đòi thì dị mà k đòi thì tức", "clean": "kiểu nó vậy đòi thì dị mà k đòi thì tức", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "này t chưa nhận được lịch hẹn trong folder chung trên server", "clean": "này t chưa nhận được lịch hẹn trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "lúc trc tui dùng xong nhìn màu nước lúc nào cũng xanh tui cảm thấy rất gớm nên bỏ dùng .", "clean": "lúc trc tui dùng xong nhìn màu nước lúc nào cũng xanh tui cảm thấy rất gớm nên bỏ dùng .", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chúc ng ck khbao giờ cưới của tôi", "clean": "chúc ng ck khbao giờ cưới của tôi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "t có sữa riêng nhưng t vẫn thích uống sữa lọ của con t hơn", "clean": "t có sữa riêng nhưng t vẫn thích uống sữa lọ của con t hơn", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "1 giờ trầm cảm bắt đầu", "clean": "1 giờ trầm cảm bắt đầu", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "nhắn đc là tốt gòi , đây gửi lời mời kết bạn chả thèm chấp nhận đây", "clean": "nhắn đc là tốt gòi , đây gửi lời mời kết bạn chả thèm chấp nhận đây", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "nhắn quá tr nhắn xong k thèm rep", "clean": "nhắn quá tr nhắn xong k thèm rep", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "mà con gái ngt giữ giá nữa chi :))))", "clean": "mà con gái ngt giữ giá nữa chi :))))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chơi với em hong ck ^^", "clean": "chơi với em hong ck ^^", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại team mình đang hoàn thiện báo cáo trong folder chung trên server", "clean": "hiện tại team mình đang hoàn thiện báo cáo trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "phải hiền từ đưa cho 1 cọc 1 nghìn", "clean": "phải hiền từ đưa cho 1 cọc 1 nghìn", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "mát me cái iu bà dà nhiều iieenf", "clean": "mát mẻ cái iu bà dà nhiều liền", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chiều nai t đang hoàn thieenj báo cáo để guiwr fêdback cho manager", "clean": "chiều mai t đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "hiện tai mik dang hoan thien báo cwo trước buoi meeting tuan toi", "clean": "hiện tại mik đang hoàn thiện báo cáo trước buổi meeting tuần tới", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "nma cãm giác sạch thật lol =))))))", "clean": "nma cảm giác sạch thật lol =))))))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chi Mai vua hoàn tất th tuc nhiem thu du an, lat nua tối nay con pai hol online trên Zoom voi team nữa", "clean": "chị Mai vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa tối nay còn phải họp online trên Zoom với team nữa", "regime": "lazy_unaccented", "num_errors": 13}
+{"noisy": "nafy team mình chưa nhận dduocjw lcịh hẹn trước buổi meeting tầun tới", "clean": "này team mình chưa nhận được lịch hẹn trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "như mình nhìu lhi btrai cả tuần k linê lạc là bth", "clean": "như mình nhìu khi btrai cả tuần k liên lạc là bth", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "sqo bằng thiếu 0.5 đậu đh hhaha", "clean": "sao bằng thiếu 0.5 đậu đh hhaha", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chắc hông coá ddaua ha", "clean": "chắc hông coá đâu ha", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "ho6m nay t ko lèn thư viện chiều nay được đầu nen keo rtễ dêadlin nọo repỏt cho manager mất", "clean": "hôm nay t ko lên thư viện chiều nay được đâu nên kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "à quên, tủi mình chưa ddoosi chieeus xohg bảng nbân sachss, nhlws nhờ mẻnto review kỹ phan benchmark nha", "clean": "à quên, tụi mình chưa đối chiếu xong bảng ngân sách, nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "mixed_bidirectional", "num_errors": 9}
+{"noisy": "hôm nay tụi minh chưa di chiếu xong bang ngân sách nên de sang mai gui fêdback chi tiet cho bên khach hàng", "clean": "hôm nay tụi mình chưa đối chiếu xong bảng ngân sách nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "lazy_unaccented", "num_errors": 9}
+{"noisy": "hoom nwy t vuwfw hoạn2 tất thur tục nghieejm thu dự án nêm để sang mai gửi feedback chj tếit choo bên khách hàng", "clean": "hôm nay t vừa hoàn tất thủ tục nghiệm thu dự án nên để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "mixed_bidirectional", "num_errors": 11}
+{"noisy": "hậu quả của vieecj oeo leyn giường hok thấy gì thú vik nên mở tủ lạnh", "clean": "hậu quả của việc leo lên giường hok thấy gì thú vị nên mở tủ lạnh", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "đang đau hongn có ng hté phuj camt ơn lawsm lun =)))", "clean": "đang đau họng có ng hét phụ cảm ơn lắm lun =)))", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "cho xin via cai coi ..... chứ lai 10 mắt thôi .", "clean": "cho xin vía cái coi ..... chứ lai 10 mắt thôi .", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "gis bo rim do de k bi goi lên bang", "clean": "giả bộ tìm đồ để k bị gọi lên bảng", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "qua nay cả phuong cùng vao nghiệp vụ chet cmnl", "clean": "quả này cả phường cùng vào nghiệp vụ chết cmnl", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "matsw t cay thì mặt mày cũng cay3", "clean": "mắt t cay thì mặt mày cũng cảy", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "khi đó banj sẽ k có ý nghĩ đó nx", "clean": "khi đó bạn sẽ k có ý nghĩ đó nx", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "trong tù k ai lấy nồi của b ddeer kho cá cả :)))", "clean": "trong tù k ai lấy nồi của b để kho cá cả :)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "xin thay mat ae47 xin lỗi chu tiem a .", "clean": "xin thay mặt ae47 xin lỗi chủ tiệm ạ .", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "rur bqnj bè đi chơi mà chả đứa naof đi thifff cũng thế r", "clean": "rủ bạn bè đi chơi mà chả đứa nào đi thì cũng thế r", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "chiều mai t cần đôiw chieeus lai số liệu trước bổui meeting tuần tới", "clean": "chiều mai t cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "haa mấy chsú này vanxxx đagn tuổi còn nai lắmm nhfa trường vaanc yên tâm yhu hoachj đc :))", "clean": "haa mấy cháu này vẫn đang tuổi còn nai lắm nhà trường vẫn yên tâm thu hoạch đc :))", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "mae y chang z tr", "clean": "má y chang z tr", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "fua nhat thì toàn do ăn với phong canh =))) 100 người cac dc 1 nguoi co ảnh mặt", "clean": "của nhật thì toàn đồ ăn với phong cảnh =))) 100 người chắc dc 1 người có ảnh mặt", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "chiều may mk ko kịp goao hàng trnog buổi sáng rồi nên kỏe trễ dêadlin nộộp repỏt cho manager mất", "clean": "chiều nay mk ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "ahn Tuấn chưa tải dduowch bộ trọng soos mko hình, kẻo trễ dêadlin npopj repỏt cho manager mất", "clean": "anh Tuấn chưa tải được bộ trọng số mô hình, kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "người tan ac roi cuoi cùng cung se bi khia thôi , hông có gi phai bat ngo hết á", "clean": "người tàn ác rồi cuối cùng cũng sẽ bị khịa thôi , hông có gì phải bất ngờ hết á", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "tuong chao hanh , ai ngo cơm choá .", "clean": "tưởng cháo hành , ai ngờ cơm choá .", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "igống vs t ck t gh6e", "clean": "giống vs t ck t ghê", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "pam đ gi cung phai nghe het bt chưa", "clean": "làm đ gì cũng phải nghe hết bt chưa", "regime": "lazy_unaccented", "num_errors": 5}
+{"noisy": "neen làm ơn khne ng minhg thích nhưng bơtq đ lấy ngoừi người kkhác thích để làm bàn dap nâng idol mình lên nha", "clean": "nên làm ơn khen ng mình thích nhưng bớt đi lấy người người khác thích để làm bàn đạp nâng idol mình lên nha", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "500 triệu làm gì cow a chỉ có 500 tyr thôi kk", "clean": "500 triệu làm gì có a chỉ có 500 tỷ thôi kk", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "này team mình cần ốđi hciếu lại soso lieeuj teong folder chung trên server", "clean": "này team mình cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "này t caanf ddoos8 chiếu lại số liệu trước buổi meeting tầun tới", "clean": "này t cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "team AI ko đổi phòng học sang tòa nhả mới được, nfoai2 rw tôi nay còn phải họp online trên Zoom với team nuwxa", "clean": "team AI ko đổi phòng học sang tòa nhà mới được, ngoài ra tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "à quên, nhóm nghiên cu8 chưa doi chiếu xong bang ngân sach, ngoài ra nho nhờ mentor review ky phan benchmark nha", "clean": "à quên, nhóm nghiên cứu chưa đối chiếu xong bảng ngân sách, ngoài ra nhớ nhờ mentor review kỹ phần benchmark nha", "regime": "lazy_unaccented", "num_errors": 7}
+{"noisy": "sau anh mua x2 lên nhé , vi nha co 2 em be ah", "clean": "sau anh mua x2 lên nhé , vì nhà có 2 em bé ah", "regime": "lazy_unaccented", "num_errors": 4}
+{"noisy": "nạc t ăm và mỡ c1 lúc t bảo chồng t ăn hộ", "clean": "nạc t ăn và mỡ có lúc t bảo chồng t ăn hộ", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "nay`, bên VNG chưa đối chiếu zong bảng ngân sách, kẻo trễ dêadlin no6p5 repỏt cho manager mất", "clean": "này, bên VNG chưa đối chiếu xong bảng ngân sách, kẻo trễ deadline nộp report cho manager mất", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "chiiều mai mik chưa nhận đựoc lịfh hẹn d9e6e gửi feedback cho mẩnge", "clean": "chiều mai mik chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "sút quả tỉnh ngru luôn", "clean": "sút quả tỉnh ngủ luôn", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "hnững tnìh iu nồng cháy =))))", "clean": "những tình iu nồng cháy =))))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "mng ai nho phim có chi nay đóng trên disney vs ông thay gi ma đánh nhau vs ác ma la j ko ? e k nhi tên phim", "clean": "mng ai nhớ phim có chị này đóng trên disney vs ông thầy gì mà đánh nhau vs ác ma là j ko ? e k nhớ tên phim", "regime": "lazy_unaccented", "num_errors": 8}
+{"noisy": "msa , tự dưng tao nghĩ tới mài á =)))", "clean": "má , tự dưng tao nghĩ tới mài á =)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "trắng qua xg lại còn phai csoc kỹ luong may no chup anh thi bao h cx phai chih lai da cho đồng mau vs mng", "clean": "trắng quá xg lại còn phải csoc kỹ lưỡng này nọ chụp ảnh thì bao h cx phải chỉnh lại da cho đồng màu vs mng", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "hiện tại team mình cần đối hciếu lại số liệu trước buổi mêting tuần tới", "clean": "hiện tại team mình cần đối chiếu lại số liệu trước buổi meeting tuần tới", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "hien tai t can đối chieu lai so lieu de gui feedback cho mẩnge", "clean": "hiện tại t cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "lazy_unaccented", "num_errors": 10}
+{"noisy": "em cso con cá he y he6t5 hiến máu đc tặng , muốn mang về nma kb msng kiểu gì nên vứt lại ròi", "clean": "em có con cá heo y hệt hiến máu đc tặng , muốn mang về nma kb mang kiểu gì nên vứt lại ròi", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "mưa có chút xíu , hầm theem chứ dc gì ddaau =]]", "clean": "mưa có chút xíu , hầm thêm chứ dc gì đâu =]]", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "2$ ă được nhìu món á", "clean": "2$ ăn được nhìu món á", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "mua ddo dới em đi", "clean": "mua đeo dới em đi", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "chiều any beem VNG cần rà soát kỹ các dieu khoản hợp đồng nên vì API tahnh taón bnê đối tacs đang gặp bug nhỏ", "clean": "chiều nay bên VNG cần rà soát kỹ các điều khoản hợp đồng nên vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "that sự la nhom nghiên cuu vua hoan tat thủ ruc nghiem thu du an, lát nua ko tre dêadlin nộp repỏt cho manager mat", "clean": "thật sự là nhóm nghiên cứu vừa hoàn tất thủ tục nghiệm thu dự án, lát nữa kẻo trễ deadline nộp report cho manager mất", "regime": "lazy_unaccented", "num_errors": 17}
+{"noisy": "đọc cái này đ6ẻ biết lowx đâu tuong2 lai du hí cìn chẩun bi trc nè", "clean": "đọc cái này để biết lỡ đâu tương lai du hí còn chuẩn bị trc nè", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "nếu có b0wis bố mẹ k dạy bảo gì à .", "clean": "nếu có bới bố mẹ k dạy bảo gì à .", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "này t caafn đối chiếu lại số liệu d9è63 gửi feedback cho mẩnge", "clean": "này t cần đối chiếu lại số liệu để gửi feedback cho manager", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chiều na7 nhóm nghiên cuuws ko đổi phòng học snag yòa nhà mới đươcu vì tôiz may cnò phari hojp online trên Zôm với team nữa", "clean": "chiều nay nhóm nghiên cứu ko đổi phòng học sang tòa nhà mới được vì tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 11}
+{"noisy": "đòi mà thậm thò thậm thụt car gnày ko dám nt nè , rồi mượn người ta cũnng ko dams nè .", "clean": "đòi mà thậm thò thậm thụt cả ngày ko dám nt nè , rồi mượn người ta cũng ko dám nè .", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "t cần rfa soats lyx cacss ddieeur khoanr hợp đồng, lát nữa xong xuôi thì merge pull rếqut rồi chạy tét lại nhé", "clean": "t cần rà soát kỹ các điều khoản hợp đồng, lát nữa xong xuôi thì merge pull request rồi chạy test lại nhé", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "sắp đc nghi riồ :))", "clean": "sắp đc nghỉ rồi :))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "gại caiss này bcuoi quá nên tui tav =))))))))", "clean": "tại cái này bcuoi quá nên tui tag =))))))))", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "chắc kịcn bản của t á :)))))", "clean": "chắc kịch bản của t á :)))))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "s no quen quen chi a", "clean": "s nó quen quen chị ạ", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "nè , kẹt de là do này nè", "clean": "nè , kẹt xe là do này nè", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "à quê, tuih mình vừa hoàn tất thủ tục nghiệm thu duwj án, tối nay còn phai5 họp online trên Zôm voisw team nữa", "clean": "à quên, tụi mình vừa hoàn tất thủ tục nghiệm thu dự án, tối nay còn phải họp online trên Zoom với team nữa", "regime": "mixed_bidirectional", "num_errors": 6}
+{"noisy": "sau này tốn yiền gấo đôi r a ow8", "clean": "sau này tốn tiền gấp đôi r a ơi", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "vhắc gọt bán chwú mình gọt 2kg có lsao ddaay", "clean": "chắc gọt bán chứ mình gọt 2kg có lsao đâu", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "vu gi vậy , m hong", "clean": "vụ gì vậy , m hóng", "regime": "lazy_unaccented", "num_errors": 3}
+{"noisy": "minhf cunxg ko có giận họ vì ngay twù đầu mnìh đã dduowcj cứhng kiến nhiều chuyện àv hiểu rằng ko phalr mình yêu quý họ thì họ cũng sẽ yêu quý mình y như vậy .", "clean": "mình cũng ko có giận họ vì ngay từ đầu mình đã được chứng kiến nhiều chuyện và hiểu rằng ko phải mình yêu quý họ thì họ cũng sẽ yêu quý mình y như vậy .", "regime": "mixed_bidirectional", "num_errors": 8}
+{"noisy": "8 năm trước anh cungc từng àl sv naqm nhất truong` y như ej", "clean": "8 năm trước anh cũng từng là sv năm nhất trường y như em", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "cômb laptop trạm đời nhà toongs + sách dạy ho2n 1000 trang a4 thi ôe cầu thang ko khác gì pao động khổ sai", "clean": "combo laptop trạm đời nhà tống + sách dày hơn 1000 trang a4 thì leo cầu thang ko khác gì lao động khổ sai", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "cóh nhac tôi khum cawnd , nó phans xét", "clean": "chó nhà tôi khum cắn , nó phán xét", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "npạ 1 hồi taaru hoả nhập ma thí mẹ nha", "clean": "nạp 1 hồi tẩu hoả nhập ma thí mẹ nha", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "bai viet cung ko co ý chê bai nhung ng lương thap dwu nên mn fung hieu sai ý", "clean": "bài viết cũng ko có ý chê bai những ng lương thấp đâu nên mn đừng hiểu sai ý", "regime": "lazy_unaccented", "num_errors": 9}
+{"noisy": "thật ghét nhấất ak ăn mf cusw bới bới , xong bonus thd6m quả mút nữa thì ối trời 0wi thực su", "clean": "thật ghét nhất ai ăn mà cứ bới bới , xong bonus thêm quả mút nữa thì ối trời ơi thực sự", "regime": "mixed_bidirectional", "num_errors": 7}
+{"noisy": "ank tí ank tèo ank náo e củng thichs", "clean": "ank tí ank tèo ank nào e củng thích", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "bùn 7 ngay 7 dem", "clean": "bùn 7 ngày 7 đêm", "regime": "lazy_unaccented", "num_errors": 2}
+{"noisy": "t ko da gắp luôn", "clean": "t ko dám gắp luôn", "regime": "lazy_unaccented", "num_errors": 1}
+{"noisy": "lay vo thôi nhưng dung sinh con , 20tr hay nghĩ den viec đó", "clean": "lấy vợ thôi nhưng đừng sinh con , 20tr hãy nghĩ đến việc đó", "regime": "lazy_unaccented", "num_errors": 6}
+{"noisy": "giờ mà việt nam ! k conc tiktok nuwax thj kpit chuyện gir xwỷ ra nhỉ", "clean": "giờ mà việt nam ! k còn tiktok nữa thi kpit chuyện gì xảy ra nhỉ", "regime": "mixed_bidirectional", "num_errors": 5}
+{"noisy": "lúc moisw quen bảo mình trầm tính , quen lâu r lúc nào cũng bảo no9s ít thôi , mỹ nữ cungc bt tổn thương chứ bộ", "clean": "lúc mới quen bảo mình trầm tính , quen lâu r lúc nào cũng bảo nói ít thôi , mỹ nữ cũng bt tổn thương chứ bộ", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "ă thử chè hemr đi ạ =))", "clean": "ăn thử chè hẻm đi ạ =))", "regime": "mixed_bidirectional", "num_errors": 2}
+{"noisy": "chắc từ nhỏ k ai dạy", "clean": "chắc từ nhỏ k ai dạy", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "cty t cũng nhiều xoài lắm mà k dám xin", "clean": "cty t cũng nhiều xoài lắm mà k dám xin", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ủa m là chiếc xe trắng đúng hơm =))", "clean": "ủa m là chiếc xe trắng đúng hơm =))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều nay anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "clean": "chiều nay anh Tuấn chưa tải được bộ trọng số mô hình, ngoài ra để sáng mai gửi feedback chi tiết cho bên khách hàng", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "ê team AI ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "clean": "ê team AI ko kịp giao hàng trong buổi sáng rồi nên kẻo trễ deadline nộp report cho manager mất", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "mấy loại này thì nhiều khi nghiện quá k có tiền cx cố vay mà chơi :))", "clean": "mấy loại này thì nhiều khi nghiện quá k có tiền cx cố vay mà chơi :))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều mai t đang hoàn thiện báo cáo trong folder chung trên server", "clean": "chiều mai t đang hoàn thiện báo cáo trong folder chung trên server", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chời ơi cùng tên nhưng tui khum có dậy , chia tay tui đi tông đơ mấy bà ơi", "clean": "chời ơi cùng tên nhưng tui khum có dậy , chia tay tui đi tông đơ mấy bà ơi", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "chiều mai team mình chưa nhận được lịch hẹn để gửi feedback cho manager", "clean": "chiều mai team mình chưa nhận được lịch hẹn để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "mũi dài mấy mét với chiếc bcao thực tập", "clean": "mũi dài mấy mét với chiếc bcao thực tập", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "bây giờ thì toàn đi xe thôi , nma vẫn thích cực kì cảm giác ở vùng đất an giang .", "clean": "bây giờ thì toàn đi xe thôi , nma vẫn thích cực kì cảm giác ở vùng đất an giang .", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "quả này vừa đóng phạt vừa đền chắc ko ít đâu :)))))", "clean": "quả này vừa đóng phạt vừa đền chắc ko ít đâu :)))))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra kẻo trễ deadline nộp report cho manager mất", "clean": "à quên, bên VNG phải sao lưu toàn bộ cơ sở dữ liệu, ngoài ra kẻo trễ deadline nộp report cho manager mất", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "hiện tại t đang hoàn thiện báo cáo để gửi feedback cho manager", "clean": "hiện tại t đang hoàn thiện báo cáo để gửi feedback cho manager", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "uầy hôm nay cn có khác , mai thì sấp mặt lồn với thằng ad hết =)))", "clean": "uầy hôm nay cn có khác , mai thì sấp mặt lồn với thằng ad hết =)))", "regime": "clean_identity", "num_errors": 0}
+{"noisy": "soongs 20 năm trên đời đến năm 21 định meenjh quyêt định t phải bị suyễn =)))", "clean": "sống 20 năm trên đời đến năm 21 định mệnh quyết định t phải bị suyễn =)))", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "k sai hốt kịp :)))", "clean": "k sao hốt kịp :)))", "regime": "mixed_bidirectional", "num_errors": 1}
+{"noisy": "nay, mk phai sao lưu toan bo cơ sở du lie, toi nay cn phai hop online trên Zoom boi team nua", "clean": "này, mk phải sao lưu toàn bộ cơ sở dữ liệu, tối nay còn phải họp online trên Zoom với team nữa", "regime": "lazy_unaccented", "num_errors": 12}
+{"noisy": "này mik cần ddoois chie6u2 laij số liệu trong fỏlde chung trên server", "clean": "này mik cần đối chiếu lại số liệu trong folder chung trên server", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "chie nay tui minh phai sao lưu toan bo cơ so du lieu, lat nua vi API thanh toan bên đối tac đang gặp bug nho", "clean": "chiều nay tụi mình phải sao lưu toàn bộ cơ sở dữ liệu, lát nữa vì API thanh toán bên đối tác đang gặp bug nhỏ", "regime": "lazy_unaccented", "num_errors": 15}
+{"noisy": "cứ nghĩ ck vaf con đều siêu ngoan thì ko 1 chàng t4ai nào có the? làm tui xieeu lòng", "clean": "cứ nghĩ ck và con đều siêu ngoan thì ko 1 chàng trai nào có thể làm tui xiêu lòng", "regime": "mixed_bidirectional", "num_errors": 4}
+{"noisy": "thay vì bạn lên đây trút nỗi lọng , hãy noi ra nhg điều nayf với chồng", "clean": "thay vì bạn lên đây trút nỗi lòng , hãy nói ra nhg điều này với chồng", "regime": "mixed_bidirectional", "num_errors": 3}
+{"noisy": "em t no kiểu \" trn doi co ba bac ăn tranh sua voi chau day ! \"", "clean": "em t nó kiểu \" trần đời có bà bác ăn tranh sữa với cháu đấy ! \"", "regime": "lazy_unaccented", "num_errors": 10}

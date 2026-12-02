@@ -1,0 +1,23 @@
+{
+  "run_name": "nom_small_lazykb_v2",
+  "base_model_id": "nrl-ai/vn-spell-correction-small",
+  "arch_type": "seq2seq",
+  "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\nom_small_lazykb_v2\\merged",
+  "num_epochs": 2,
+  "num_train_samples": 6000,
+  "train_wall_time_sec": 281.49,
+  "train_peak_vram_mb": 572.4,
+  "total_params_m": 131.56,
+  "trainable_lora_params_m": 6.49,
+  "best_eval_loss": 0.6763,
+  "eval_history": [
+    {
+      "epoch": 1,
+      "eval_loss": 0.7028
+    },
+    {
+      "epoch": 2,
+      "eval_loss": 0.6763
+    }
+  ]
+}

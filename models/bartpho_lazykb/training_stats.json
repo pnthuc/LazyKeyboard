@@ -1,0 +1,23 @@
+{
+  "run_name": "bartpho_lazykb",
+  "base_model_id": "vinai/bartpho-syllable-base",
+  "arch_type": "seq2seq",
+  "merged_model_path": "C:\\Users\\THUC\\Documents\\LazyKeyboard\\models\\bartpho_lazykb\\merged",
+  "num_epochs": 2,
+  "num_train_samples": 5000,
+  "train_wall_time_sec": 514.98,
+  "train_peak_vram_mb": 566.4,
+  "total_params_m": 131.56,
+  "trainable_lora_params_m": 6.49,
+  "best_eval_loss": 0.9567,
+  "eval_history": [
+    {
+      "epoch": 1,
+      "eval_loss": 1.0248
+    },
+    {
+      "epoch": 2,
+      "eval_loss": 0.9567
+    }
+  ]
+}
